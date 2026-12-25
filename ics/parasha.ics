@@ -1,0 +1,681 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//maor-ics//Luach HaMaor//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:פרשת השבוע
+X-WR-TIMEZONE:Asia/Jerusalem
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:parasha-20261226@maor-orhachaim.ics
+DTSTAMP:20261225T105511Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:פרשת ויחי
+DESCRIPTION:ט״ז בְּטֵבֵת תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270102@maor-orhachaim.ics
+DTSTAMP:20261225T105543Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:פרשת שמות
+DESCRIPTION:כ״ג בְּטֵבֵת תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270109@maor-orhachaim.ics
+DTSTAMP:20261225T105603Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:פרשת וארא
+DESCRIPTION:א׳ בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270116@maor-orhachaim.ics
+DTSTAMP:20261225T105627Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:פרשת בא
+DESCRIPTION:ח׳ בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270123@maor-orhachaim.ics
+DTSTAMP:20261225T105643Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:פרשת בשלח
+DESCRIPTION:ט״ו בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270130@maor-orhachaim.ics
+DTSTAMP:20261225T105716Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:פרשת יתרו
+DESCRIPTION:כ״ב בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270206@maor-orhachaim.ics
+DTSTAMP:20261225T105730Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:פרשת משפטים
+DESCRIPTION:כ״ט בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270213@maor-orhachaim.ics
+DTSTAMP:20261225T105748Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:פרשת תרומה
+DESCRIPTION:ו׳ בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://maor
+ .orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270220@maor-orhachaim.ics
+DTSTAMP:20261225T105811Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:פרשת תצוה
+DESCRIPTION:י״ג בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
+ or.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270227@maor-orhachaim.ics
+DTSTAMP:20261225T105833Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:פרשת כי תשא
+DESCRIPTION:כ׳ בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://maor
+ .orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270306@maor-orhachaim.ics
+DTSTAMP:20261225T105852Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:פרשת ויקהל
+DESCRIPTION:כ״ז בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
+ or.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270313@maor-orhachaim.ics
+DTSTAMP:20261225T105913Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:פרשת פקודי
+DESCRIPTION:ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://maor
+ .orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270320@maor-orhachaim.ics
+DTSTAMP:20261225T105933Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:פרשת ויקרא
+DESCRIPTION:י״א בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
+ or.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270327@maor-orhachaim.ics
+DTSTAMP:20261225T105954Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:פרשת צו
+DESCRIPTION:י״ח בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
+ or.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270403@maor-orhachaim.ics
+DTSTAMP:20261225T110022Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:פרשת שמיני
+DESCRIPTION:כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
+ or.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270410@maor-orhachaim.ics
+DTSTAMP:20261225T110048Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:פרשת תזריע
+DESCRIPTION:ג׳ בְּנִיסָן תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270417@maor-orhachaim.ics
+DTSTAMP:20261225T110120Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:פרשת מצרע
+DESCRIPTION:י׳ בְּנִיסָן תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270424@maor-orhachaim.ics
+DTSTAMP:20261225T110137Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:שבת חול המועד פסח ב׳ (חוה״מ)
+DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270501@maor-orhachaim.ics
+DTSTAMP:20261225T110157Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:פרשת אחרי מות
+DESCRIPTION:כ״ד בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270508@maor-orhachaim.ics
+DTSTAMP:20261225T110229Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:פרשת קדשים
+DESCRIPTION:א׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270515@maor-orhachaim.ics
+DTSTAMP:20261225T110244Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:פרשת אמור
+DESCRIPTION:ח׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270522@maor-orhachaim.ics
+DTSTAMP:20261225T110302Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:שבת פסח שני
+DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
+ א מהמקור): הכיתוב במקור מחליף את שם הפרשה.
+  לפי רצף הפרשות זו שבת פרשת בהר.\n\nמקור: http
+ s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-J
+ erusalem
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270529@maor-orhachaim.ics
+DTSTAMP:20261225T110321Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:פרשת בחקתי
+DESCRIPTION:כ״ב בְּאִיָיר תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270605@maor-orhachaim.ics
+DTSTAMP:20261225T110339Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:פרשת במדבר
+DESCRIPTION:כ״ט בְּאִיָיר תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270612@maor-orhachaim.ics
+DTSTAMP:20261225T110357Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:שבת שבועות
+DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהערת היומן (לא
+  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
+ התאריך הוא ז׳ בסיוון\, ולפי רצף הפרשות בא
+ רץ ישראל זו שבת פרשת נשא.\n\nמקור: https://maor.orh
+ achaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270619@maor-orhachaim.ics
+DTSTAMP:20261225T110412Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:פרשת בהעלתך
+DESCRIPTION:י״ד בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270626@maor-orhachaim.ics
+DTSTAMP:20261225T110438Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:פרשת שלח־לך
+DESCRIPTION:כ״א בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270703@maor-orhachaim.ics
+DTSTAMP:20261225T110452Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:פרשת קורח
+DESCRIPTION:כ״ח בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270710@maor-orhachaim.ics
+DTSTAMP:20261225T110513Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:פרשת חוקת
+DESCRIPTION:ה׳ בְּתַמּוּז תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270717@maor-orhachaim.ics
+DTSTAMP:20261225T110538Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:פרשת בלק
+DESCRIPTION:י״ב בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270724@maor-orhachaim.ics
+DTSTAMP:20261225T110558Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:פרשת פינחס
+DESCRIPTION:י״ט בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270731@maor-orhachaim.ics
+DTSTAMP:20261225T110631Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:פרשת מטות־מסעי
+DESCRIPTION:כ״ו בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270807@maor-orhachaim.ics
+DTSTAMP:20261225T110657Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:פרשת דברים
+DESCRIPTION:ד׳ בְּאָב תשפ״ז\n\nמקור: https://maor.orhachai
+ m.org/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270814@maor-orhachaim.ics
+DTSTAMP:20261225T110716Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:פרשת ואתחנן
+DESCRIPTION:י״א בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
+ aim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270821@maor-orhachaim.ics
+DTSTAMP:20261225T110738Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:פרשת עקב
+DESCRIPTION:י״ח בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
+ aim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270828@maor-orhachaim.ics
+DTSTAMP:20261225T110756Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:פרשת ראה
+DESCRIPTION:כ״ה בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
+ aim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270904@maor-orhachaim.ics
+DTSTAMP:20261225T110818Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:שבת ראש השנה למעשר בהמה
+DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהערת היומן (לא
+  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
+ לפי רצף הפרשות זו שבת פרשת שופטים.\n\nמקור:
+  https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_city=
+ IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270911@maor-orhachaim.ics
+DTSTAMP:20261225T110858Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:פרשת כי־תצא
+DESCRIPTION:ט׳ בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.or
+ hachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270918@maor-orhachaim.ics
+DTSTAMP:20261225T110939Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:פרשת כי־תבוא
+DESCRIPTION:ט״ז בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20270925@maor-orhachaim.ics
+DTSTAMP:20261225T110954Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:פרשת נצבים־וילך
+DESCRIPTION:כ״ג בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271002@maor-orhachaim.ics
+DTSTAMP:20261225T111012Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:שבת ערב ראש השנה
+DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן (
+ לא מהמקור): לפי התאריך העברי בעמוד המקור\,
+  שבת זו היא א׳ בתשרי\, ראש השנה עצמו.\n\nמקו
+ ר: https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271009@maor-orhachaim.ics
+DTSTAMP:20261225T111036Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:פרשת האזינו
+DESCRIPTION:ח׳ בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271016@maor-orhachaim.ics
+DTSTAMP:20261225T111055Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:שבת ערב סוכות
+DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
+  (לא מהמקור): לפי התאריך העברי בעמוד המקור
+ \, שבת זו היא ט״ו בתשרי\, חג הסוכות עצמו.\n\n
+ מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
+ 7&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271023@maor-orhachaim.ics
+DTSTAMP:20261225T111115Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:שבת סוכות ז׳ (הושענא רבה)
+DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
+  (לא מהמקור): לפי התאריך העברי בעמוד המקור
+ \, שבת זו היא כ״ב בתשרי\, שמיני עצרת ושמחת 
+ תורה.\n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10
+ &cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271030@maor-orhachaim.ics
+DTSTAMP:20261225T111137Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:פרשת בראשית
+DESCRIPTION:כ״ט בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://m
+ aor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_city=IL-Jerus
+ alem
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271106@maor-orhachaim.ics
+DTSTAMP:20261225T111153Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:פרשת נח
+DESCRIPTION:ו׳ בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_city=IL-Jerusale
+ m
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271113@maor-orhachaim.ics
+DTSTAMP:20261225T111209Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:פרשת לך־לך
+DESCRIPTION:י״ג בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://m
+ aor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_city=IL-Jerus
+ alem
+URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271120@maor-orhachaim.ics
+DTSTAMP:20261225T111234Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:פרשת וירא
+DESCRIPTION:כ׳ בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271127@maor-orhachaim.ics
+DTSTAMP:20261225T111258Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:פרשת חיי שרה
+DESCRIPTION:כ״ז בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://m
+ aor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_city=IL-Jerus
+ alem
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271204@maor-orhachaim.ics
+DTSTAMP:20261225T111311Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:פרשת תולדות
+DESCRIPTION:ד׳ בְּכִסְלֵו תשפ״ח\n\nמקור: https://maor.
+ orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271211@maor-orhachaim.ics
+DTSTAMP:20261225T111327Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:פרשת ויצא
+DESCRIPTION:י״א בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271218@maor-orhachaim.ics
+DTSTAMP:20261225T111347Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:פרשת וישלח
+DESCRIPTION:י״ח בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20271225@maor-orhachaim.ics
+DTSTAMP:20261225T111400Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:פרשת וישב
+DESCRIPTION:כ״ה בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
+ r.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusal
+ em
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
