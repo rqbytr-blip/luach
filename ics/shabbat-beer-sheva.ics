@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//maor-ics//Luach HaMaor//HE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:שבת ופרשה – באר שבע
+X-WR-CALNAME:שבת וחגים – באר שבע
 X-WR-TIMEZONE:Asia/Jerusalem
 X-APPLE-CALENDAR-COLOR:#CDAA3F
 REFRESH-INTERVAL;VALUE=DURATION:P1D
@@ -155,6 +155,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270109@maor-orhachaim.ics
+DTSTAMP:20261225T105606Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ראש חודש שבט
+DESCRIPTION:באר שבע\, א׳ בִּשְׁבָט תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105619Z
 DTSTART;TZID=Asia/Jerusalem:20270115T164200
@@ -236,6 +248,18 @@ SUMMARY:פרשת בשלח
 DESCRIPTION:ט״ו בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
  orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Be%27er%20
  Sheva
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-bishvat-beer-sheva-20270123@maor-orhachaim.ics
+DTSTAMP:20261225T105641Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ט״ו בשבט
+DESCRIPTION:באר שבע\, ט״ו בִּשְׁבָט תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -328,6 +352,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270207@maor-orhachaim.ics
+DTSTAMP:20261225T105732Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:באר שבע\, ל׳ בִּשְׁבָט תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270208@maor-orhachaim.ics
+DTSTAMP:20261225T105734Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:באר שבע\, א׳ בַּאֲדָר א׳ תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
 DTSTART;TZID=Asia/Jerusalem:20270212T170700
@@ -410,6 +458,30 @@ DESCRIPTION:י״ג בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Be%27er
  %20Sheva
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-katan-beer-sheva-20270221@maor-orhachaim.ics
+DTSTAMP:20261225T105810Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:פורים קטן
+DESCRIPTION:באר שבע\, י״ד בַּאֲדָר א׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-katan-beer-sheva-20270222@maor-orhachaim.ics
+DTSTAMP:20261225T105817Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:שושן פורים קטן
+DESCRIPTION:באר שבע\, ט״ו בַּאֲדָר א׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -501,6 +573,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270309@maor-orhachaim.ics
+DTSTAMP:20261225T105856Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:באר שבע\, ל׳ בַּאֲדָר א׳ תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=3&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270310@maor-orhachaim.ics
+DTSTAMP:20261225T105902Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:באר שבע\, א׳ בַּאֲדָר ב׳ תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105903Z
 DTSTART;TZID=Asia/Jerusalem:20270312T172900
@@ -583,6 +679,64 @@ DESCRIPTION:י״א בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Be%27er
  %20Sheva
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-esther-beer-sheva-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105934Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:תענית אסתר
+DESCRIPTION:באר שבע\, י״ג בַּאֲדָר ב׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-esther-beer-sheva-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105934Z
+DTSTART;TZID=Asia/Jerusalem:20270322T042600
+SUMMARY:תחילת תענית אסתר ‎4:26‎
+DESCRIPTION:באר שבע\nהצום מתחיל בעלות השחר\, לפי
+  הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-esther-beer-sheva-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105934Z
+DTSTART;TZID=Asia/Jerusalem:20270322T181000
+SUMMARY:סוף תענית אסתר ‎18:10‎
+DESCRIPTION:באר שבע\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-beer-sheva-20270323@maor-orhachaim.ics
+DTSTAMP:20261225T105941Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:פורים
+DESCRIPTION:באר שבע\, י״ד בַּאֲדָר ב׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-beer-sheva-20270324@maor-orhachaim.ics
+DTSTAMP:20261225T105943Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:שושן פורים
+DESCRIPTION:באר שבע\, ט״ו בַּאֲדָר ב׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -673,6 +827,18 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270408@maor-orhachaim.ics
+DTSTAMP:20261225T110037Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:ראש חודש ניסן
+DESCRIPTION:באר שבע\, א׳ בְּנִיסָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=4&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110045Z
 DTSTART;TZID=Asia/Jerusalem:20270409T184700
@@ -759,6 +925,18 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-pesach-beer-sheva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:ערב פסח
+DESCRIPTION:באר שבע\, י״ד בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110124Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185500
@@ -788,6 +966,30 @@ SUMMARY:צאת ר"ת ‎20:36‎
 DESCRIPTION:באר שבע\, י״ד בְּנִיסָן תשפ״ז\nצאת ר
  "ת: 20:36
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-beer-sheva-20270422@maor-orhachaim.ics
+DTSTAMP:20261225T110130Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:פסח
+DESCRIPTION:באר שבע\, ט״ו בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-1-beer-sheva-20270423@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:חול המועד פסח א׳
+DESCRIPTION:באר שבע\, ט״ז בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -838,6 +1040,54 @@ URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-chm-2-beer-sheva-20270424@maor-orhachaim.ics
+DTSTAMP:20261225T110136Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:חול המועד פסח ב׳
+DESCRIPTION:באר שבע\, י״ז בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-3-beer-sheva-20270425@maor-orhachaim.ics
+DTSTAMP:20261225T110137Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:חול המועד פסח ג׳
+DESCRIPTION:באר שבע\, י״ח בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-4-beer-sheva-20270426@maor-orhachaim.ics
+DTSTAMP:20261225T110136Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:חול המועד פסח ד׳
+DESCRIPTION:באר שבע\, י״ט בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-5-beer-sheva-20270427@maor-orhachaim.ics
+DTSTAMP:20261225T110141Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:חול המועד פסח ה׳
+DESCRIPTION:באר שבע\, כ׳ בְּנִיסָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110141Z
 DTSTART;TZID=Asia/Jerusalem:20270427T185900
@@ -867,6 +1117,18 @@ SUMMARY:צאת ר"ת ‎20:41‎
 DESCRIPTION:באר שבע\, כ׳ בְּנִיסָן תשפ״ז\nצאת ר"
  ת: 20:41
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-7-beer-sheva-20270428@maor-orhachaim.ics
+DTSTAMP:20261225T110142Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:שביעי של פסח
+DESCRIPTION:באר שבע\, כ״א בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -915,6 +1177,18 @@ URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270507@maor-orhachaim.ics
+DTSTAMP:20261225T110216Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:ראש חודש אייר
+DESCRIPTION:באר שבע\, ל׳ בְּנִיסָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110216Z
 DTSTART;TZID=Asia/Jerusalem:20270507T190600
@@ -953,6 +1227,18 @@ SUMMARY:פרשת קדשים
 DESCRIPTION:א׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
  hachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Be%27er%20She
  va
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270508@maor-orhachaim.ics
+DTSTAMP:20261225T110219Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ראש חודש אייר
+DESCRIPTION:באר שבע\, א׳ בְּאִיָיר תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1001,6 +1287,18 @@ URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-sheni-beer-sheva-20270521@maor-orhachaim.ics
+DTSTAMP:20261225T110256Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:פסח שני
+DESCRIPTION:באר שבע\, י״ד בְּאִיָיר תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110256Z
 DTSTART;TZID=Asia/Jerusalem:20270521T191600
@@ -1043,6 +1341,18 @@ DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
  s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-B
  e%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-lag-baomer-beer-sheva-20270525@maor-orhachaim.ics
+DTSTAMP:20261225T110306Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:ל״ג בעומר
+DESCRIPTION:באר שבע\, י״ח בְּאִיָיר תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1133,6 +1443,30 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270606@maor-orhachaim.ics
+DTSTAMP:20261225T110335Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:ראש חודש סיוון
+DESCRIPTION:באר שבע\, א׳ בְּסִיוָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=6&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-shavuot-beer-sheva-20270610@maor-orhachaim.ics
+DTSTAMP:20261225T110346Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:ערב שבועות
+DESCRIPTION:באר שבע\, ה׳ בְּסִיוָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110346Z
 DTSTART;TZID=Asia/Jerusalem:20270610T192700
@@ -1140,6 +1474,18 @@ SUMMARY:הדלקת נרות ‎19:27‎
 DESCRIPTION:באר שבע\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת 
  נרות: 19:27
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shavuot-beer-sheva-20270611@maor-orhachaim.ics
+DTSTAMP:20261225T110346Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:שבועות
+DESCRIPTION:באר שבע\, ו׳ בְּסִיוָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1321,6 +1667,30 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270705@maor-orhachaim.ics
+DTSTAMP:20261225T110452Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:באר שבע\, ל׳ בְּסִיוָן תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=5&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270706@maor-orhachaim.ics
+DTSTAMP:20261225T110452Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:באר שבע\, א׳ בְּתַמּוּז תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110509Z
 DTSTART;TZID=Asia/Jerusalem:20270709T193100
@@ -1403,6 +1773,40 @@ DESCRIPTION:י״ב בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Be%27er%
  20Sheva
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-tamuz-beer-sheva-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110543Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:צום י״ז בתמוז
+DESCRIPTION:באר שבע\, י״ז בְּתַמּוּז תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-tamuz-beer-sheva-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110543Z
+DTSTART;TZID=Asia/Jerusalem:20270722T042400
+SUMMARY:תחילת צום י״ז בתמוז ‎4:24‎
+DESCRIPTION:באר שבע\nהצום מתחיל בעלות השחר\, לפי
+  הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-tamuz-beer-sheva-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110543Z
+DTSTART;TZID=Asia/Jerusalem:20270722T200200
+SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
+DESCRIPTION:באר שבע\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1496,6 +1900,18 @@ URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270804@maor-orhachaim.ics
+DTSTAMP:20261225T110646Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:ראש חודש אב
+DESCRIPTION:באר שבע\, א׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=8&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110647Z
 DTSTART;TZID=Asia/Jerusalem:20270806T191500
@@ -1538,6 +1954,40 @@ URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fast-av-beer-sheva-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110708Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:תשעה באב
+DESCRIPTION:באר שבע\, ט׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-av-beer-sheva-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110708Z
+DTSTART;TZID=Asia/Jerusalem:20270811T193000
+SUMMARY:תחילת תשעה באב ‎19:30‎
+DESCRIPTION:באר שבע\nהצום מתחיל בשקיעה של ערב ה
+ צום\, לפי זמן השקיעה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-av-beer-sheva-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110708Z
+DTSTART;TZID=Asia/Jerusalem:20270812T194500
+SUMMARY:סוף תשעה באב ‎19:45‎
+DESCRIPTION:באר שבע\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
 DTSTART;TZID=Asia/Jerusalem:20270813T190800
@@ -1577,6 +2027,18 @@ SUMMARY:פרשת ואתחנן
 DESCRIPTION:י״א בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-beav-beer-sheva-20270818@maor-orhachaim.ics
+DTSTAMP:20261225T110726Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:ט״ו באב
+DESCRIPTION:באר שבע\, ט״ו בְּאָב תשפ״ז\nנקבע לפי
+  התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1662,6 +2124,30 @@ DESCRIPTION:כ״ה בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270902@maor-orhachaim.ics
+DTSTAMP:20261225T110810Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:ראש חודש אלול
+DESCRIPTION:באר שבע\, ל׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20270903@maor-orhachaim.ics
+DTSTAMP:20261225T110811Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:ראש חודש אלול
+DESCRIPTION:באר שבע\, א׳ בֶּאֱלוּל תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1847,6 +2333,18 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-rosh-hashana-beer-sheva-20271001@maor-orhachaim.ics
+DTSTAMP:20261225T111005Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:ערב ראש השנה
+DESCRIPTION:באר שבע\, כ״ט בֶּאֱלוּל תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111005Z
 DTSTART;TZID=Asia/Jerusalem:20271001T180800
@@ -1895,6 +2393,64 @@ URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-hashana-1-beer-sheva-20271002@maor-orhachaim.ics
+DTSTAMP:20261225T111008Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:ראש השנה א׳
+DESCRIPTION:באר שבע\, א׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-hashana-2-beer-sheva-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111008Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:ראש השנה ב׳
+DESCRIPTION:באר שבע\, ב׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-gedalia-beer-sheva-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111009Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:צום גדליה
+DESCRIPTION:באר שבע\, ג׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-gedalia-beer-sheva-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111009Z
+DTSTART;TZID=Asia/Jerusalem:20271004T052200
+SUMMARY:תחילת צום גדליה ‎5:22‎
+DESCRIPTION:באר שבע\nהצום מתחיל בעלות השחר\, לפי
+  הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-gedalia-beer-sheva-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111009Z
+DTSTART;TZID=Asia/Jerusalem:20271004T183900
+SUMMARY:סוף צום גדליה ‎18:39‎
+DESCRIPTION:באר שבע\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111029Z
 DTSTART;TZID=Asia/Jerusalem:20271008T180000
@@ -1939,6 +2495,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-kippur-beer-sheva-20271010@maor-orhachaim.ics
+DTSTAMP:20261225T111034Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:ערב יום הכיפורים
+DESCRIPTION:באר שבע\, ט׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111034Z
 DTSTART;TZID=Asia/Jerusalem:20271010T175700
@@ -1953,7 +2521,7 @@ BEGIN:VEVENT
 UID:motzei-beer-sheva-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111034Z
 DTSTART;TZID=Asia/Jerusalem:20271011T184700
-SUMMARY:צאת החג ‎18:47‎
+SUMMARY:צאת יום הכיפורים ‎18:47‎
 DESCRIPTION:באר שבע\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת 
  שבת: 18:47
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
@@ -1968,6 +2536,30 @@ SUMMARY:צאת ר"ת ‎19:27‎
 DESCRIPTION:באר שבע\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת 
  ר"ת: 19:27
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-kippur-beer-sheva-20271011@maor-orhachaim.ics
+DTSTAMP:20261225T111039Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:יום הכיפורים
+DESCRIPTION:באר שבע\, י׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-sukkot-beer-sheva-20271015@maor-orhachaim.ics
+DTSTAMP:20261225T111050Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:ערב סוכות
+DESCRIPTION:באר שבע\, י״ד בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2014,6 +2606,90 @@ DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
  מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
  7&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-beer-sheva-20271016@maor-orhachaim.ics
+DTSTAMP:20261225T111053Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:סוכות
+DESCRIPTION:באר שבע\, ט״ו בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-1-beer-sheva-20271017@maor-orhachaim.ics
+DTSTAMP:20261225T111056Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:חול המועד סוכות א׳
+DESCRIPTION:באר שבע\, ט״ז בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=17&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-2-beer-sheva-20271018@maor-orhachaim.ics
+DTSTAMP:20261225T111057Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:חול המועד סוכות ב׳
+DESCRIPTION:באר שבע\, י״ז בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-3-beer-sheva-20271019@maor-orhachaim.ics
+DTSTAMP:20261225T111057Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:חול המועד סוכות ג׳
+DESCRIPTION:באר שבע\, י״ח בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=19&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-4-beer-sheva-20271020@maor-orhachaim.ics
+DTSTAMP:20261225T111101Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:חול המועד סוכות ד׳
+DESCRIPTION:באר שבע\, י״ט בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-5-beer-sheva-20271021@maor-orhachaim.ics
+DTSTAMP:20261225T111105Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:חול המועד סוכות ה׳
+DESCRIPTION:באר שבע\, כ׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-hoshana-raba-beer-sheva-20271022@maor-orhachaim.ics
+DTSTAMP:20261225T111108Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:הושענא רבה
+DESCRIPTION:באר שבע\, כ״א בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2066,6 +2742,18 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-shmini-atzeret-beer-sheva-20271023@maor-orhachaim.ics
+DTSTAMP:20261225T111108Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:שמיני עצרת ושמחת תורה
+DESCRIPTION:באר שבע\, כ״ב בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111125Z
 DTSTART;TZID=Asia/Jerusalem:20271029T173700
@@ -2107,6 +2795,30 @@ DESCRIPTION:כ״ט בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://m
  er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271031@maor-orhachaim.ics
+DTSTAMP:20261225T111136Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:באר שבע\, ל׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271101@maor-orhachaim.ics
+DTSTAMP:20261225T111139Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:באר שבע\, א׳ בְּחֶשְׁוָן תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=11&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2283,6 +2995,30 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271130@maor-orhachaim.ics
+DTSTAMP:20261225T111300Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:באר שבע\, ל׳ בְּחֶשְׁוָן תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271201@maor-orhachaim.ics
+DTSTAMP:20261225T111302Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:באר שבע\, א׳ בְּכִסְלֵו תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=12&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111303Z
 DTSTART;TZID=Asia/Jerusalem:20271203T161900
@@ -2451,6 +3187,18 @@ SUMMARY:פרשת וישב
 DESCRIPTION:כ״ה בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er
  %20Sheva
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-1-beer-sheva-20271225@maor-orhachaim.ics
+DTSTAMP:20261225T111358Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:חנוכה א׳
+DESCRIPTION:באר שבע\, כ״ה בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT

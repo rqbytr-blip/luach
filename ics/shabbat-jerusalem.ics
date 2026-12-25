@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//maor-ics//Luach HaMaor//HE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:שבת ופרשה – ירושלים
+X-WR-CALNAME:שבת וחגים – ירושלים
 X-WR-TIMEZONE:Asia/Jerusalem
 X-APPLE-CALENDAR-COLOR:#CDAA3F
 REFRESH-INTERVAL;VALUE=DURATION:P1D
@@ -152,6 +152,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270109@maor-orhachaim.ics
+DTSTAMP:20261225T105603Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ראש חודש שבט
+DESCRIPTION:ירושלים\, א׳ בִּשְׁבָט תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
 DTSTART;TZID=Asia/Jerusalem:20270115T164100
@@ -231,6 +243,18 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:פרשת בשלח
 DESCRIPTION:ט״ו בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
  orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-bishvat-jerusalem-20270123@maor-orhachaim.ics
+DTSTAMP:20261225T105643Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ט״ו בשבט
+DESCRIPTION:ירושלים\, ט״ו בִּשְׁבָט תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -321,6 +345,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270207@maor-orhachaim.ics
+DTSTAMP:20261225T105732Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:ירושלים\, ל׳ בִּשְׁבָט תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270208@maor-orhachaim.ics
+DTSTAMP:20261225T105734Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:ירושלים\, א׳ בַּאֲדָר א׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
 DTSTART;TZID=Asia/Jerusalem:20270212T170600
@@ -403,6 +451,30 @@ DESCRIPTION:י״ג בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Jerusal
  em
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-katan-jerusalem-20270221@maor-orhachaim.ics
+DTSTAMP:20261225T105814Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:פורים קטן
+DESCRIPTION:ירושלים\, י״ד בַּאֲדָר א׳ תשפ״ז\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-katan-jerusalem-20270222@maor-orhachaim.ics
+DTSTAMP:20261225T105814Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:שושן פורים קטן
+DESCRIPTION:ירושלים\, ט״ו בַּאֲדָר א׳ תשפ״ז\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -494,6 +566,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270309@maor-orhachaim.ics
+DTSTAMP:20261225T105857Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:ירושלים\, ל׳ בַּאֲדָר א׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=3&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270310@maor-orhachaim.ics
+DTSTAMP:20261225T105901Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:ירושלים\, א׳ בַּאֲדָר ב׳ תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
 DTSTART;TZID=Asia/Jerusalem:20270312T172900
@@ -577,6 +673,64 @@ DESCRIPTION:י״א בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Jerusal
  em
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-esther-jerusalem-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105941Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:תענית אסתר
+DESCRIPTION:ירושלים\, י״ג בַּאֲדָר ב׳ תשפ״ז\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-esther-jerusalem-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105941Z
+DTSTART;TZID=Asia/Jerusalem:20270322T042100
+SUMMARY:תחילת תענית אסתר ‎4:21‎
+DESCRIPTION:ירושלים\nהצום מתחיל בעלות השחר\, לפ
+ י הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-esther-jerusalem-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105941Z
+DTSTART;TZID=Asia/Jerusalem:20270322T181100
+SUMMARY:סוף תענית אסתר ‎18:11‎
+DESCRIPTION:ירושלים\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-jerusalem-20270323@maor-orhachaim.ics
+DTSTAMP:20261225T105943Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:פורים
+DESCRIPTION:ירושלים\, י״ד בַּאֲדָר ב׳ תשפ״ז\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-jerusalem-20270324@maor-orhachaim.ics
+DTSTAMP:20261225T105947Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:שושן פורים (פורים בירושלים)
+DESCRIPTION:ירושלים\, ט״ו בַּאֲדָר ב׳ תשפ״ז\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -668,6 +822,18 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270408@maor-orhachaim.ics
+DTSTAMP:20261225T110043Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:ראש חודש ניסן
+DESCRIPTION:ירושלים\, א׳ בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=4&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
 DTSTART;TZID=Asia/Jerusalem:20270409T184800
@@ -753,6 +919,18 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-pesach-jerusalem-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:ערב פסח
+DESCRIPTION:ירושלים\, י״ד בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185600
@@ -782,6 +960,30 @@ SUMMARY:צאת ר"ת ‎20:39‎
 DESCRIPTION:ירושלים\, י״ד בְּנִיסָן תשפ״ז\nצאת 
  ר"ת: 20:39
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-jerusalem-20270422@maor-orhachaim.ics
+DTSTAMP:20261225T110133Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:פסח
+DESCRIPTION:ירושלים\, ט״ו בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-1-jerusalem-20270423@maor-orhachaim.ics
+DTSTAMP:20261225T110136Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:חול המועד פסח א׳
+DESCRIPTION:ירושלים\, ט״ז בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -831,6 +1033,54 @@ URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-chm-2-jerusalem-20270424@maor-orhachaim.ics
+DTSTAMP:20261225T110137Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:חול המועד פסח ב׳
+DESCRIPTION:ירושלים\, י״ז בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-3-jerusalem-20270425@maor-orhachaim.ics
+DTSTAMP:20261225T110137Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:חול המועד פסח ג׳
+DESCRIPTION:ירושלים\, י״ח בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-4-jerusalem-20270426@maor-orhachaim.ics
+DTSTAMP:20261225T110143Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:חול המועד פסח ד׳
+DESCRIPTION:ירושלים\, י״ט בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-5-jerusalem-20270427@maor-orhachaim.ics
+DTSTAMP:20261225T110146Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:חול המועד פסח ה׳
+DESCRIPTION:ירושלים\, כ׳ בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T190100
@@ -860,6 +1110,18 @@ SUMMARY:צאת ר"ת ‎20:44‎
 DESCRIPTION:ירושלים\, כ׳ בְּנִיסָן תשפ״ז\nצאת ר"
  ת: 20:44
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-7-jerusalem-20270428@maor-orhachaim.ics
+DTSTAMP:20261225T110147Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:שביעי של פסח
+DESCRIPTION:ירושלים\, כ״א בְּנִיסָן תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -907,6 +1169,18 @@ URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270507@maor-orhachaim.ics
+DTSTAMP:20261225T110226Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:ראש חודש אייר
+DESCRIPTION:ירושלים\, ל׳ בְּנִיסָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
 DTSTART;TZID=Asia/Jerusalem:20270507T190800
@@ -945,6 +1219,18 @@ DTEND;VALUE=DATE:20270509
 SUMMARY:פרשת קדשים
 DESCRIPTION:א׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
  hachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270508@maor-orhachaim.ics
+DTSTAMP:20261225T110229Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ראש חודש אייר
+DESCRIPTION:ירושלים\, א׳ בְּאִיָיר תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -992,6 +1278,18 @@ URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-sheni-jerusalem-20270521@maor-orhachaim.ics
+DTSTAMP:20261225T110259Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:פסח שני
+DESCRIPTION:ירושלים\, י״ד בְּאִיָיר תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
 DTSTART;TZID=Asia/Jerusalem:20270521T191700
@@ -1034,6 +1332,18 @@ DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
  s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-J
  erusalem
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-lag-baomer-jerusalem-20270525@maor-orhachaim.ics
+DTSTAMP:20261225T110309Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:ל״ג בעומר
+DESCRIPTION:ירושלים\, י״ח בְּאִיָיר תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1124,6 +1434,30 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270606@maor-orhachaim.ics
+DTSTAMP:20261225T110343Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:ראש חודש סיוון
+DESCRIPTION:ירושלים\, א׳ בְּסִיוָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=6&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-shavuot-jerusalem-20270610@maor-orhachaim.ics
+DTSTAMP:20261225T110351Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:ערב שבועות
+DESCRIPTION:ירושלים\, ה׳ בְּסִיוָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
 DTSTART;TZID=Asia/Jerusalem:20270610T192800
@@ -1131,6 +1465,18 @@ SUMMARY:הדלקת נרות ‎19:28‎
 DESCRIPTION:ירושלים\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת
   נרות: 19:28
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shavuot-jerusalem-20270611@maor-orhachaim.ics
+DTSTAMP:20261225T110356Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:שבועות
+DESCRIPTION:ירושלים\, ו׳ בְּסִיוָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1309,6 +1655,30 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270705@maor-orhachaim.ics
+DTSTAMP:20261225T110454Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:ירושלים\, ל׳ בְּסִיוָן תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=5&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270706@maor-orhachaim.ics
+DTSTAMP:20261225T110506Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:ירושלים\, א׳ בְּתַמּוּז תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
 DTSTART;TZID=Asia/Jerusalem:20270709T193200
@@ -1390,6 +1760,40 @@ DESCRIPTION:י״ב בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Jerusale
  m
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-tamuz-jerusalem-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110553Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:צום י״ז בתמוז
+DESCRIPTION:ירושלים\, י״ז בְּתַמּוּז תשפ״ז\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-tamuz-jerusalem-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110553Z
+DTSTART;TZID=Asia/Jerusalem:20270722T041800
+SUMMARY:תחילת צום י״ז בתמוז ‎4:18‎
+DESCRIPTION:ירושלים\nהצום מתחיל בעלות השחר\, לפ
+ י הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-tamuz-jerusalem-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110553Z
+DTSTART;TZID=Asia/Jerusalem:20270722T200400
+SUMMARY:סוף צום י״ז בתמוז ‎20:04‎
+DESCRIPTION:ירושלים\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1484,6 +1888,18 @@ URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270804@maor-orhachaim.ics
+DTSTAMP:20261225T110648Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:ראש חודש אב
+DESCRIPTION:ירושלים\, א׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=8&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
 DTSTART;TZID=Asia/Jerusalem:20270806T191600
@@ -1527,6 +1943,40 @@ URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fast-av-jerusalem-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110712Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:תשעה באב
+DESCRIPTION:ירושלים\, ט׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-av-jerusalem-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110712Z
+DTSTART;TZID=Asia/Jerusalem:20270811T193145
+SUMMARY:תחילת תשעה באב ‎19:31¾‎
+DESCRIPTION:ירושלים\nהצום מתחיל בשקיעה של ערב ה
+ צום\, לפי זמן השקיעה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-av-jerusalem-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110712Z
+DTSTART;TZID=Asia/Jerusalem:20270812T194700
+SUMMARY:סוף תשעה באב ‎19:47‎
+DESCRIPTION:ירושלים\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110714Z
 DTSTART;TZID=Asia/Jerusalem:20270813T190900
@@ -1566,6 +2016,18 @@ SUMMARY:פרשת ואתחנן
 DESCRIPTION:י״א בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-beav-jerusalem-20270818@maor-orhachaim.ics
+DTSTAMP:20261225T110729Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:ט״ו באב
+DESCRIPTION:ירושלים\, ט״ו בְּאָב תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1651,6 +2113,30 @@ DESCRIPTION:כ״ה בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270902@maor-orhachaim.ics
+DTSTAMP:20261225T110811Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:ראש חודש אלול
+DESCRIPTION:ירושלים\, ל׳ בְּאָב תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20270903@maor-orhachaim.ics
+DTSTAMP:20261225T110817Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:ראש חודש אלול
+DESCRIPTION:ירושלים\, א׳ בֶּאֱלוּל תשפ״ז\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1833,6 +2319,18 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-rosh-hashana-jerusalem-20271001@maor-orhachaim.ics
+DTSTAMP:20261225T111007Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:ערב ראש השנה
+DESCRIPTION:ירושלים\, כ״ט בֶּאֱלוּל תשפ״ז\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
 DTSTART;TZID=Asia/Jerusalem:20271001T180900
@@ -1881,6 +2379,64 @@ URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-hashana-1-jerusalem-20271002@maor-orhachaim.ics
+DTSTAMP:20261225T111012Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:ראש השנה א׳
+DESCRIPTION:ירושלים\, א׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-hashana-2-jerusalem-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111019Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:ראש השנה ב׳
+DESCRIPTION:ירושלים\, ב׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-gedalia-jerusalem-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111020Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:צום גדליה
+DESCRIPTION:ירושלים\, ג׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-gedalia-jerusalem-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111020Z
+DTSTART;TZID=Asia/Jerusalem:20271004T051700
+SUMMARY:תחילת צום גדליה ‎5:17‎
+DESCRIPTION:ירושלים\nהצום מתחיל בעלות השחר\, לפ
+ י הזמן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-gedalia-jerusalem-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111020Z
+DTSTART;TZID=Asia/Jerusalem:20271004T183900
+SUMMARY:סוף צום גדליה ‎18:39‎
+DESCRIPTION:ירושלים\nהוצב לפי זמן צאת הכוכבים ש
+ בלוח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
 DTSTART;TZID=Asia/Jerusalem:20271008T180000
@@ -1925,6 +2481,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-kippur-jerusalem-20271010@maor-orhachaim.ics
+DTSTAMP:20261225T111041Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:ערב יום הכיפורים
+DESCRIPTION:ירושלים\, ט׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271010T175800
@@ -1939,7 +2507,7 @@ BEGIN:VEVENT
 UID:motzei-jerusalem-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T184700
-SUMMARY:צאת החג ‎18:47‎
+SUMMARY:צאת יום הכיפורים ‎18:47‎
 DESCRIPTION:ירושלים\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת
   שבת: 18:47
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
@@ -1954,6 +2522,30 @@ SUMMARY:צאת ר"ת ‎19:28‎
 DESCRIPTION:ירושלים\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת
   ר"ת: 19:28
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-kippur-jerusalem-20271011@maor-orhachaim.ics
+DTSTAMP:20261225T111041Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:יום הכיפורים
+DESCRIPTION:ירושלים\, י׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-sukkot-jerusalem-20271015@maor-orhachaim.ics
+DTSTAMP:20261225T111056Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:ערב סוכות
+DESCRIPTION:ירושלים\, י״ד בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2000,6 +2592,90 @@ DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
  מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
  7&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-jerusalem-20271016@maor-orhachaim.ics
+DTSTAMP:20261225T111055Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:סוכות
+DESCRIPTION:ירושלים\, ט״ו בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-1-jerusalem-20271017@maor-orhachaim.ics
+DTSTAMP:20261225T111059Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:חול המועד סוכות א׳
+DESCRIPTION:ירושלים\, ט״ז בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=17&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-2-jerusalem-20271018@maor-orhachaim.ics
+DTSTAMP:20261225T111103Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:חול המועד סוכות ב׳
+DESCRIPTION:ירושלים\, י״ז בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-3-jerusalem-20271019@maor-orhachaim.ics
+DTSTAMP:20261225T111104Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:חול המועד סוכות ג׳
+DESCRIPTION:ירושלים\, י״ח בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=19&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-4-jerusalem-20271020@maor-orhachaim.ics
+DTSTAMP:20261225T111106Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:חול המועד סוכות ד׳
+DESCRIPTION:ירושלים\, י״ט בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-5-jerusalem-20271021@maor-orhachaim.ics
+DTSTAMP:20261225T111107Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:חול המועד סוכות ה׳
+DESCRIPTION:ירושלים\, כ׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-hoshana-raba-jerusalem-20271022@maor-orhachaim.ics
+DTSTAMP:20261225T111110Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:הושענא רבה
+DESCRIPTION:ירושלים\, כ״א בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2052,6 +2728,18 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-shmini-atzeret-jerusalem-20271023@maor-orhachaim.ics
+DTSTAMP:20261225T111115Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:שמיני עצרת ושמחת תורה
+DESCRIPTION:ירושלים\, כ״ב בְּתִשְׁרֵי תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111135Z
 DTSTART;TZID=Asia/Jerusalem:20271029T173600
@@ -2093,6 +2781,30 @@ DESCRIPTION:כ״ט בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://m
  alem
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20271031@maor-orhachaim.ics
+DTSTAMP:20261225T111138Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:ירושלים\, ל׳ בְּתִשְׁרֵי תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20271101@maor-orhachaim.ics
+DTSTAMP:20261225T111140Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:ירושלים\, א׳ בְּחֶשְׁוָן תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=11&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2270,6 +2982,30 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20271130@maor-orhachaim.ics
+DTSTAMP:20261225T111303Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:ירושלים\, ל׳ בְּחֶשְׁוָן תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-jerusalem-20271201@maor-orhachaim.ics
+DTSTAMP:20261225T111305Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:ירושלים\, א׳ בְּכִסְלֵו תשפ״ח\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=12&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
 DTSTART;TZID=Asia/Jerusalem:20271203T161900
@@ -2438,6 +3174,18 @@ SUMMARY:פרשת וישב
 DESCRIPTION:כ״ה בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusal
  em
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-1-jerusalem-20271225@maor-orhachaim.ics
+DTSTAMP:20261225T111400Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:חנוכה א׳
+DESCRIPTION:ירושלים\, כ״ה בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT

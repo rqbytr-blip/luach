@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//maor-ics//Luach HaMaor//HE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:שבת ופרשה – חיפה
+X-WR-CALNAME:שבת וחגים – חיפה
 X-WR-TIMEZONE:Asia/Jerusalem
 X-APPLE-CALENDAR-COLOR:#CDAA3F
 REFRESH-INTERVAL;VALUE=DURATION:P1D
@@ -152,6 +152,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270109@maor-orhachaim.ics
+DTSTAMP:20261225T105603Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ראש חודש שבט
+DESCRIPTION:חיפה\, א׳ בִּשְׁבָט תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105616Z
 DTSTART;TZID=Asia/Jerusalem:20270115T163900
@@ -231,6 +243,18 @@ DTEND;VALUE=DATE:20270124
 SUMMARY:פרשת בשלח
 DESCRIPTION:ט״ו בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
  orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Haifa
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-bishvat-haifa-20270123@maor-orhachaim.ics
+DTSTAMP:20261225T105640Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:ט״ו בשבט
+DESCRIPTION:חיפה\, ט״ו בִּשְׁבָט תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
@@ -320,6 +344,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270207@maor-orhachaim.ics
+DTSTAMP:20261225T105729Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:חיפה\, ל׳ בִּשְׁבָט תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270208@maor-orhachaim.ics
+DTSTAMP:20261225T105729Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:ראש חודש אדר א׳
+DESCRIPTION:חיפה\, א׳ בַּאֲדָר א׳ תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=2&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105741Z
 DTSTART;TZID=Asia/Jerusalem:20270212T170500
@@ -400,6 +448,30 @@ SUMMARY:פרשת תצוה
 DESCRIPTION:י״ג בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-katan-haifa-20270221@maor-orhachaim.ics
+DTSTAMP:20261225T105812Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:פורים קטן
+DESCRIPTION:חיפה\, י״ד בַּאֲדָר א׳ תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=2&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-katan-haifa-20270222@maor-orhachaim.ics
+DTSTAMP:20261225T105814Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:שושן פורים קטן
+DESCRIPTION:חיפה\, ט״ו בַּאֲדָר א׳ תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -488,6 +560,30 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270309@maor-orhachaim.ics
+DTSTAMP:20261225T105856Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:חיפה\, ל׳ בַּאֲדָר א׳ תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=9&cal_month=3&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270310@maor-orhachaim.ics
+DTSTAMP:20261225T105856Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ראש חודש אדר ב׳
+DESCRIPTION:חיפה\, א׳ בַּאֲדָר ב׳ תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105857Z
 DTSTART;TZID=Asia/Jerusalem:20270312T172800
@@ -568,6 +664,64 @@ SUMMARY:פרשת ויקרא
 DESCRIPTION:י״א בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
  or.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-esther-haifa-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105931Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:תענית אסתר
+DESCRIPTION:חיפה\, י״ג בַּאֲדָר ב׳ תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-esther-haifa-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105931Z
+DTSTART;TZID=Asia/Jerusalem:20270322T042500
+SUMMARY:תחילת תענית אסתר ‎4:25‎
+DESCRIPTION:חיפה\nהצום מתחיל בעלות השחר\, לפי הז
+ מן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-esther-haifa-20270322@maor-orhachaim.ics
+DTSTAMP:20261225T105931Z
+DTSTART;TZID=Asia/Jerusalem:20270322T181000
+SUMMARY:סוף תענית אסתר ‎18:10‎
+DESCRIPTION:חיפה\nהוצב לפי זמן צאת הכוכבים שבלו
+ ח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-purim-haifa-20270323@maor-orhachaim.ics
+DTSTAMP:20261225T105942Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:פורים
+DESCRIPTION:חיפה\, י״ד בַּאֲדָר ב׳ תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=3&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shushan-purim-haifa-20270324@maor-orhachaim.ics
+DTSTAMP:20261225T105943Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:שושן פורים
+DESCRIPTION:חיפה\, ט״ו בַּאֲדָר ב׳ תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -656,6 +810,18 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270408@maor-orhachaim.ics
+DTSTAMP:20261225T110040Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:ראש חודש ניסן
+DESCRIPTION:חיפה\, א׳ בְּנִיסָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=4&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110040Z
 DTSTART;TZID=Asia/Jerusalem:20270409T184800
@@ -740,6 +906,18 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-pesach-haifa-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:ערב פסח
+DESCRIPTION:חיפה\, י״ד בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110124Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185700
@@ -769,6 +947,30 @@ SUMMARY:צאת ר"ת ‎20:38‎
 DESCRIPTION:חיפה\, י״ד בְּנִיסָן תשפ״ז\nצאת ר"ת: 
  20:38
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-haifa-20270422@maor-orhachaim.ics
+DTSTAMP:20261225T110133Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:פסח
+DESCRIPTION:חיפה\, ט״ו בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-1-haifa-20270423@maor-orhachaim.ics
+DTSTAMP:20261225T110133Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:חול המועד פסח א׳
+DESCRIPTION:חיפה\, ט״ז בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -818,6 +1020,54 @@ URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-chm-2-haifa-20270424@maor-orhachaim.ics
+DTSTAMP:20261225T110134Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:חול המועד פסח ב׳
+DESCRIPTION:חיפה\, י״ז בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-3-haifa-20270425@maor-orhachaim.ics
+DTSTAMP:20261225T110135Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:חול המועד פסח ג׳
+DESCRIPTION:חיפה\, י״ח בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-4-haifa-20270426@maor-orhachaim.ics
+DTSTAMP:20261225T110136Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:חול המועד פסח ד׳
+DESCRIPTION:חיפה\, י״ט בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-chm-5-haifa-20270427@maor-orhachaim.ics
+DTSTAMP:20261225T110145Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:חול המועד פסח ה׳
+DESCRIPTION:חיפה\, כ׳ בְּנִיסָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110145Z
 DTSTART;TZID=Asia/Jerusalem:20270427T190100
@@ -847,6 +1097,18 @@ SUMMARY:צאת ר"ת ‎20:44‎
 DESCRIPTION:חיפה\, כ׳ בְּנִיסָן תשפ״ז\nצאת ר"ת: 20
  :44
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-pesach-7-haifa-20270428@maor-orhachaim.ics
+DTSTAMP:20261225T110145Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:שביעי של פסח
+DESCRIPTION:חיפה\, כ״א בְּנִיסָן תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -893,6 +1155,18 @@ URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270507@maor-orhachaim.ics
+DTSTAMP:20261225T110224Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:ראש חודש אייר
+DESCRIPTION:חיפה\, ל׳ בְּנִיסָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110224Z
 DTSTART;TZID=Asia/Jerusalem:20270507T190900
@@ -930,6 +1204,18 @@ DTEND;VALUE=DATE:20270509
 SUMMARY:פרשת קדשים
 DESCRIPTION:א׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
  hachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Haifa
+URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270508@maor-orhachaim.ics
+DTSTAMP:20261225T110225Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:ראש חודש אייר
+DESCRIPTION:חיפה\, א׳ בְּאִיָיר תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Haifa
 TRANSP:TRANSPARENT
@@ -977,6 +1263,18 @@ URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-pesach-sheni-haifa-20270521@maor-orhachaim.ics
+DTSTAMP:20261225T110252Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:פסח שני
+DESCRIPTION:חיפה\, י״ד בְּאִיָיר תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110252Z
 DTSTART;TZID=Asia/Jerusalem:20270521T191900
@@ -1018,6 +1316,18 @@ DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
  s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-H
  aifa
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-lag-baomer-haifa-20270525@maor-orhachaim.ics
+DTSTAMP:20261225T110305Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:ל״ג בעומר
+DESCRIPTION:חיפה\, י״ח בְּאִיָיר תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1106,6 +1416,30 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270606@maor-orhachaim.ics
+DTSTAMP:20261225T110340Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:ראש חודש סיוון
+DESCRIPTION:חיפה\, א׳ בְּסִיוָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=6&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-shavuot-haifa-20270610@maor-orhachaim.ics
+DTSTAMP:20261225T110344Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:ערב שבועות
+DESCRIPTION:חיפה\, ה׳ בְּסִיוָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110344Z
 DTSTART;TZID=Asia/Jerusalem:20270610T193000
@@ -1113,6 +1447,18 @@ SUMMARY:הדלקת נרות ‎19:30‎
 DESCRIPTION:חיפה\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת נר
  ות: 19:30
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-shavuot-haifa-20270611@maor-orhachaim.ics
+DTSTAMP:20261225T110352Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+SUMMARY:שבועות
+DESCRIPTION:חיפה\, ו׳ בְּסִיוָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1288,6 +1634,30 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270705@maor-orhachaim.ics
+DTSTAMP:20261225T110449Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:חיפה\, ל׳ בְּסִיוָן תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=5&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270706@maor-orhachaim.ics
+DTSTAMP:20261225T110500Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:ראש חודש תמוז
+DESCRIPTION:חיפה\, א׳ בְּתַמּוּז תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=6&cal_month=7&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110503Z
 DTSTART;TZID=Asia/Jerusalem:20270709T193400
@@ -1368,6 +1738,40 @@ SUMMARY:פרשת בלק
 DESCRIPTION:י״ב בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-tamuz-haifa-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110545Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:צום י״ז בתמוז
+DESCRIPTION:חיפה\, י״ז בְּתַמּוּז תשפ״ז\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-tamuz-haifa-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110545Z
+DTSTART;TZID=Asia/Jerusalem:20270722T041900
+SUMMARY:תחילת צום י״ז בתמוז ‎4:19‎
+DESCRIPTION:חיפה\nהצום מתחיל בעלות השחר\, לפי הז
+ מן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-tamuz-haifa-20270722@maor-orhachaim.ics
+DTSTAMP:20261225T110545Z
+DTSTART;TZID=Asia/Jerusalem:20270722T200500
+SUMMARY:סוף צום י״ז בתמוז ‎20:05‎
+DESCRIPTION:חיפה\nהוצב לפי זמן צאת הכוכבים שבלו
+ ח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1457,6 +1861,18 @@ URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270804@maor-orhachaim.ics
+DTSTAMP:20261225T110631Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:ראש חודש אב
+DESCRIPTION:חיפה\, א׳ בְּאָב תשפ״ז\nנקבע לפי התא
+ ריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=8&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110648Z
 DTSTART;TZID=Asia/Jerusalem:20270806T191700
@@ -1499,6 +1915,40 @@ URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fast-av-haifa-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110703Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:תשעה באב
+DESCRIPTION:חיפה\, ט׳ בְּאָב תשפ״ז\nנקבע לפי התא
+ ריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-av-haifa-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110703Z
+DTSTART;TZID=Asia/Jerusalem:20270811T193200
+SUMMARY:תחילת תשעה באב ‎19:32‎
+DESCRIPTION:חיפה\nהצום מתחיל בשקיעה של ערב הצום
+ \, לפי זמן השקיעה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-av-haifa-20270812@maor-orhachaim.ics
+DTSTAMP:20261225T110703Z
+DTSTART;TZID=Asia/Jerusalem:20270812T194800
+SUMMARY:סוף תשעה באב ‎19:48‎
+DESCRIPTION:חיפה\nהוצב לפי זמן צאת הכוכבים שבלו
+ ח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=12&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110707Z
 DTSTART;TZID=Asia/Jerusalem:20270813T191000
@@ -1537,6 +1987,18 @@ SUMMARY:פרשת ואתחנן
 DESCRIPTION:י״א בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-tu-beav-haifa-20270818@maor-orhachaim.ics
+DTSTAMP:20261225T110721Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+SUMMARY:ט״ו באב
+DESCRIPTION:חיפה\, ט״ו בְּאָב תשפ״ז\nנקבע לפי הת
+ אריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1622,6 +2084,30 @@ DESCRIPTION:כ״ה בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
  aim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270902@maor-orhachaim.ics
+DTSTAMP:20261225T110807Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:ראש חודש אלול
+DESCRIPTION:חיפה\, ל׳ בְּאָב תשפ״ז\nנקבע לפי התא
+ ריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20270903@maor-orhachaim.ics
+DTSTAMP:20261225T110807Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:ראש חודש אלול
+DESCRIPTION:חיפה\, א׳ בֶּאֱלוּל תשפ״ז\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
+ y=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1800,6 +2286,18 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-rosh-hashana-haifa-20271001@maor-orhachaim.ics
+DTSTAMP:20261225T111004Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:ערב ראש השנה
+DESCRIPTION:חיפה\, כ״ט בֶּאֱלוּל תשפ״ז\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111004Z
 DTSTART;TZID=Asia/Jerusalem:20271001T180800
@@ -1846,6 +2344,64 @@ URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-hashana-1-haifa-20271002@maor-orhachaim.ics
+DTSTAMP:20261225T111004Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:ראש השנה א׳
+DESCRIPTION:חיפה\, א׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-hashana-2-haifa-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111006Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:ראש השנה ב׳
+DESCRIPTION:חיפה\, ב׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-gedalia-haifa-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111015Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:צום גדליה
+DESCRIPTION:חיפה\, ג׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-start-gedalia-haifa-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111015Z
+DTSTART;TZID=Asia/Jerusalem:20271004T052100
+SUMMARY:תחילת צום גדליה ‎5:21‎
+DESCRIPTION:חיפה\nהצום מתחיל בעלות השחר\, לפי הז
+ מן שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-end-gedalia-haifa-20271004@maor-orhachaim.ics
+DTSTAMP:20261225T111015Z
+DTSTART;TZID=Asia/Jerusalem:20271004T183800
+SUMMARY:סוף צום גדליה ‎18:38‎
+DESCRIPTION:חיפה\nהוצב לפי זמן צאת הכוכבים שבלו
+ ח. הלוח עצמו לא מפרסם שעת סיום לצום.
+URL:https://maor.orhachaim.org/?cal_day=4&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111023Z
 DTSTART;TZID=Asia/Jerusalem:20271008T175900
@@ -1888,6 +2444,18 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-erev-kippur-haifa-20271010@maor-orhachaim.ics
+DTSTAMP:20261225T111036Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:ערב יום הכיפורים
+DESCRIPTION:חיפה\, ט׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271010T175600
@@ -1902,7 +2470,7 @@ BEGIN:VEVENT
 UID:motzei-haifa-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271011T184600
-SUMMARY:צאת החג ‎18:46‎
+SUMMARY:צאת יום הכיפורים ‎18:46‎
 DESCRIPTION:חיפה\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת שב
  ת: 18:46
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
@@ -1917,6 +2485,30 @@ SUMMARY:צאת ר"ת ‎19:26‎
 DESCRIPTION:חיפה\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת ר"ת
  : 19:26
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-kippur-haifa-20271011@maor-orhachaim.ics
+DTSTAMP:20261225T111037Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:יום הכיפורים
+DESCRIPTION:חיפה\, י׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-erev-sukkot-haifa-20271015@maor-orhachaim.ics
+DTSTAMP:20261225T111052Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:ערב סוכות
+DESCRIPTION:חיפה\, י״ד בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1962,6 +2554,90 @@ DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
  מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
  7&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-haifa-20271016@maor-orhachaim.ics
+DTSTAMP:20261225T111052Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:סוכות
+DESCRIPTION:חיפה\, ט״ו בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-1-haifa-20271017@maor-orhachaim.ics
+DTSTAMP:20261225T111053Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+SUMMARY:חול המועד סוכות א׳
+DESCRIPTION:חיפה\, ט״ז בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=17&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-2-haifa-20271018@maor-orhachaim.ics
+DTSTAMP:20261225T111056Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:חול המועד סוכות ב׳
+DESCRIPTION:חיפה\, י״ז בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=18&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-3-haifa-20271019@maor-orhachaim.ics
+DTSTAMP:20261225T111101Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:חול המועד סוכות ג׳
+DESCRIPTION:חיפה\, י״ח בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=19&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-4-haifa-20271020@maor-orhachaim.ics
+DTSTAMP:20261225T111103Z
+DTSTART;VALUE=DATE:20271020
+DTEND;VALUE=DATE:20271021
+SUMMARY:חול המועד סוכות ד׳
+DESCRIPTION:חיפה\, י״ט בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=20&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-sukkot-chm-5-haifa-20271021@maor-orhachaim.ics
+DTSTAMP:20261225T111104Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:חול המועד סוכות ה׳
+DESCRIPTION:חיפה\, כ׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-hoshana-raba-haifa-20271022@maor-orhachaim.ics
+DTSTAMP:20261225T111105Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:הושענא רבה
+DESCRIPTION:חיפה\, כ״א בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2014,6 +2690,18 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-shmini-atzeret-haifa-20271023@maor-orhachaim.ics
+DTSTAMP:20261225T111107Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:שמיני עצרת ושמחת תורה
+DESCRIPTION:חיפה\, כ״ב בְּתִשְׁרֵי תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271029T173500
@@ -2053,6 +2741,30 @@ DESCRIPTION:כ״ט בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://m
  aor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20271031@maor-orhachaim.ics
+DTSTAMP:20261225T111134Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:חיפה\, ל׳ בְּתִשְׁרֵי תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=10&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20271101@maor-orhachaim.ics
+DTSTAMP:20261225T111136Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:ראש חודש חשוון
+DESCRIPTION:חיפה\, א׳ בְּחֶשְׁוָן תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=11&cal_year=2027&cal_ci
+ ty=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2224,6 +2936,30 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20271130@maor-orhachaim.ics
+DTSTAMP:20261225T111259Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:חיפה\, ל׳ בְּחֶשְׁוָן תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=11&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-haifa-20271201@maor-orhachaim.ics
+DTSTAMP:20261225T111300Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:ראש חודש כסלו
+DESCRIPTION:חיפה\, א׳ בְּכִסְלֵו תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=12&cal_year=2027&cal_ci
+ ty=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-haifa-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111307Z
 DTSTART;TZID=Asia/Jerusalem:20271203T161700
@@ -2387,6 +3123,18 @@ DTEND;VALUE=DATE:20271226
 SUMMARY:פרשת וישב
 DESCRIPTION:כ״ה בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
  r.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Haifa
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-1-haifa-20271225@maor-orhachaim.ics
+DTSTAMP:20261225T111356Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:חנוכה א׳
+DESCRIPTION:חיפה\, כ״ה בְּכִסְלֵו תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
 TRANSP:TRANSPARENT
