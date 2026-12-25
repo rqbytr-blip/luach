@@ -1,0 +1,270 @@
+#!/usr/bin/env python3
+"""לוח המאור (ישיבת אור החיים) -> חמישה יומני iCalendar. ספרייה סטנדרטית בלבד.
+
+  python3 maor_ics.py                 איסוף ימים חסרים לשנה קדימה + הפקה
+  python3 maor_ics.py --refresh       איסוף מחדש של כל הטווח + הפקה
+  python3 maor_ics.py --build-only    הפקה מהנתונים השמורים
+"""
+import argparse, html, json, re, sys, threading, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parent
+DATA, OUT = ROOT / "data", ROOT / "ics"
+BASE = "https://maor.orhachaim.org/"
+CITIES = {  # ערכי cal_city מתוך בורר הערים באתר
+    "jerusalem": ("IL-Jerusalem", "ירושלים"),
+    "tel-aviv": ("IL-Tel Aviv", "תל אביב"),
+    "haifa": ("IL-Haifa", "חיפה"),
+    "beer-sheva": ("IL-Be'er Sheva", "באר שבע"),
+}
+TZ = "Asia/Jerusalem"
+# שבתות שבהן הכיתוב במקור חריג. הכותרת נשארת כבמקור; ההערה נוספת לתיאור בלבד.
+PARASHA_NOTES = {
+    "2027-05-22": "הכיתוב במקור מחליף את שם הפרשה. לפי רצף הפרשות זו שבת פרשת בהר.",
+    "2027-06-12": "הכיתוב במקור מחליף את שם הפרשה. התאריך הוא ז׳ בסיוון, ולפי רצף הפרשות בארץ ישראל זו שבת פרשת נשא.",
+    "2027-09-04": "הכיתוב במקור מחליף את שם הפרשה. לפי רצף הפרשות זו שבת פרשת שופטים.",
+    "2027-10-02": "לפי התאריך העברי בעמוד המקור, שבת זו היא א׳ בתשרי, ראש השנה עצמו.",
+    "2027-10-16": "לפי התאריך העברי בעמוד המקור, שבת זו היא ט״ו בתשרי, חג הסוכות עצמו.",
+    "2027-10-23": "לפי התאריך העברי בעמוד המקור, שבת זו היא כ״ב בתשרי, שמיני עצרת ושמחת תורה.",
+}
+
+
+def url_for(d, code):
+    return f"{BASE}?cal_day={d.day}&cal_month={d.month}&cal_year={d.year}&cal_city={quote(code)}"
+
+
+def clean(s):
+    s = html.unescape(html.unescape(re.sub(r"<[^>]+>", "", s)))
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def pairs(pattern, text):
+    return [[clean(a), clean(b)] for a, b in re.findall(pattern, text, re.S)]
+
+
+def parse(text, d, code):
+    """מחלץ את הזמנים; זורק ValueError אם העמוד אינו של העיר והתאריך שהתבקשו."""
+    titles = set(re.findall(r'or-hachiem-times-date">\s*(.*?)\s*/\s*(\d{4}-\d\d-\d\d)\s*<', text))
+    if {t[1] for t in titles} != {d.isoformat()}:
+        raise ValueError(f"תאריך בעמוד: {titles}")
+    selected = set(re.findall(r"<button type=\"button\" name=\"([^>]*?)\"\s*class='selected'", text))
+    active = {html.unescape(c) for c in re.findall(
+        r'orh-city-btn active"\s*href="[^"]*"\s*data-city="([^"]*)"', text)}
+    if selected != {code} or active != {code}:
+        raise ValueError(f"עיר בעמוד: {selected} {active}")
+    body = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    rec = {
+        "date": d.isoformat(), "city": code, "hebrew": clean(next(iter(titles))[0]),
+        "daily": pairs(r'or_hachiem-times-title[^>]*>(.*?)</span>\s*<span class="or_hachiem-times-time[^>]*>(.*?)</span>', body),
+        "weekly": pairs(r'<span class="shabbot-times-desc">(.*?)</span>\s*<span class="shabbot-times-time">(.*?)</span>', body),
+        "shabbat": pairs(r'<td class="shabbot-times-desc">(.*?)</td>\s*<td class="shabbot-times-time">(.*?)</td>', body),
+        "parasha": [clean(p) for p in re.findall(r'<div class="orh-parasha">(.*?)</div>', body, re.S)],
+        "fetched": datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+    }
+    if not rec["daily"]:
+        raise ValueError("אין זמני יום בעמוד")
+    return rec
+
+
+def load(key):
+    recs, f = {}, DATA / f"{key}.jsonl"
+    if f.exists():
+        for line in f.read_text("utf-8").splitlines():
+            try:
+                r = json.loads(line)
+                recs[r["date"]] = r  # הרשומה האחרונה קובעת
+            except ValueError:
+                pass  # שורה קטועה מהרצה שנעצרה
+    return recs
+
+
+def collect(key, days, workers, refresh):
+    code = CITIES[key][0]
+    have = {} if refresh else load(key)
+    todo = [d for d in days if d.isoformat() not in have]
+    failed, lock = [], threading.Lock()
+    DATA.mkdir(exist_ok=True)
+    with open(DATA / f"{key}.jsonl", "a", encoding="utf-8") as f:
+        def one(d):
+            err = None
+            for n in range(4):
+                try:
+                    req = urllib.request.Request(url_for(d, code), headers={"User-Agent": "Mozilla/5.0 (calendar export)"})
+                    with urllib.request.urlopen(req, timeout=60) as r:
+                        rec = parse(r.read().decode("utf-8"), d, code)
+                    with lock:
+                        f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
+                    return
+                except Exception as e:
+                    err = e
+                    time.sleep(5 * 2 ** n)
+            with lock:
+                failed.append((d.isoformat(), str(err)))
+        with ThreadPoolExecutor(workers) as ex:
+            list(ex.map(one, todo))
+    print(f"{key}: נאספו {len(todo) - len(failed)}/{len(todo)}, נכשלו {len(failed)}", *failed, flush=True)
+
+
+# ---------- iCalendar ----------
+def esc(s):
+    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+
+
+def fold(line):
+    out, cur, size, limit = [], "", 0, 75
+    for ch in line:
+        n = len(ch.encode())
+        if size + n > limit:
+            out.append(cur); cur, size, limit = "", 0, 74
+        cur += ch; size += n
+    return "\r\n ".join(out + [cur])
+
+
+VTZ = """BEGIN:VTIMEZONE
+TZID:Asia/Jerusalem
+BEGIN:STANDARD
+DTSTART:20131027T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0200
+TZNAME:IST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20130329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=FR;BYMONTHDAY=23,24,25,26,27,28,29
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0300
+TZNAME:IDT
+END:DAYLIGHT
+END:VTIMEZONE""".split("\n")
+
+
+def event(uid, stamp, start, summary, desc, url):
+    return ["BEGIN:VEVENT", f"UID:{uid}@maor-orhachaim.ics", f"DTSTAMP:{stamp}", *start,
+            f"SUMMARY:{esc(summary)}", f"DESCRIPTION:{esc(desc)}", f"URL:{url}",
+            "TRANSP:TRANSPARENT", "END:VEVENT"]
+
+
+def allday(d):
+    return [f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + timedelta(1):%Y%m%d}"]
+
+
+def write(name, title, events, tz):
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//maor-ics//Luach HaMaor//HE", "CALSCALE:GREGORIAN",
+             "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(title)}", f"X-WR-TIMEZONE:{TZ}",
+             "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
+    lines += (VTZ if tz else []) + [l for e in events for l in e] + ["END:VCALENDAR"]
+    OUT.mkdir(exist_ok=True)
+    (OUT / name).write_bytes(("\r\n".join(map(fold, lines)) + "\r\n").encode("utf-8"))
+    print(f"ics/{name}: {len(events)} אירועים")
+
+
+FRAC = {"": 0, "¼": 15, "½": 30, "¾": 45}
+
+
+def clock(s):
+    m = re.fullmatch(r"(\d{1,2}):(\d\d)([¼½¾]?)", s)
+    return m and (int(m[1]), int(m[2]), FRAC[m[3]])
+
+
+def minutes(s):
+    m = re.match(r"(\d{1,2}):(\d\d)", s)
+    return int(m[1]) * 60 + int(m[2])
+
+
+def clock_note(d, rec):
+    """האתר מחליף את הזמנים השבועיים בבת אחת, ולכן במעבר שעון הם עלולים להיות בשעון אחר."""
+    v, z = dict(rec["weekly"]), dict(rec["daily"])
+    noon = v.get("חצות היום והלילה")
+    if not (noon and "הנץ החמה" in z and "שקיעה" in z):
+        return None
+    mid = (minutes(z["הנץ החמה"]) + minutes(z["שקיעה"])) / 2
+    if abs(minutes(noon) - mid) < 30:
+        return None
+    return ("הערת היומן (לא מהמקור): מעבר שעון. הזמנים השבועיים מוצגים כאן כפי שפורסמו בעמוד, "
+            "אך נראה שהם נקובים בשעון " + ("חורף" if minutes(noon) < mid else "קיץ") + " ולכן מוסטים בשעה.")
+
+
+def build(days):
+    issues, data = [], {k: load(k) for k in CITIES}
+    for key, (code, name) in CITIES.items():
+        evs = []
+        for iso, r in sorted(data[key].items()):
+            d, u = date.fromisoformat(iso), url_for(date.fromisoformat(iso), code)
+            row = lambda ps: [f"{a}: {b}" for a, b in ps]
+            desc = [r["hebrew"], "", "זמני היום", *row(r["daily"])]
+            if r["weekly"]:
+                desc += ["", "זמנים שבועיים", *row(r["weekly"])]
+            else:
+                desc += ["", "הערת היומן (לא מהמקור): בעמוד של תאריך זה לא פורסמו זמנים שבועיים."]
+                issues.append(f"{iso} {name}: אין זמנים שבועיים בעמוד")
+            note = clock_note(d, r)
+            if note:
+                desc += ["", note]; issues.append(f"{iso} {name}: זמנים שבועיים בשעון אחר")
+            for a, b in r["daily"] + r["weekly"] + r["shabbat"]:
+                if not re.match(r"\d{1,2}:\d\d", b):
+                    issues.append(f"{iso} {name}: ערך לא צפוי {a}={b!r}")
+            if len(r["daily"]) != 7:
+                issues.append(f"{iso} {name}: {len(r['daily'])} זמני יום במקום 7")
+            evs.append(event(f"zmanim-{key}-{d:%Y%m%d}", r["fetched"], allday(d),
+                             f"זמני היום – {name}", "\n".join(desc + ["", f"מקור: {u}"]), u))
+            if d.weekday() == 4:
+                # הבלוק מתחלף בשבת, לכן ההדלקה של שישי היא זו שבעמוד של שישי עצמו
+                t = clock(dict(r["shabbat"]).get("הדלקת נרות", ""))
+                if not t:
+                    issues.append(f"{iso} {name}: אין הדלקת נרות"); continue
+                sat = data[key].get((d + timedelta(1)).isoformat())
+                head = sat["parasha"][:1] if sat else []
+                desc = head + row(r["shabbat"]) + ["", f"מקור: {u}"]
+                evs.append(event(f"candles-{key}-{d:%Y%m%d}", r["fetched"],
+                                 [f"DTSTART;TZID={TZ}:{d:%Y%m%d}T{t[0]:02}{t[1]:02}{t[2]:02}"],
+                                 f"כניסת שבת – {name}", "\n".join(desc), u))
+        write(f"or-hachaim-{key}.ics", f"אור החיים – {name}", evs, True)
+        issues += [f"{d} {name}: חסר יום" for d in days if d.isoformat() not in data[key]]
+    evs = []
+    for iso in sorted(set().union(*data.values())):
+        d = date.fromisoformat(iso)
+        if d.weekday() != 5:
+            continue
+        recs = [(k, data[k][iso]) for k in CITIES if iso in data[k]]
+        names = {tuple(r["parasha"]) for _, r in recs}
+        if len(names) != 1 or not next(iter(names)):
+            issues.append(f"{iso}: שם פרשה חסר או שונה בין הערים {names}")
+        named = next(((k, r) for k, r in recs if r["parasha"]), None)
+        if not named:
+            continue
+        k, r = named
+        u = url_for(d, CITIES[k][0])
+        extra = PARASHA_NOTES.get(iso)
+        extra = f"\n\nהערת היומן (לא מהמקור): {extra}" if extra else ""
+        evs.append(event(f"parasha-{d:%Y%m%d}", r["fetched"], allday(d), " | ".join(r["parasha"]),
+                         f"{r['hebrew']}{extra}\n\nמקור: {u}", u))
+    write("parasha.ics", "פרשת השבוע", evs, False)
+    (OUT / "report.txt").write_text("\n".join(issues) + "\n", "utf-8")
+    print(f"חריגות: {len(issues)} (פירוט ב-ics/report.txt)")
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--start", type=date.fromisoformat, default=date.today())
+    p.add_argument("--days", type=int, default=366)
+    p.add_argument("--city", choices=CITIES)
+    p.add_argument("--workers", type=int, default=4, help="בקשות במקביל לכל עיר")
+    p.add_argument("--refresh", action="store_true")
+    p.add_argument("--build-only", action="store_true")
+    p.add_argument("--fetch-only", action="store_true")
+    a = p.parse_args()
+    days = [a.start + timedelta(i) for i in range(a.days)]
+    if not a.build_only:
+        ts = [threading.Thread(target=collect, args=(k, days, a.workers, a.refresh))
+              for k in ([a.city] if a.city else CITIES)]
+        [t.start() for t in ts]; [t.join() for t in ts]
+    if not a.fetch_only:
+        build(days)
+
+
+if __name__ == "__main__":
+    main()

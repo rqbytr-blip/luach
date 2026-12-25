@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>זמני היום ופרשת השבוע ליומן</title>
+<meta name="description" content="מנוי חינם ליומן של אייפון, אייפד ו־Mac: פרשת השבוע, כניסת שבת וזמני היום לפי לוח המאור.">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#16202c;--soft:#566373;--line:#dce1e8;--act:#17507d;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#10161d;--card:#19222c;--ink:#eef2f6;--soft:#a5b1be;--line:#2c3844;--act:#8cc4ef;--on:#0d1a26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,"SF Hebrew",Arial,sans-serif}
+main{max-width:620px;margin:auto;padding:36px 18px 48px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}h2{font-size:20px;margin:34px 0 8px}
+p{margin:0 0 12px}.soft{color:var(--soft)}
+ul.cals{list-style:none;margin:24px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.cals li{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 16px}
+.cals li+li{border-top:1px solid var(--line)}
+.name{flex:1 1 150px}.name b{display:block}.name span{color:var(--soft);font-size:15px}
+.cals a,.cals button{font:inherit;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--act);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.cals a{background:var(--act);color:var(--on);font-weight:600}.cals button{background:none;color:var(--act)}
+a{color:var(--act)}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+@media(max-width:560px){.name{flex-basis:100%}.cals a,.cals button{flex:1;justify-content:center}}
+ol{margin:0;padding-inline-start:22px}
+</style>
+</head>
+<body><main>
+<h1>זמני היום ופרשת השבוע ביומן שלך</h1>
+<p>מנוי חינם ליומן של אייפון, אייפד ו־Mac, לפי לוח המאור. בוחרים את העיר שלך, ואם רוצים גם את פרשת השבוע.</p>
+<ul class="cals" id="cals"></ul>
+<h2>איך מוסיפים באייפון</h2>
+<ol><li>פותחים את הדף הזה ב־Safari ולוחצים "הוספה ליומן".</li><li>מאשרים את המינוי. אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומן בכל המכשירים.</li></ol>
+<h2>אם הכפתור לא נפתח</h2>
+<p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
+<h2>מה יש ביומן</h2>
+<p>ביומן של כל עיר: זמני היום בכל יום, וכניסת שבת בכל יום שישי בשעה המדויקת. אין התראות.</p>
+<h2>על המקור</h2>
+<p class="soft">הזמנים נלקחו מ<a href="https://maor.orhachaim.org/">לוח המאור של ישיבת אור החיים</a>. זהו דף עצמאי ולא אתר רשמי של הישיבה. בכל אירוע יש קישור לעמוד המקור. בימים שבהם נתון חסר או חריג במקור מופיעה הערה בתיאור. לפני הסתמכות להלכה כדאי לבדוק מול המקור.</p>
+</main>
+<script>
+const cals=[["parasha","פרשת השבוע","אירוע בכל שבת"],["or-hachaim-jerusalem","ירושלים","זמני היום וכניסת שבת"],["or-hachaim-tel-aviv","תל אביב","זמני היום וכניסת שבת"],["or-hachaim-haifa","חיפה","זמני היום וכניסת שבת"],["or-hachaim-beer-sheva","באר שבע","זמני היום וכניסת שבת"]];
+const ul=document.getElementById("cals");
+for(const [f,n,s] of cals){
+  const url=new URL("ics/"+f+".ics",location.href).href,li=document.createElement("li");
+  li.innerHTML=`<div class="name"><b>${n}</b><span>${s}</span></div><a aria-label="הוספת ${n} ליומן">הוספה ליומן</a><button type="button" aria-label="העתקת הקישור של ${n}">העתקת קישור</button>`;
+  li.querySelector("a").href=url.replace(/^https?:/,"webcal:");
+  const b=li.querySelector("button");
+  b.onclick=async()=>{try{await navigator.clipboard.writeText(url);b.textContent="הועתק";setTimeout(()=>b.textContent="העתקת קישור",2000)}catch{prompt("הקישור להעתקה:",url)}};
+  ul.append(li);
+}
+</script>
+</body></html>
