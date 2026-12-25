@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>זמני היום ופרשת השבוע ליומן</title>
-<meta name="description" content="מנוי חינם ליומן של אייפון, אייפד ו־Mac: פרשת השבוע, כניסת שבת וזמני היום לפי לוח המאור.">
+<meta name="description" content="מנוי חינם ליומן של אייפון, אייפד, Mac ואנדרואיד: פרשת השבוע, כניסת שבת וזמני היום ל־30 ערים, על בסיס לוח המאור.">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#16202c;--soft:#566373;--line:#dce1e8;--act:#17507d;--on:#fff}
 @media(prefers-color-scheme:dark){:root{--bg:#10161d;--card:#19222c;--ink:#eef2f6;--soft:#a5b1be;--line:#2c3844;--act:#8cc4ef;--on:#0d1a26}}
@@ -13,9 +13,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system
 main{max-width:620px;margin:auto;padding:36px 18px 48px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}h2{font-size:20px;margin:34px 0 8px}
 p{margin:0 0 12px}.soft{color:var(--soft)}
-.cals{list-style:none;margin:24px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
-.cals>li{padding:16px}.cals>li+li{border-top:1px solid var(--line)}
-.cals h3{margin:0 0 10px;font-size:19px}
+.pick{margin:24px 0 0;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.pick label{display:block;font-weight:600;margin-bottom:8px}
+.pick select{font:inherit;width:100%;min-height:48px;padding:8px 12px;border-radius:10px;border:1px solid var(--soft);background:var(--card);color:var(--ink);margin-bottom:14px}
+.note{border-inline-start:4px solid #cdaa3f;padding:2px 12px;margin:0 0 14px}.note p{margin:0 0 6px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pair a,.pair button{font:inherit;width:100%;min-height:48px;padding:8px 10px;border-radius:10px;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
 .pair a{font-weight:600;color:#fff}.pair a.day{background:#24639b}.pair a.shabbat{background:#cdaa3f;color:#1d1705}
@@ -24,18 +25,28 @@ p{margin:0 0 12px}.soft{color:var(--soft)}
 .guide h2{margin-top:0}.guide h3{font-size:17px;margin:18px 0 6px}.guide ol{margin:0 0 12px;padding-inline-start:22px}
 .dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-inline-end:6px}
 a{color:var(--act)}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
-ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
+ol,main>ul{margin:0 0 12px;padding-inline-start:22px}
 </style>
 </head>
 <body><main>
 <h1>זמני היום ופרשת השבוע ביומן שלך</h1>
-<p>מנוי חינם ליומן של אייפון, אייפד, Mac ואנדרואיד, לפי לוח המאור. לכל עיר יש שני יומנים, כדי שאפשר יהיה לצבוע את השבת בצבע אחר.</p>
-<ul class="cals" id="cals"></ul>
+<p>מנוי חינם ליומן של אייפון, אייפד, Mac ואנדרואיד, על בסיס לוח המאור. לכל עיר יש שני יומנים, כדי שאפשר יהיה לצבוע את השבת בצבע אחר.</p>
+<section class="pick" aria-label="בחירת עיר והוספה ליומן">
+<label for="city">באיזו עיר?</label>
+<select id="city"></select>
+<div class="note" id="note" hidden>
+<p>הזמנים בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח המאור. הם חושבו בעזרת בינה מלאכותית, על בסיס הזמנים שבלוח המקורי, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.</p>
+<p id="local" hidden></p>
+<p><a href="#computed">איך חושב ומה הדיוק</a></p>
+</div>
+<div class="pair" id="pair"></div>
+<noscript>כדי לבחור עיר צריך להפעיל JavaScript בדפדפן.</noscript>
+</section>
 <p style="margin-top:16px"><a href="#sync">הוספת באייפון והיומן לא מופיע באייפד או ב־Mac?</a></p>
 <p><a href="#android">יש לך אנדרואיד? כך מוסיפים ליומן של המכשיר</a></p>
 <h2>איך מוסיפים באייפון</h2>
 <ol>
-<li>פותחים את הדף הזה ב־Safari ולוחצים "הוספת זמני היום" בעיר שלך. מאשרים את המינוי.</li>
+<li>פותחים את הדף הזה ב־Safari, בוחרים עיר ולוחצים "הוספת זמני היום". מאשרים את המינוי.</li>
 <li>חוזרים לדף, לוחצים "הוספת שבת וחגים" ומאשרים שוב.</li>
 <li>אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומנים בכל המכשירים.</li>
 </ol>
@@ -64,7 +75,7 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 <ol>
 <li>מתקינים את ICSx⁵ מ־<a href="https://play.google.com/store/apps/details?id=at.bitfire.icsdroid">Google Play</a> (בתשלום קטן למפתחים שלה) או מ־<a href="https://f-droid.org/packages/at.bitfire.icsdroid/">F-Droid</a> (חינם).</li>
 <li>פותחים אותה פעם אחת ומאשרים לה גישה ליומן.</li>
-<li>חוזרים לדף הזה ולוחצים "הוספת זמני היום" בעיר שלך. אם נשאלים באיזו אפליקציה לפתוח, בוחרים ICSx⁵.</li>
+<li>חוזרים לדף הזה, בוחרים עיר ולוחצים "הוספת זמני היום". אם נשאלים באיזו אפליקציה לפתוח, בוחרים ICSx⁵.</li>
 <li>בוחרים צבע ומאשרים. חוזרים על זה עם "הוספת שבת וחגים" ובוחרים צבע אחר.</li>
 <li>פותחים את היומן של המכשיר. אם הזמנים לא מופיעים, בודקים בתפריט שלו ששני היומנים מסומנים להצגה.</li>
 </ol>
@@ -86,7 +97,16 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 <li><b>שבת וחגים</b>: פרשת השבוע, כניסת שבת, צאת שבת, צאת ר"ת, הדלקת נרות וצאת החג, חגים, חול המועד, חנוכה, פורים, ראשי חודשים וצומות עם שעת התחלה וסיום.</li>
 </ul>
 <p>החגים והצומות נקבעים לפי התאריך העברי שבלוח ולפי המנהג בארץ ישראל. הלוח לא מפרסם שעות לצומות, ולכן תחילת הצום מוצבת בעלות השחר (בתשעה באב בשקיעה) וסופו בצאת הכוכבים, לפי הזמנים שבלוח. לזמן סיום מחמיר יותר כדאי לשאול רב. גם הדלקת הנרות לליל יום טוב שני ושעת היציאה של ראש השנה תשפ״ח, שחל בשבת וראשון, לא מתפרסמות בו ולכן אינן ביומן.</p>
-<p>טלית ותפילין, חצות, מנחה ופלג מתפרסמים בלוח כטווח לכל השבוע, למשל 11:40-43. ביומן לכל יום יש דקה משלו: ביום ראשון ובשבת בדיוק הדקה שבלוח, ובימים שביניהם חישוב לפי מהלך השמש, בתוך הטווח. בימים אלה ייתכן הפרש של דקה, ולכן לא כדאי לסמוך על הדקה האחרונה. הטווח המקורי כתוב בתיאור של כל אירוע.</p>
+<p>בירושלים, תל אביב, חיפה ובאר שבע, טלית ותפילין, חצות, מנחה ופלג מתפרסמים בלוח כטווח לכל השבוע, למשל 11:40-43. ביום ראשון ובשבת כתובה ביומן בדיוק הדקה שבלוח. הדקות של שני עד שישי אינן מופיעות בלוח: הן חושבו בעזרת בינה מלאכותית בתוך הטווח, והוצלבו עם הדקות שהלוח מדפיס לאותם תאריכים בשנים אחרות. ייתכן בהן הפרש של דקה, ולכן לא כדאי לסמוך על הדקה האחרונה. גם חצות הלילה מחושב. הטווח המקורי כתוב בתיאור של כל אירוע.</p>
+<h2 id="computed">26 ערים שאינן בלוח</h2>
+<p>לוח המאור מתפרסם לארבע ערים בלבד. בשאר הערים הזמנים אינם רשמיים: הם חושבו בעזרת בינה מלאכותית, לפי שיטת החישוב שעולה מהזמנים שבלוח ולפי מיקום העיר, גובהה וההרים שסביבה.</p>
+<p>כדי למדוד את הדיוק חישבנו באותה דרך את ארבע ערי הלוח, לפי המיקום והגובה בלבד, והשווינו למה שפורסם:</p>
+<ul>
+<li>בכ־69% מהזמנים יצאה בדיוק הדקה שבלוח, ובכ־99% ההפרש היה דקה לכל היותר.</li>
+<li>בהנץ החמה היו הפרשים של עד 2 דקות.</li>
+<li>המדידה נעשתה בארבע ערים בלבד, אותן ערים שמהן נלמדה שיטת החישוב, ולכן היא מעט אופטימית. בעיר מוקפת הרים ההפרש יכול להיות גדול יותר, בעיקר בהנץ.</li>
+</ul>
+<p>באילת, טבריה, צפת ועפולה השקיעה חושבה לאופק פתוח, ובפועל השמש נעלמת מאחורי ההרים מוקדם יותר. בעפולה ובביתר עילית הנץ הוא מישורי, כלומר לאופק פתוח, והזריחה הנראית מאוחרת יותר. הדלקת הנרות היא 20 דקות לפני השקיעה, כמו בלוח, גם במקומות שבהם נהוג להקדים יותר.</p>
 <p>חצות הלילה מופיע בשעה שלו, ולכן בשעון קיץ הוא רשום אחרי 00:00, בתאריך של היום הבא. הכי נוח לראות את הזמנים בתצוגת יום. אין התראות.</p>
 <h2>אם הכפתור לא נפתח</h2>
 <p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
@@ -102,18 +122,28 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 <p><b>ב־Mac</b>: באפליקציית לוח השנה לוחצים לחיצה ימנית על שם היומן ברשימה ובוחרים בביטול המינוי.</p>
 <p>אם היומן נשמר ב־iCloud, ההסרה במכשיר אחד מסירה אותו גם מהאחרים. כדי רק להפסיק לראות אותו לזמן מה, מורידים את הסימון ליד שמו ברשימה.</p>
 <h2>על המקור</h2>
-<p class="soft">הזמנים נלקחו מ<a href="https://maor.orhachaim.org/">לוח המאור של ישיבת אור החיים</a>. זהו דף עצמאי ולא אתר רשמי של הישיבה. בכל אירוע יש קישור לעמוד המקור. בימים שבהם נתון חסר או חריג במקור מופיעה הערה בתיאור. לפני הסתמכות להלכה כדאי לבדוק מול המקור.</p>
+<p class="soft">הזמנים בירושלים, תל אביב, חיפה ובאר שבע נלקחו מ<a href="https://maor.orhachaim.org/">לוח המאור של ישיבת אור החיים</a>, מלבד הדקות שחושבו כמפורט למעלה. בשאר הערים הם חושבו על בסיס הלוח. זהו דף עצמאי ולא אתר רשמי של הישיבה. באירועים של ארבע ערי הלוח יש קישור לעמוד המקור. גבולות הערים נלקחו מ־<a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> ונתוני הגובה ממיפוי הלוויין SRTM. בימים שבהם נתון חסר או חריג במקור מופיעה הערה בתיאור. לפני הסתמכות להלכה כדאי לבדוק מול המקור.</p>
 </main>
 <script>
-const cities=[["jerusalem","ירושלים"],["tel-aviv","תל אביב"],["haifa","חיפה"],["beer-sheva","באר שבע"]];
+const official=[["jerusalem","ירושלים"],["tel-aviv","תל אביב"],["haifa","חיפה"],["beer-sheva","באר שבע"]];
+// שם, ודגל: 1 = שקיעה לאופק פתוח, 2 = הנץ מישורי
+const computed=[["ofakim","אופקים",0],["eilat","אילת",1],["elad","אלעד",0],["ashdod","אשדוד",0],["ashkelon","אשקלון",0],["beit-shemesh","בית שמש",0],["beitar-illit","ביתר עילית",2],["bnei-brak","בני ברק",0],["bat-yam","בת ים",0],["herzliya","הרצליה",0],["hadera","חדרה",0],["holon","חולון",0],["tiberias","טבריה",1],["lod","לוד",0],["modiin","מודיעין",0],["modiin-illit","מודיעין עילית",0],["nahariya","נהריה",0],["netivot","נתיבות",0],["netanya","נתניה",0],["afula","עפולה",3],["petah-tikva","פתח תקווה",0],["safed","צפת",1],["rishon-lezion","ראשון לציון",0],["rehovot","רחובות",0],["ramat-gan","רמת גן",0],["raanana","רעננה",0]];
 const kinds=[["or-hachaim","זמני היום","day"],["shabbat","שבת וחגים","shabbat"]];
-const ul=document.getElementById("cals");
-for(const [k,city] of cities){
-  const li=document.createElement("li"),pair=document.createElement("div"),h=document.createElement("h3");
-  h.textContent=city;pair.className="pair";li.append(h,pair);
-  const links=kinds.map(([f,n,c])=>[new URL(`ics/${f}-${k}.ics`,location.href).href,n,c]);
-  for(const [url,n,c] of links){
-    const a=document.createElement("a");a.href=url.replace(/^https?:/,"webcal:");a.className=c;a.textContent="הוספת "+n;
+const $=id=>document.getElementById(id),sel=$("city"),pair=$("pair");
+for(const [label,list] of [["לפי לוח המאור",official],["מחושב בבינה מלאכותית",computed]]){
+  const g=document.createElement("optgroup");g.label=label;
+  for(const [k,city] of list)g.append(new Option(city,k));
+  sel.append(g);
+}
+function show(){
+  const k=sel.value,c=computed.find(x=>x[0]===k),city=sel.selectedOptions[0].text;
+  $("note").hidden=!c;
+  const extra=c?[c[2]&1?"השקיעה חושבה לאופק פתוח, בלי ההרים שממערב.":"",c[2]&2?"הנץ החמה הוא מישורי, לאופק פתוח.":""].filter(Boolean).join(" "):"";
+  $("local").hidden=!extra;$("local").textContent=extra;
+  pair.replaceChildren();
+  const links=kinds.map(([f,n,cl])=>[new URL(`ics/${f}-${k}.ics`,location.href.split("#")[0]).href,n,cl]);
+  for(const [url,n,cl] of links){
+    const a=document.createElement("a");a.href=url.replace(/^https?:/,"webcal:");a.className=cl;a.textContent="הוספת "+n;
     a.setAttribute("aria-label",`הוספת ${n}, ${city}, ליומן`);pair.append(a);
   }
   for(const [url,n] of links){
@@ -122,7 +152,12 @@ for(const [k,city] of cities){
     b.onclick=async()=>{try{await navigator.clipboard.writeText(url);b.textContent="הועתק";setTimeout(()=>b.textContent="העתקת קישור",2000)}catch{prompt("הקישור להעתקה:",url)}};
     pair.append(b);
   }
-  ul.append(li);
 }
+const all=[...official,...computed].map(x=>x[0]);
+let saved=new URLSearchParams(location.search).get("city");
+try{saved=saved||localStorage.getItem("city")}catch{}
+sel.value=all.includes(saved)?saved:"jerusalem";
+sel.onchange=()=>{show();try{localStorage.setItem("city",sel.value)}catch{}};
+show();
 </script>
 </body></html>
