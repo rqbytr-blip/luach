@@ -220,17 +220,36 @@ def minutes(s):
     return int(m[1]) * 60 + int(m[2])
 
 
-def clock_note(d, rec):
-    """האתר מחליף את הזמנים השבועיים בבת אחת, ולכן במעבר שעון הם עלולים להיות בשעון אחר."""
-    v, z = dict(rec["weekly"]), dict(rec["daily"])
-    noon = v.get("חצות היום והלילה")
-    if not (noon and "הנץ החמה" in z and "שקיעה" in z):
-        return None
+def clock_shift(rec):
+    """הזמנים השבועיים מתחלפים בבת אחת, ולכן ביום של מעבר שעון הם נקובים עדיין (או כבר) בשעון חורף.
+    מחזיר את ההפרש בדקות שיש להוסיף כדי להציב את אותו רגע בשעון של אותו יום."""
+    noon, z = dict(rec["weekly"]).get("חצות היום והלילה"), dict(rec["daily"])
+    if not noon:
+        return 0
     mid = (minutes(z["הנץ החמה"]) + minutes(z["שקיעה"])) / 2
-    if abs(minutes(noon) - mid) < 30:
+    diff = mid - minutes(noon)
+    return 0 if abs(diff) < 30 else 60 if diff > 0 else -60
+
+
+def span(text):
+    """'5:36-37' -> (דקות התחלה, דקות סיום); 'H:MM-MM' שבו הסיום יכול לחצות שעה או לרדת."""
+    m = re.fullmatch(r"(\d{1,2}):(\d\d)-(\d\d)", text)
+    if not m:
         return None
-    return ("הערת היומן (לא מהמקור): מעבר שעון. הזמנים השבועיים מוצגים כאן כפי שפורסמו בעמוד, "
-            "אך נראה שהם נקובים בשעון " + ("חורף" if minutes(noon) < mid else "קיץ") + " ולכן מוסטים בשעה.")
+    a = int(m[1]) * 60 + int(m[2])
+    b = min((h * 60 + int(m[3]) for h in range(int(m[1]) - 1, int(m[1]) + 2)), key=lambda x: abs(x - a))
+    return min(a, b), max(a, b)
+
+
+SLUGS = {"הנץ החמה": "netz", "שקיעה": "shkia", "עלות השחר": "alot", "צאת הכוכבים": "tzet",
+         'סו"ז ק"ש מג"א': "shma-mga", 'סו"ז ק"ש גר"א': "shma-gra", "סוף זמן תפילה": "tefila", TALLIT: "tallit",
+         "מנחה גדולה": "mincha-gedola", "מנחה קטנה": "mincha-ktana", "פלג המנחה": "plag", "חצות היום והלילה": "chatzot"}
+LRM = "\u200e"  # שומר על סדר נכון של "6:36½" בתוך שורה עברית
+
+
+def at(d, secs):
+    t = datetime(d.year, d.month, d.day) + timedelta(seconds=secs)
+    return f";TZID={TZ}:{t:%Y%m%dT%H%M%S}"
 
 
 def parasha_event(uid, d, r, u):
@@ -244,41 +263,57 @@ def build(days):
     for key, (code, name) in CITIES.items():
         evs, tallit = [], load(f"{key}-tallit")
         for iso, r in sorted(data[key].items()):
-            d, u = date.fromisoformat(iso), url_for(date.fromisoformat(iso), code)
-            row = lambda ps: [f"{a}: {b}" for a, b in ps]
-            desc = [r["hebrew"], "", "זמני היום", *row(r["daily"])]
-            if r["weekly"]:
-                t = tallit.get(iso, {}).get("tallit")
-                desc += ["", "זמנים שבועיים", *([f"{TALLIT}: {t}"] if t else []), *row(r["weekly"])]
-                if not t:
-                    issues.append(f"{iso} {name}: אין זמן טלית ותפילין")
-            else:
-                desc += ["", "הערת היומן (לא מהמקור): בעמוד של תאריך זה לא פורסמו זמנים שבועיים."]
+            d = date.fromisoformat(iso)
+            u, day, stamp = url_for(d, code), f"{key}-{d:%Y%m%d}", r["fetched"]
+
+            def point(uid, on, text, title, desc, url=u):
+                c = clock(text)
+                if not c:
+                    issues.append(f"{iso} {name}: ערך לא צפוי {title}={text!r}"); return
+                evs.append(event(f"{uid}-{day}", stamp, ["DTSTART" + at(on, c[0] * 3600 + c[1] * 60 + c[2])], title, desc, url))
+
+            missing = "" if r["weekly"] else "\nהערת היומן (לא מהמקור): בתאריך זה הלוח לא פרסם זמן טלית ותפילין, חצות, מנחה ופלג."
+            if missing:
                 issues.append(f"{iso} {name}: אין זמנים שבועיים בעמוד")
-            note = clock_note(d, r)
-            if note:
-                desc += ["", note]; issues.append(f"{iso} {name}: זמנים שבועיים בשעון אחר")
-            for a, b in r["daily"] + r["weekly"] + r["shabbat"]:
-                if not re.match(r"\d{1,2}:\d\d", b):
-                    issues.append(f"{iso} {name}: ערך לא צפוי {a}={b!r}")
-            if len(r["daily"]) != 7:
-                issues.append(f"{iso} {name}: {len(r['daily'])} זמני יום במקום 7")
-            evs.append(event(f"zmanim-{key}-{d:%Y%m%d}", r["fetched"], allday(d),
-                             f"זמני היום – {name}", "\n".join(desc + ["", f"מקור: {u}"] + (
-                                 [f"מקור לזמן טלית ותפילין: {url_for(d, code, TALLIT_PAGE)}"] if r["weekly"] and t else [])), u))
+            for label, text in r["daily"]:
+                point(SLUGS[label], d, text, f"{label} {LRM}{text}{LRM}",
+                      f"{name}, {r['hebrew']}" + (missing if label == "הנץ החמה" else ""))
+            shift = clock_shift(r)
+            if shift:
+                issues.append(f"{iso} {name}: זמנים שבועיים בשעון אחר, הוצבו לפי השעון של אותו יום")
+            t = tallit.get(iso, {}).get("tallit")
+            if r["weekly"] and not t:
+                issues.append(f"{iso} {name}: אין זמן טלית ותפילין")
+            for label, text in ([[TALLIT, t]] if t else []) + r["weekly"]:
+                sp = span(text)
+                if not sp:
+                    issues.append(f"{iso} {name}: ערך לא צפוי {label}={text!r}"); continue
+                x, y = sp[0] + shift, sp[1] + shift
+                desc = f"{name}, {r['hebrew']}\nטווח שבועי כפי שפורסם בלוח: {LRM}{text}{LRM}\nהלוח מפרסם זמן זה לכל השבוע, מתחילת השבוע ועד סופו, ולא דקה לכל יום."
+                if label == TALLIT and y > x:
+                    x = y  # תחילת זמן: מוצב בקצה המאוחר, כדי שלא יוצג לפני הזמן באף יום בשבוע
+                    desc += "\nהאירוע מוצב בקצה המאוחר של הטווח."
+                if shift:
+                    desc += "\nהערת היומן (לא מהמקור): בלוח הזמן נקוב בשעון חורף. האירוע הוצב לפי שעון קיץ, שנוהג ביום זה."
+                evs.append(event(f"{SLUGS[label]}-{day}", stamp,
+                                 ["DTSTART" + at(d, x * 60)] + (["DTEND" + at(d, y * 60)] if y > x else []),
+                                 label + ("" if shift else f" {LRM}{text}{LRM}"), desc,
+                                 url_for(d, code, TALLIT_PAGE) if label == TALLIT else u))
             if d.weekday() == 5 and r["parasha"]:
-                evs.append(parasha_event(f"parasha-{key}-{d:%Y%m%d}", d, r, u))
-            if d.weekday() == 4:
-                # הבלוק מתחלף בשבת, לכן ההדלקה של שישי היא זו שבעמוד של שישי עצמו
-                t = clock(dict(r["shabbat"]).get("הדלקת נרות", ""))
-                if not t:
+                evs.append(parasha_event(f"parasha-{day}", d, r, u))
+            # בלוק זמני השבת/חג מסתיים ביום ההדלקה: יום שישי, או ערב חג באמצע השבוע
+            tomorrow = data[key].get((d + timedelta(1)).isoformat())
+            friday, sh = d.weekday() == 4, dict(r["shabbat"])
+            if friday or (tomorrow and tomorrow["shabbat"] != r["shabbat"]):
+                if "הדלקת נרות" not in sh:
                     issues.append(f"{iso} {name}: אין הדלקת נרות"); continue
-                sat = data[key].get((d + timedelta(1)).isoformat())
-                head = sat["parasha"][:1] if sat else []
-                desc = head + row(r["shabbat"]) + ["", f"מקור: {u}"]
-                evs.append(event(f"candles-{key}-{d:%Y%m%d}", r["fetched"],
-                                 [f"DTSTART;TZID={TZ}:{d:%Y%m%d}T{t[0]:02}{t[1]:02}{t[2]:02}"],
-                                 f"כניסת שבת – {name}", "\n".join(desc), u))
+                head = tomorrow["parasha"][0] if friday and tomorrow and tomorrow["parasha"] else r["hebrew"]
+                point("candles", d, sh["הדלקת נרות"], f"{'כניסת שבת' if friday else 'הדלקת נרות'} – {name}",
+                      f"{head}\nהדלקת נרות: {sh['הדלקת נרות']}")
+                for label, slug in (("צאת שבת", "motzei"), ('צאת ר"ת', "motzei-rt")):
+                    if label in sh:
+                        title = label if friday or slug != "motzei" else "צאת החג"
+                        point(slug, d + timedelta(1), sh[label], f"{title} – {name}", f"{head}\n{label}: {sh[label]}")
         write(f"or-hachaim-{key}.ics", f"אור החיים – {name}", evs, True)
         issues += [f"{d} {name}: חסר יום" for d in days if d.isoformat() not in data[key]]
     evs = []
