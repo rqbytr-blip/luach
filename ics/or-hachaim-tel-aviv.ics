@@ -3,8 +3,9 @@ VERSION:2.0
 PRODID:-//maor-ics//Luach HaMaor//HE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:אור החיים – תל אביב
+X-WR-CALNAME:זמני היום – תל אביב
 X-WR-TIMEZONE:Asia/Jerusalem
+X-APPLE-CALENDAR-COLOR:#2F78B7
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VTIMEZONE
@@ -165,36 +166,6 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2026&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20261225@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162300
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ויחי\nהדלקת נרות: 16:23
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2026&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20261225@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T171500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ויחי\nצאת שבת: 17:15
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2026&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20261225@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T174500
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ויחי\nצאת ר"ת: 17:45
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2026&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T064500
@@ -330,18 +301,6 @@ DESCRIPTION:תל אביב\, ט״ז בְּטֵבֵת תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎11:42-45‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:פרשת ויחי
-DESCRIPTION:ט״ז בְּטֵבֵת תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -1187,36 +1146,6 @@ URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270101@maor-orhachaim.ics
-DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T162800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת שמות\nהדלקת נרות: 16:28
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270101@maor-orhachaim.ics
-DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270102T172000
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת שמות\nצאת שבת: 17:20
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270101@maor-orhachaim.ics
-DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270102T175000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת שמות\nצאת ר"ת: 17:50
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T064800
@@ -1351,18 +1280,6 @@ DESCRIPTION:תל אביב\, כ״ג בְּטֵבֵת תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎11:45-48‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:פרשת שמות
-DESCRIPTION:כ״ג בְּטֵבֵת תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -2202,36 +2119,6 @@ URL:https://maor.orhachaim.org/?cal_day=8&cal_month=1&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270108@maor-orhachaim.ics
-DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163300
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת וארא\nהדלקת נרות: 16:33
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270108@maor-orhachaim.ics
-DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת וארא\nצאת שבת: 17:25
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270108@maor-orhachaim.ics
-DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T175600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת וארא\nצאת ר"ת: 17:56
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T064800
@@ -2367,18 +2254,6 @@ DESCRIPTION:תל אביב\, א׳ בִּשְׁבָט תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎11:48-50‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:פרשת וארא
-DESCRIPTION:א׳ בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -3224,36 +3099,6 @@ URL:https://maor.orhachaim.org/?cal_day=15&cal_month=1&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270115@maor-orhachaim.ics
-DTSTAMP:20261225T105617Z
-DTSTART;TZID=Asia/Jerusalem:20270115T164000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בא\nהדלקת נרות: 16:40
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270115@maor-orhachaim.ics
-DTSTAMP:20261225T105617Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בא\nצאת שבת: 17:31
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270115@maor-orhachaim.ics
-DTSTAMP:20261225T105617Z
-DTSTART;TZID=Asia/Jerusalem:20270116T180300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בא\nצאת ר"ת: 18:03
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105628Z
 DTSTART;TZID=Asia/Jerusalem:20270116T064700
@@ -3389,18 +3234,6 @@ DESCRIPTION:תל אביב\, ח׳ בִּשְׁבָט תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎11:51-52‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105628Z
-DTSTART;VALUE=DATE:20270116
-DTEND;VALUE=DATE:20270117
-SUMMARY:פרשת בא
-DESCRIPTION:ח׳ בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -4246,36 +4079,6 @@ URL:https://maor.orhachaim.org/?cal_day=22&cal_month=1&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270122@maor-orhachaim.ics
-DTSTAMP:20261225T105641Z
-DTSTART;TZID=Asia/Jerusalem:20270122T164600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בשלח\nהדלקת נרות: 16:46
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270122@maor-orhachaim.ics
-DTSTAMP:20261225T105641Z
-DTSTART;TZID=Asia/Jerusalem:20270123T173800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בשלח\nצאת שבת: 17:38
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270122@maor-orhachaim.ics
-DTSTAMP:20261225T105641Z
-DTSTART;TZID=Asia/Jerusalem:20270123T181100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בשלח\nצאת ר"ת: 18:11
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105641Z
 DTSTART;TZID=Asia/Jerusalem:20270123T064500
@@ -4411,18 +4214,6 @@ DESCRIPTION:תל אביב\, ט״ו בִּשְׁבָט תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎11:53-54‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105641Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:פרשת בשלח
-DESCRIPTION:ט״ו בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -5268,36 +5059,6 @@ URL:https://maor.orhachaim.org/?cal_day=29&cal_month=1&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270129@maor-orhachaim.ics
-DTSTAMP:20261225T105704Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת יתרו\nהדלקת נרות: 16:52
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270129@maor-orhachaim.ics
-DTSTAMP:20261225T105704Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת יתרו\nצאת שבת: 17:44
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270129@maor-orhachaim.ics
-DTSTAMP:20261225T105704Z
-DTSTART;TZID=Asia/Jerusalem:20270130T181800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת יתרו\nצאת ר"ת: 18:18
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105704Z
 DTSTART;TZID=Asia/Jerusalem:20270130T064200
@@ -5432,18 +5193,6 @@ DESCRIPTION:תל אביב\, כ״ב בִּשְׁבָט תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎11:54-55‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105704Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-SUMMARY:פרשת יתרו
-DESCRIPTION:כ״ב בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -6283,36 +6032,6 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=2&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270205@maor-orhachaim.ics
-DTSTAMP:20261225T105731Z
-DTSTART;TZID=Asia/Jerusalem:20270205T165900
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת משפטים\nהדלקת נרות: 16:59
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=2&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270205@maor-orhachaim.ics
-DTSTAMP:20261225T105731Z
-DTSTART;TZID=Asia/Jerusalem:20270206T175100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת משפטים\nצאת שבת: 17:51
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=2&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270205@maor-orhachaim.ics
-DTSTAMP:20261225T105731Z
-DTSTART;TZID=Asia/Jerusalem:20270206T182600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת משפטים\nצאת ר"ת: 18:26
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=2&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105732Z
 DTSTART;TZID=Asia/Jerusalem:20270206T063700
@@ -6446,18 +6165,6 @@ DESCRIPTION:תל אביב\, כ״ט בִּשְׁבָט תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎11:55-55‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105732Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:פרשת משפטים
-DESCRIPTION:כ״ט בִּשְׁבָט תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -7291,36 +6998,6 @@ URL:https://maor.orhachaim.org/?cal_day=12&cal_month=2&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270212@maor-orhachaim.ics
-DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270212T170500
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת תרומה\nהדלקת נרות: 17:05
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270212@maor-orhachaim.ics
-DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270213T175700
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת תרומה\nצאת שבת: 17:57
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270212@maor-orhachaim.ics
-DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270213T183300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת תרומה\nצאת ר"ת: 18:33
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
 DTSTART;TZID=Asia/Jerusalem:20270213T063100
@@ -7455,19 +7132,6 @@ DESCRIPTION:תל אביב\, ו׳ בַּאֲדָר א׳ תשפ״ז\nטווח
   שבועי כפי שפורסם בלוח: ‎11:55-54‎\nהלוח מפר
  סם זמן זה לכל השבוע\, מתחילת השבוע ועד סופ
  ו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105746Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-SUMMARY:פרשת תרומה
-DESCRIPTION:ו׳ בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://maor
- .orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Avi
- v
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -8307,36 +7971,6 @@ URL:https://maor.orhachaim.org/?cal_day=19&cal_month=2&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270219@maor-orhachaim.ics
-DTSTAMP:20261225T105802Z
-DTSTART;TZID=Asia/Jerusalem:20270219T171100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת תצוה\nהדלקת נרות: 17:11
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270219@maor-orhachaim.ics
-DTSTAMP:20261225T105802Z
-DTSTART;TZID=Asia/Jerusalem:20270220T180300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת תצוה\nצאת שבת: 18:03
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270219@maor-orhachaim.ics
-DTSTAMP:20261225T105802Z
-DTSTART;TZID=Asia/Jerusalem:20270220T184000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת תצוה\nצאת ר"ת: 18:40
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105814Z
 DTSTART;TZID=Asia/Jerusalem:20270220T062400
@@ -8472,19 +8106,6 @@ DESCRIPTION:תל אביב\, י״ג בַּאֲדָר א׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:54-53‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105814Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:פרשת תצוה
-DESCRIPTION:י״ג בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
- or.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -9330,36 +8951,6 @@ URL:https://maor.orhachaim.org/?cal_day=26&cal_month=2&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270226@maor-orhachaim.ics
-DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270226T171700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת כי תשא\nהדלקת נרות: 17:17
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270226@maor-orhachaim.ics
-DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת כי תשא\nצאת שבת: 18:08
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270226@maor-orhachaim.ics
-DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T184700
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת כי תשא\nצאת ר"ת: 18:47
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T061700
@@ -9495,19 +9086,6 @@ DESCRIPTION:תל אביב\, כ׳ בַּאֲדָר א׳ תשפ״ז\nטווח
   שבועי כפי שפורסם בלוח: ‎11:53-52‎\nהלוח מפר
  סם זמן זה לכל השבוע\, מתחילת השבוע ועד סופ
  ו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105833Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:פרשת כי תשא
-DESCRIPTION:כ׳ בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://maor
- .orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Avi
- v
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -10353,36 +9931,6 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=3&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270305@maor-orhachaim.ics
-DTSTAMP:20261225T105846Z
-DTSTART;TZID=Asia/Jerusalem:20270305T172200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ויקהל\nהדלקת נרות: 17:22
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=3&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270305@maor-orhachaim.ics
-DTSTAMP:20261225T105846Z
-DTSTART;TZID=Asia/Jerusalem:20270306T181400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ויקהל\nצאת שבת: 18:14
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=3&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270305@maor-orhachaim.ics
-DTSTAMP:20261225T105846Z
-DTSTART;TZID=Asia/Jerusalem:20270306T185400
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ויקהל\nצאת ר"ת: 18:54
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=3&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105847Z
 DTSTART;TZID=Asia/Jerusalem:20270306T060800
@@ -10518,19 +10066,6 @@ DESCRIPTION:תל אביב\, כ״ז בַּאֲדָר א׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:52-50‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105847Z
-DTSTART;VALUE=DATE:20270306
-DTEND;VALUE=DATE:20270307
-SUMMARY:פרשת ויקהל
-DESCRIPTION:כ״ז בַּאֲדָר א׳ תשפ״ז\n\nמקור: https://ma
- or.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -11376,36 +10911,6 @@ URL:https://maor.orhachaim.org/?cal_day=12&cal_month=3&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270312@maor-orhachaim.ics
-DTSTAMP:20261225T105914Z
-DTSTART;TZID=Asia/Jerusalem:20270312T172700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת פקודי\nהדלקת נרות: 17:27
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270312@maor-orhachaim.ics
-DTSTAMP:20261225T105914Z
-DTSTART;TZID=Asia/Jerusalem:20270313T181900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת פקודי\nצאת שבת: 18:19
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270312@maor-orhachaim.ics
-DTSTAMP:20261225T105914Z
-DTSTART;TZID=Asia/Jerusalem:20270313T190000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת פקודי\nצאת ר"ת: 19:00
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105914Z
 DTSTART;TZID=Asia/Jerusalem:20270313T055900
@@ -11541,19 +11046,6 @@ DESCRIPTION:תל אביב\, ד׳ בַּאֲדָר ב׳ תשפ״ז\nטווח
   שבועי כפי שפורסם בלוח: ‎11:50-48‎\nהלוח מפר
  סם זמן זה לכל השבוע\, מתחילת השבוע ועד סופ
  ו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105914Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:פרשת פקודי
-DESCRIPTION:ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://maor
- .orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Avi
- v
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -12399,36 +11891,6 @@ URL:https://maor.orhachaim.org/?cal_day=19&cal_month=3&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270319@maor-orhachaim.ics
-DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270319T173200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ויקרא\nהדלקת נרות: 17:32
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270319@maor-orhachaim.ics
-DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270320T182400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ויקרא\nצאת שבת: 18:24
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270319@maor-orhachaim.ics
-DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270320T190600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ויקרא\nצאת ר"ת: 19:06
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105929Z
 DTSTART;TZID=Asia/Jerusalem:20270320T055000
@@ -12564,19 +12026,6 @@ DESCRIPTION:תל אביב\, י״א בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:48-46‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105929Z
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270321
-SUMMARY:פרשת ויקרא
-DESCRIPTION:י״א בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
- or.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -13432,36 +12881,6 @@ URL:https://maor.orhachaim.org/?cal_day=26&cal_month=3&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270326@maor-orhachaim.ics
-DTSTAMP:20261225T105947Z
-DTSTART;TZID=Asia/Jerusalem:20270326T183700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת צו\nהדלקת נרות: 18:37
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270326@maor-orhachaim.ics
-DTSTAMP:20261225T105947Z
-DTSTART;TZID=Asia/Jerusalem:20270327T192800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת צו\nצאת שבת: 19:28
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270326@maor-orhachaim.ics
-DTSTAMP:20261225T105947Z
-DTSTART;TZID=Asia/Jerusalem:20270327T201300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת צו\nצאת ר"ת: 20:13
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105955Z
 DTSTART;TZID=Asia/Jerusalem:20270327T064100
@@ -13597,19 +13016,6 @@ DESCRIPTION:תל אביב\, י״ח בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:46-44‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105955Z
-DTSTART;VALUE=DATE:20270327
-DTEND;VALUE=DATE:20270328
-SUMMARY:פרשת צו
-DESCRIPTION:י״ח בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
- or.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -14455,36 +13861,6 @@ URL:https://maor.orhachaim.org/?cal_day=2&cal_month=4&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270402@maor-orhachaim.ics
-DTSTAMP:20261225T110020Z
-DTSTART;TZID=Asia/Jerusalem:20270402T184200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת שמיני\nהדלקת נרות: 18:42
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270402@maor-orhachaim.ics
-DTSTAMP:20261225T110020Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת שמיני\nצאת שבת: 19:33
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270402@maor-orhachaim.ics
-DTSTAMP:20261225T110020Z
-DTSTART;TZID=Asia/Jerusalem:20270403T201900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת שמיני\nצאת ר"ת: 20:19
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110020Z
 DTSTART;TZID=Asia/Jerusalem:20270403T063200
@@ -14620,19 +13996,6 @@ DESCRIPTION:תל אביב\, כ״ה בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:44-42‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110020Z
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-SUMMARY:פרשת שמיני
-DESCRIPTION:כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nמקור: https://ma
- or.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -15478,36 +14841,6 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=4&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270409@maor-orhachaim.ics
-DTSTAMP:20261225T110041Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת תזריע\nהדלקת נרות: 18:46
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270409@maor-orhachaim.ics
-DTSTAMP:20261225T110041Z
-DTSTART;TZID=Asia/Jerusalem:20270410T193800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת תזריע\nצאת שבת: 19:38
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270409@maor-orhachaim.ics
-DTSTAMP:20261225T110041Z
-DTSTART;TZID=Asia/Jerusalem:20270410T202500
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת תזריע\nצאת ר"ת: 20:25
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=4&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
 DTSTART;TZID=Asia/Jerusalem:20270410T062300
@@ -15643,18 +14976,6 @@ DESCRIPTION:תל אביב\, ג׳ בְּנִיסָן תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:42-40‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110043Z
-DTSTART;VALUE=DATE:20270410
-DTEND;VALUE=DATE:20270411
-SUMMARY:פרשת תזריע
-DESCRIPTION:ג׳ בְּנִיסָן תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -16500,36 +15821,6 @@ URL:https://maor.orhachaim.org/?cal_day=16&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270416@maor-orhachaim.ics
-DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270416T185100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת מצרע\nהדלקת נרות: 18:51
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270416@maor-orhachaim.ics
-DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270417T194300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת מצרע\nצאת שבת: 19:43
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270416@maor-orhachaim.ics
-DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270417T203100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת מצרע\nצאת ר"ת: 20:31
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110122Z
 DTSTART;TZID=Asia/Jerusalem:20270417T061500
@@ -16597,18 +15888,6 @@ DTSTAMP:20261225T110122Z
 DTSTART;TZID=Asia/Jerusalem:20270417T102900
 SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:תל אביב\, י׳ בְּנִיסָן תשפ״ז
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110122Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-SUMMARY:פרשת מצרע
-DESCRIPTION:י׳ בְּנִיסָן תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -16902,37 +16181,6 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270421@maor-orhachaim.ics
-DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270421T185500
-SUMMARY:הדלקת נרות – תל אביב
-DESCRIPTION:י״ד בְּנִיסָן תשפ״ז\nהדלקת נרות: 18:5
- 5
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270421@maor-orhachaim.ics
-DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194600
-SUMMARY:צאת החג – תל אביב
-DESCRIPTION:י״ד בְּנִיסָן תשפ״ז\nצאת שבת: 19:46
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270421@maor-orhachaim.ics
-DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T203600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:י״ד בְּנִיסָן תשפ״ז\nצאת ר"ת: 20:36
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110134Z
 DTSTART;TZID=Asia/Jerusalem:20270422T060900
@@ -17211,39 +16459,6 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270423T185600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת חול המועד פסח ב׳ (חוה״מ)\nהדלקת 
- נרות: 18:56
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270424T194800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת חול המועד פסח ב׳ (חוה״מ)\nצאת שב
- ת: 19:48
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270424T203700
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת חול המועד פסח ב׳ (חוה״מ)\nצאת ר"ת
- : 20:37
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110135Z
 DTSTART;TZID=Asia/Jerusalem:20270424T060700
@@ -17311,18 +16526,6 @@ DTSTAMP:20261225T110135Z
 DTSTART;TZID=Asia/Jerusalem:20270424T102600
 SUMMARY:סוף זמן תפילה ‎10:26‎
 DESCRIPTION:תל אביב\, י״ז בְּנִיסָן תשפ״ז
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;VALUE=DATE:20270424
-DTEND;VALUE=DATE:20270425
-SUMMARY:שבת חול המועד פסח ב׳ (חוה״מ)
-DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -17539,36 +16742,6 @@ DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T102500
 SUMMARY:סוף זמן תפילה ‎10:25‎
 DESCRIPTION:תל אביב\, כ׳ בְּנִיסָן תשפ״ז
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:candles-tel-aviv-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T185900
-SUMMARY:הדלקת נרות – תל אביב
-DESCRIPTION:כ׳ בְּנִיסָן תשפ״ז\nהדלקת נרות: 18:59
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195100
-SUMMARY:צאת החג – תל אביב
-DESCRIPTION:כ׳ בְּנִיסָן תשפ״ז\nצאת שבת: 19:51
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T204100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:כ׳ בְּנִיסָן תשפ״ז\nצאת ר"ת: 20:41
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -17991,36 +17164,6 @@ URL:https://maor.orhachaim.org/?cal_day=30&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270430@maor-orhachaim.ics
-DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270430T190100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת אחרי מות\nהדלקת נרות: 19:01
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270430@maor-orhachaim.ics
-DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T195300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת אחרי מות\nצאת שבת: 19:53
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270430@maor-orhachaim.ics
-DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T204400
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת אחרי מות\nצאת ר"ת: 20:44
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=4&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110156Z
 DTSTART;TZID=Asia/Jerusalem:20270501T060000
@@ -18155,18 +17298,6 @@ DESCRIPTION:תל אביב\, כ״ד בְּנִיסָן תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:38-37‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110156Z
-DTSTART;VALUE=DATE:20270501
-DTEND;VALUE=DATE:20270502
-SUMMARY:פרשת אחרי מות
-DESCRIPTION:כ״ד בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -19006,36 +18137,6 @@ URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270507@maor-orhachaim.ics
-DTSTAMP:20261225T110225Z
-DTSTART;TZID=Asia/Jerusalem:20270507T190600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת קדשים\nהדלקת נרות: 19:06
-URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270507@maor-orhachaim.ics
-DTSTAMP:20261225T110225Z
-DTSTART;TZID=Asia/Jerusalem:20270508T195800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת קדשים\nצאת שבת: 19:58
-URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270507@maor-orhachaim.ics
-DTSTAMP:20261225T110225Z
-DTSTART;TZID=Asia/Jerusalem:20270508T205000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת קדשים\nצאת ר"ת: 20:50
-URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
 DTSTART;TZID=Asia/Jerusalem:20270508T055400
@@ -19169,18 +18270,6 @@ DESCRIPTION:תל אביב\, א׳ בְּאִיָיר תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:37-37‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110226Z
-DTSTART;VALUE=DATE:20270508
-DTEND;VALUE=DATE:20270509
-SUMMARY:פרשת קדשים
-DESCRIPTION:א׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -20014,36 +19103,6 @@ URL:https://maor.orhachaim.org/?cal_day=14&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270514@maor-orhachaim.ics
-DTSTAMP:20261225T110241Z
-DTSTART;TZID=Asia/Jerusalem:20270514T191100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת אמור\nהדלקת נרות: 19:11
-URL:https://maor.orhachaim.org/?cal_day=14&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270514@maor-orhachaim.ics
-DTSTAMP:20261225T110241Z
-DTSTART;TZID=Asia/Jerusalem:20270515T200300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת אמור\nצאת שבת: 20:03
-URL:https://maor.orhachaim.org/?cal_day=14&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270514@maor-orhachaim.ics
-DTSTAMP:20261225T110241Z
-DTSTART;TZID=Asia/Jerusalem:20270515T205600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת אמור\nצאת ר"ת: 20:56
-URL:https://maor.orhachaim.org/?cal_day=14&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
 DTSTART;TZID=Asia/Jerusalem:20270515T054800
@@ -20178,18 +19237,6 @@ DESCRIPTION:תל אביב\, ח׳ בְּאִיָיר תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:37-37‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110242Z
-DTSTART;VALUE=DATE:20270515
-DTEND;VALUE=DATE:20270516
-SUMMARY:פרשת אמור
-DESCRIPTION:ח׳ בְּאִיָיר תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -21029,36 +20076,6 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270521@maor-orhachaim.ics
-DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270521T191600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת פסח שני\nהדלקת נרות: 19:16
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270521@maor-orhachaim.ics
-DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200700
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת פסח שני\nצאת שבת: 20:07
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270521@maor-orhachaim.ics
-DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T210100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת פסח שני\nצאת ר"ת: 21:01
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110300Z
 DTSTART;TZID=Asia/Jerusalem:20270522T054300
@@ -21194,21 +20211,6 @@ DESCRIPTION:תל אביב\, ט״ו בְּאִיָיר תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:37-38‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110300Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
-SUMMARY:שבת פסח שני
-DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
- א מהמקור): הכיתוב במקור מחליף את שם הפרשה.
-  לפי רצף הפרשות זו שבת פרשת בהר.\n\nמקור: http
- s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-T
- el%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -22054,36 +21056,6 @@ URL:https://maor.orhachaim.org/?cal_day=28&cal_month=5&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270528@maor-orhachaim.ics
-DTSTAMP:20261225T110319Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בחקתי\nהדלקת נרות: 19:20
-URL:https://maor.orhachaim.org/?cal_day=28&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270528@maor-orhachaim.ics
-DTSTAMP:20261225T110319Z
-DTSTART;TZID=Asia/Jerusalem:20270529T201200
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בחקתי\nצאת שבת: 20:12
-URL:https://maor.orhachaim.org/?cal_day=28&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270528@maor-orhachaim.ics
-DTSTAMP:20261225T110319Z
-DTSTART;TZID=Asia/Jerusalem:20270529T210600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בחקתי\nצאת ר"ת: 21:06
-URL:https://maor.orhachaim.org/?cal_day=28&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T054000
@@ -22219,18 +21191,6 @@ DESCRIPTION:תל אביב\, כ״ב בְּאִיָיר תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:38-39‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110321Z
-DTSTART;VALUE=DATE:20270529
-DTEND;VALUE=DATE:20270530
-SUMMARY:פרשת בחקתי
-DESCRIPTION:כ״ב בְּאִיָיר תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -23076,36 +22036,6 @@ URL:https://maor.orhachaim.org/?cal_day=4&cal_month=6&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270604@maor-orhachaim.ics
-DTSTAMP:20261225T110334Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192400
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת במדבר\nהדלקת נרות: 19:24
-URL:https://maor.orhachaim.org/?cal_day=4&cal_month=6&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270604@maor-orhachaim.ics
-DTSTAMP:20261225T110334Z
-DTSTART;TZID=Asia/Jerusalem:20270605T201600
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת במדבר\nצאת שבת: 20:16
-URL:https://maor.orhachaim.org/?cal_day=4&cal_month=6&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270604@maor-orhachaim.ics
-DTSTAMP:20261225T110334Z
-DTSTART;TZID=Asia/Jerusalem:20270605T211100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת במדבר\nצאת ר"ת: 21:11
-URL:https://maor.orhachaim.org/?cal_day=4&cal_month=6&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T053900
@@ -23173,18 +22103,6 @@ DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T101700
 SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:תל אביב\, כ״ט בְּאִיָיר תשפ״ז
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110339Z
-DTSTART;VALUE=DATE:20270605
-DTEND;VALUE=DATE:20270606
-SUMMARY:פרשת במדבר
-DESCRIPTION:כ״ט בְּאִיָיר תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -23550,16 +22468,6 @@ URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270610@maor-orhachaim.ics
-DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192700
-SUMMARY:הדלקת נרות – תל אביב
-DESCRIPTION:ה׳ בְּסִיוָן תשפ״ז\nהדלקת נרות: 19:27
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110352Z
 DTSTART;TZID=Asia/Jerusalem:20270611T053800
@@ -23699,36 +22607,6 @@ URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת שבועות\nהדלקת נרות: 19:28
-URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270612T201900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת שבועות\nצאת שבת: 20:19
-URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270612T211500
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת שבועות\nצאת ר"ת: 21:15
-URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110355Z
 DTSTART;TZID=Asia/Jerusalem:20270612T053800
@@ -23863,21 +22741,6 @@ DESCRIPTION:תל אביב\, ז׳ בְּסִיוָן תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:41-42‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110355Z
-DTSTART;VALUE=DATE:20270612
-DTEND;VALUE=DATE:20270613
-SUMMARY:שבת שבועות
-DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- התאריך הוא ז׳ בסיוון\, ולפי רצף הפרשות בא
- רץ ישראל זו שבת פרשת נשא.\n\nמקור: https://maor.orh
- achaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -24717,36 +23580,6 @@ URL:https://maor.orhachaim.org/?cal_day=18&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270618@maor-orhachaim.ics
-DTSTAMP:20261225T110409Z
-DTSTART;TZID=Asia/Jerusalem:20270618T193000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בהעלתך\nהדלקת נרות: 19:30
-URL:https://maor.orhachaim.org/?cal_day=18&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270618@maor-orhachaim.ics
-DTSTAMP:20261225T110409Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בהעלתך\nצאת שבת: 20:21
-URL:https://maor.orhachaim.org/?cal_day=18&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270618@maor-orhachaim.ics
-DTSTAMP:20261225T110409Z
-DTSTART;TZID=Asia/Jerusalem:20270619T211700
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בהעלתך\nצאת ר"ת: 21:17
-URL:https://maor.orhachaim.org/?cal_day=18&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T053800
@@ -24882,18 +23715,6 @@ DESCRIPTION:תל אביב\, י״ד בְּסִיוָן תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:42-43‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110412Z
-DTSTART;VALUE=DATE:20270619
-DTEND;VALUE=DATE:20270620
-SUMMARY:פרשת בהעלתך
-DESCRIPTION:י״ד בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -25739,36 +24560,6 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270625@maor-orhachaim.ics
-DTSTAMP:20261225T110430Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת שלח־לך\nהדלקת נרות: 19:31
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270625@maor-orhachaim.ics
-DTSTAMP:20261225T110430Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202200
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת שלח־לך\nצאת שבת: 20:22
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270625@maor-orhachaim.ics
-DTSTAMP:20261225T110430Z
-DTSTART;TZID=Asia/Jerusalem:20270626T211800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת שלח־לך\nצאת ר"ת: 21:18
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110432Z
 DTSTART;TZID=Asia/Jerusalem:20270626T054000
@@ -25903,18 +24694,6 @@ DESCRIPTION:תל אביב\, כ״א בְּסִיוָן תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:44-45‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110432Z
-DTSTART;VALUE=DATE:20270626
-DTEND;VALUE=DATE:20270627
-SUMMARY:פרשת שלח־לך
-DESCRIPTION:כ״א בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -26754,36 +25533,6 @@ URL:https://maor.orhachaim.org/?cal_day=2&cal_month=7&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270702@maor-orhachaim.ics
-DTSTAMP:20261225T110447Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת קורח\nהדלקת נרות: 19:32
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270702@maor-orhachaim.ics
-DTSTAMP:20261225T110447Z
-DTSTART;TZID=Asia/Jerusalem:20270703T202200
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת קורח\nצאת שבת: 20:22
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270702@maor-orhachaim.ics
-DTSTAMP:20261225T110447Z
-DTSTART;TZID=Asia/Jerusalem:20270703T211800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת קורח\nצאת ר"ת: 21:18
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
 DTSTART;TZID=Asia/Jerusalem:20270703T054300
@@ -26918,18 +25667,6 @@ DESCRIPTION:תל אביב\, כ״ח בְּסִיוָן תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:45-46‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110450Z
-DTSTART;VALUE=DATE:20270703
-DTEND;VALUE=DATE:20270704
-SUMMARY:פרשת קורח
-DESCRIPTION:כ״ח בְּסִיוָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -27769,36 +26506,6 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=7&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270709@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193100
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת חוקת\nהדלקת נרות: 19:31
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270709@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת חוקת\nצאת שבת: 20:21
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270709@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T211600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת חוקת\nצאת ר"ת: 21:16
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=7&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T054600
@@ -27933,18 +26640,6 @@ DESCRIPTION:תל אביב\, ה׳ בְּתַמּוּז תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:46-47‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;VALUE=DATE:20270710
-DTEND;VALUE=DATE:20270711
-SUMMARY:פרשת חוקת
-DESCRIPTION:ה׳ בְּתַמּוּז תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -28784,36 +27479,6 @@ URL:https://maor.orhachaim.org/?cal_day=16&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270716@maor-orhachaim.ics
-DTSTAMP:20261225T110527Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בלק\nהדלקת נרות: 19:28
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270716@maor-orhachaim.ics
-DTSTAMP:20261225T110527Z
-DTSTART;TZID=Asia/Jerusalem:20270717T201900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בלק\nצאת שבת: 20:19
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270716@maor-orhachaim.ics
-DTSTAMP:20261225T110527Z
-DTSTART;TZID=Asia/Jerusalem:20270717T211300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בלק\nצאת ר"ת: 21:13
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110532Z
 DTSTART;TZID=Asia/Jerusalem:20270717T055000
@@ -28947,19 +27612,6 @@ DESCRIPTION:תל אביב\, י״ב בְּתַמּוּז תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:47-47‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110532Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
-SUMMARY:פרשת בלק
-DESCRIPTION:י״ב בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -29793,36 +28445,6 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270723@maor-orhachaim.ics
-DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T192500
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת פינחס\nהדלקת נרות: 19:25
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270723@maor-orhachaim.ics
-DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת פינחס\nצאת שבת: 20:15
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270723@maor-orhachaim.ics
-DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T210900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת פינחס\nצאת ר"ת: 21:09
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110600Z
 DTSTART;TZID=Asia/Jerusalem:20270724T055500
@@ -29956,19 +28578,6 @@ DESCRIPTION:תל אביב\, י״ט בְּתַמּוּז תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:47-47‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110600Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
-SUMMARY:פרשת פינחס
-DESCRIPTION:י״ט בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -30802,36 +29411,6 @@ URL:https://maor.orhachaim.org/?cal_day=30&cal_month=7&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270730@maor-orhachaim.ics
-DTSTAMP:20261225T110621Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת מטות־מסעי\nהדלקת נרות: 19:20
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270730@maor-orhachaim.ics
-DTSTAMP:20261225T110621Z
-DTSTART;TZID=Asia/Jerusalem:20270731T201000
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת מטות־מסעי\nצאת שבת: 20:10
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270730@maor-orhachaim.ics
-DTSTAMP:20261225T110621Z
-DTSTART;TZID=Asia/Jerusalem:20270731T210300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת מטות־מסעי\nצאת ר"ת: 21:03
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
 DTSTART;TZID=Asia/Jerusalem:20270731T055900
@@ -30967,19 +29546,6 @@ DESCRIPTION:תל אביב\, כ״ו בְּתַמּוּז תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:47-46‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110620Z
-DTSTART;VALUE=DATE:20270731
-DTEND;VALUE=DATE:20270801
-SUMMARY:פרשת מטות־מסעי
-DESCRIPTION:כ״ו בְּתַמּוּז תשפ״ז\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -31825,36 +30391,6 @@ URL:https://maor.orhachaim.org/?cal_day=6&cal_month=8&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270806@maor-orhachaim.ics
-DTSTAMP:20261225T110653Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191500
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת דברים\nהדלקת נרות: 19:15
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=8&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270806@maor-orhachaim.ics
-DTSTAMP:20261225T110653Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת דברים\nצאת שבת: 20:05
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=8&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270806@maor-orhachaim.ics
-DTSTAMP:20261225T110653Z
-DTSTART;TZID=Asia/Jerusalem:20270807T205600
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת דברים\nצאת ר"ת: 20:56
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=8&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110654Z
 DTSTART;TZID=Asia/Jerusalem:20270807T060400
@@ -31990,18 +30526,6 @@ DESCRIPTION:תל אביב\, ד׳ בְּאָב תשפ״ז\nטווח שבוע
  י כפי שפורסם בלוח: ‎12:46-45‎\nהלוח מפרסם זמ
  ן זה לכל השבוע\, מתחילת השבוע ועד סופו\, ול
  א דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110654Z
-DTSTART;VALUE=DATE:20270807
-DTEND;VALUE=DATE:20270808
-SUMMARY:פרשת דברים
-DESCRIPTION:ד׳ בְּאָב תשפ״ז\n\nמקור: https://maor.orhachai
- m.org/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -32847,36 +31371,6 @@ URL:https://maor.orhachaim.org/?cal_day=13&cal_month=8&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270813@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270813T190800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ואתחנן\nהדלקת נרות: 19:08
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270813@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T195800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ואתחנן\nצאת שבת: 19:58
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270813@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T204800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ואתחנן\nצאת ר"ת: 20:48
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T060900
@@ -33012,18 +31506,6 @@ DESCRIPTION:תל אביב\, י״א בְּאָב תשפ״ז\nטווח שבו
  עי כפי שפורסם בלוח: ‎12:45-44‎\nהלוח מפרסם ז
  מן זה לכל השבוע\, מתחילת השבוע ועד סופו\, ו
  לא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;VALUE=DATE:20270814
-DTEND;VALUE=DATE:20270815
-SUMMARY:פרשת ואתחנן
-DESCRIPTION:י״א בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
- aim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -33869,36 +32351,6 @@ URL:https://maor.orhachaim.org/?cal_day=20&cal_month=8&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270820@maor-orhachaim.ics
-DTSTAMP:20261225T110732Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת עקב\nהדלקת נרות: 19:00
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270820@maor-orhachaim.ics
-DTSTAMP:20261225T110732Z
-DTSTART;TZID=Asia/Jerusalem:20270821T195000
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת עקב\nצאת שבת: 19:50
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270820@maor-orhachaim.ics
-DTSTAMP:20261225T110732Z
-DTSTART;TZID=Asia/Jerusalem:20270821T204000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת עקב\nצאת ר"ת: 20:40
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110736Z
 DTSTART;TZID=Asia/Jerusalem:20270821T061300
@@ -34034,18 +32486,6 @@ DESCRIPTION:תל אביב\, י״ח בְּאָב תשפ״ז\nטווח שבו
  עי כפי שפורסם בלוח: ‎12:44-42‎\nהלוח מפרסם ז
  מן זה לכל השבוע\, מתחילת השבוע ועד סופו\, ו
  לא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110736Z
-DTSTART;VALUE=DATE:20270821
-DTEND;VALUE=DATE:20270822
-SUMMARY:פרשת עקב
-DESCRIPTION:י״ח בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
- aim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -34891,36 +33331,6 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=8&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270827@maor-orhachaim.ics
-DTSTAMP:20261225T110752Z
-DTSTART;TZID=Asia/Jerusalem:20270827T185200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ראה\nהדלקת נרות: 18:52
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270827@maor-orhachaim.ics
-DTSTAMP:20261225T110752Z
-DTSTART;TZID=Asia/Jerusalem:20270828T194200
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ראה\nצאת שבת: 19:42
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270827@maor-orhachaim.ics
-DTSTAMP:20261225T110752Z
-DTSTART;TZID=Asia/Jerusalem:20270828T203000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ראה\nצאת ר"ת: 20:30
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110804Z
 DTSTART;TZID=Asia/Jerusalem:20270828T061800
@@ -35056,18 +33466,6 @@ DESCRIPTION:תל אביב\, כ״ה בְּאָב תשפ״ז\nטווח שבו
  עי כפי שפורסם בלוח: ‎12:42-40‎\nהלוח מפרסם ז
  מן זה לכל השבוע\, מתחילת השבוע ועד סופו\, ו
  לא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110804Z
-DTSTART;VALUE=DATE:20270828
-DTEND;VALUE=DATE:20270829
-SUMMARY:פרשת ראה
-DESCRIPTION:כ״ה בְּאָב תשפ״ז\n\nמקור: https://maor.orhach
- aim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -35913,38 +34311,6 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270903@maor-orhachaim.ics
-DTSTAMP:20261225T110815Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת ראש השנה למעשר בהמה\nהדלקת נרות
- : 18:44
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270903@maor-orhachaim.ics
-DTSTAMP:20261225T110815Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193300
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת ראש השנה למעשר בהמה\nצאת שבת: 19:3
- 3
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270903@maor-orhachaim.ics
-DTSTAMP:20261225T110815Z
-DTSTART;TZID=Asia/Jerusalem:20270904T202000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת ראש השנה למעשר בהמה\nצאת ר"ת: 20:20
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T062200
@@ -36080,21 +34446,6 @@ DESCRIPTION:תל אביב\, ב׳ בֶּאֱלוּל תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:39-37‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
- y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110818Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270905
-SUMMARY:שבת ראש השנה למעשר בהמה
-DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- לפי רצף הפרשות זו שבת פרשת שופטים.\n\nמקור:
-  https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_city=
- IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -36940,36 +35291,6 @@ URL:https://maor.orhachaim.org/?cal_day=10&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270910@maor-orhachaim.ics
-DTSTAMP:20261225T110852Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183400
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת כי־תצא\nהדלקת נרות: 18:34
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270910@maor-orhachaim.ics
-DTSTAMP:20261225T110852Z
-DTSTART;TZID=Asia/Jerusalem:20270911T192400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת כי־תצא\nצאת שבת: 19:24
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270910@maor-orhachaim.ics
-DTSTAMP:20261225T110852Z
-DTSTART;TZID=Asia/Jerusalem:20270911T201000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת כי־תצא\nצאת ר"ת: 20:10
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110856Z
 DTSTART;TZID=Asia/Jerusalem:20270911T062700
@@ -37105,18 +35426,6 @@ DESCRIPTION:תל אביב\, ט׳ בֶּאֱלוּל תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:37-35‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
   ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110856Z
-DTSTART;VALUE=DATE:20270911
-DTEND;VALUE=DATE:20270912
-SUMMARY:פרשת כי־תצא
-DESCRIPTION:ט׳ בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.or
- hachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -37962,36 +36271,6 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270917@maor-orhachaim.ics
-DTSTAMP:20261225T110938Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182500
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת כי־תבוא\nהדלקת נרות: 18:25
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270917@maor-orhachaim.ics
-DTSTAMP:20261225T110938Z
-DTSTART;TZID=Asia/Jerusalem:20270918T191500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת כי־תבוא\nצאת שבת: 19:15
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270917@maor-orhachaim.ics
-DTSTAMP:20261225T110938Z
-DTSTART;TZID=Asia/Jerusalem:20270918T195900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת כי־תבוא\nצאת ר"ת: 19:59
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T063100
@@ -38127,18 +36406,6 @@ DESCRIPTION:תל אביב\, ט״ז בֶּאֱלוּל תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:35-32‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110939Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
-SUMMARY:פרשת כי־תבוא
-DESCRIPTION:ט״ז בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -38984,36 +37251,6 @@ URL:https://maor.orhachaim.org/?cal_day=24&cal_month=9&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20270924@maor-orhachaim.ics
-DTSTAMP:20261225T110953Z
-DTSTART;TZID=Asia/Jerusalem:20270924T181600
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת נצבים־וילך\nהדלקת נרות: 18:16
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20270924@maor-orhachaim.ics
-DTSTAMP:20261225T110953Z
-DTSTART;TZID=Asia/Jerusalem:20270925T190600
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת נצבים־וילך\nצאת שבת: 19:06
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20270924@maor-orhachaim.ics
-DTSTAMP:20261225T110953Z
-DTSTART;TZID=Asia/Jerusalem:20270925T194800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת נצבים־וילך\nצאת ר"ת: 19:48
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110953Z
 DTSTART;TZID=Asia/Jerusalem:20270925T063600
@@ -39149,18 +37386,6 @@ DESCRIPTION:תל אביב\, כ״ג בֶּאֱלוּל תשפ״ז\nטווח
  שבועי כפי שפורסם בלוח: ‎12:32-30‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110953Z
-DTSTART;VALUE=DATE:20270925
-DTEND;VALUE=DATE:20270926
-SUMMARY:פרשת נצבים־וילך
-DESCRIPTION:כ״ג בֶּאֱלוּל תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -40006,36 +38231,6 @@ URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271001@maor-orhachaim.ics
-DTSTAMP:20261225T111008Z
-DTSTART;TZID=Asia/Jerusalem:20271001T180700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת ערב ראש השנה\nהדלקת נרות: 18:07
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271001@maor-orhachaim.ics
-DTSTAMP:20261225T111008Z
-DTSTART;TZID=Asia/Jerusalem:20271002T185600
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת ערב ראש השנה\nצאת שבת: 18:56
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271001@maor-orhachaim.ics
-DTSTAMP:20261225T111008Z
-DTSTART;TZID=Asia/Jerusalem:20271002T193800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת ערב ראש השנה\nצאת ר"ת: 19:38
-URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111017Z
 DTSTART;TZID=Asia/Jerusalem:20271002T064000
@@ -40171,21 +38366,6 @@ DESCRIPTION:תל אביב\, א׳ בְּתִשְׁרֵי תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:30-28‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111017Z
-DTSTART;VALUE=DATE:20271002
-DTEND;VALUE=DATE:20271003
-SUMMARY:שבת ערב ראש השנה
-DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן (
- לא מהמקור): לפי התאריך העברי בעמוד המקור\,
-  שבת זו היא א׳ בתשרי\, ראש השנה עצמו.\n\nמקו
- ר: https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -41031,36 +39211,6 @@ URL:https://maor.orhachaim.org/?cal_day=8&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271008@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271008T175800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת האזינו\nהדלקת נרות: 17:58
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271008@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T184800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת האזינו\nצאת שבת: 18:48
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271008@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T192700
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת האזינו\nצאת ר"ת: 19:27
-URL:https://maor.orhachaim.org/?cal_day=8&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T064500
@@ -41133,19 +39283,6 @@ URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:parasha-tel-aviv-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;VALUE=DATE:20271009
-DTEND;VALUE=DATE:20271010
-SUMMARY:פרשת האזינו
-DESCRIPTION:ח׳ בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Av
- iv
-URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271010T064600
@@ -41213,37 +39350,6 @@ DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271010T103100
 SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ט׳ בְּתִשְׁרֵי תשפ״ח
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:candles-tel-aviv-20271010@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175600
-SUMMARY:הדלקת נרות – תל אביב
-DESCRIPTION:ט׳ בְּתִשְׁרֵי תשפ״ח\nהדלקת נרות: 17
- :56
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271010@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271011T184500
-SUMMARY:צאת החג – תל אביב
-DESCRIPTION:ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת שבת: 18:45
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271010@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271011T192500
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת ר"ת: 19:25
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -41949,36 +40055,6 @@ URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271015@maor-orhachaim.ics
-DTSTAMP:20261225T111051Z
-DTSTART;TZID=Asia/Jerusalem:20271015T175000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת ערב סוכות\nהדלקת נרות: 17:50
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271015@maor-orhachaim.ics
-DTSTAMP:20261225T111051Z
-DTSTART;TZID=Asia/Jerusalem:20271016T183900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת ערב סוכות\nצאת שבת: 18:39
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271015@maor-orhachaim.ics
-DTSTAMP:20261225T111051Z
-DTSTART;TZID=Asia/Jerusalem:20271016T191800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת ערב סוכות\nצאת ר"ת: 19:18
-URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111054Z
 DTSTART;TZID=Asia/Jerusalem:20271016T065000
@@ -42114,21 +40190,6 @@ DESCRIPTION:תל אביב\, ט״ו בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎12:26-25‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
  ופו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111054Z
-DTSTART;VALUE=DATE:20271016
-DTEND;VALUE=DATE:20271017
-SUMMARY:שבת ערב סוכות
-DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא ט״ו בתשרי\, חג הסוכות עצמו.\n\n
- מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
- 7&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -42974,39 +41035,6 @@ URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111111Z
-DTSTART;TZID=Asia/Jerusalem:20271022T174200
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:שבת סוכות ז׳ (הושענא רבה)\nהדלקת נרו
- ת: 17:42
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111111Z
-DTSTART;TZID=Asia/Jerusalem:20271023T183200
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:שבת סוכות ז׳ (הושענא רבה)\nצאת שבת: 18
- :32
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111111Z
-DTSTART;TZID=Asia/Jerusalem:20271023T190900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:שבת סוכות ז׳ (הושענא רבה)\nצאת ר"ת: 19:
- 09
-URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111114Z
 DTSTART;TZID=Asia/Jerusalem:20271023T065600
@@ -43141,21 +41169,6 @@ DESCRIPTION:תל אביב\, כ״ב בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎12:25-24‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
  ופו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111114Z
-DTSTART;VALUE=DATE:20271023
-DTEND;VALUE=DATE:20271024
-SUMMARY:שבת סוכות ז׳ (הושענא רבה)
-DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא כ״ב בתשרי\, שמיני עצרת ושמחת 
- תורה.\n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10
- &cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -43995,36 +42008,6 @@ URL:https://maor.orhachaim.org/?cal_day=29&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271029@maor-orhachaim.ics
-DTSTAMP:20261225T111133Z
-DTSTART;TZID=Asia/Jerusalem:20271029T173500
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת בראשית\nהדלקת נרות: 17:35
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271029@maor-orhachaim.ics
-DTSTAMP:20261225T111133Z
-DTSTART;TZID=Asia/Jerusalem:20271030T182500
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת בראשית\nצאת שבת: 18:25
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271029@maor-orhachaim.ics
-DTSTAMP:20261225T111133Z
-DTSTART;TZID=Asia/Jerusalem:20271030T190100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת בראשית\nצאת ר"ת: 19:01
-URL:https://maor.orhachaim.org/?cal_day=29&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T070100
@@ -44168,19 +42151,6 @@ DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  ופו\, ולא דקה לכל יום.\nהערת היומן (לא מהמק
  ור): בלוח הזמן נקוב בשעון חורף. האירוע הוצ
  ב לפי שעון קיץ\, שנוהג ביום זה.
-URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111134Z
-DTSTART;VALUE=DATE:20271030
-DTEND;VALUE=DATE:20271031
-SUMMARY:פרשת בראשית
-DESCRIPTION:כ״ט בְּתִשְׁרֵי תשפ״ח\n\nמקור: https://m
- aor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_city=IL-Tel%2
- 0Aviv
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -45014,36 +42984,6 @@ URL:https://maor.orhachaim.org/?cal_day=5&cal_month=11&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271105@maor-orhachaim.ics
-DTSTAMP:20261225T111149Z
-DTSTART;TZID=Asia/Jerusalem:20271105T162900
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת נח\nהדלקת נרות: 16:29
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=11&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271105@maor-orhachaim.ics
-DTSTAMP:20261225T111149Z
-DTSTART;TZID=Asia/Jerusalem:20271106T171900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת נח\nצאת שבת: 17:19
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=11&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271105@maor-orhachaim.ics
-DTSTAMP:20261225T111149Z
-DTSTART;TZID=Asia/Jerusalem:20271106T175400
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת נח\nצאת ר"ת: 17:54
-URL:https://maor.orhachaim.org/?cal_day=5&cal_month=11&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T060700
@@ -45178,19 +43118,6 @@ DESCRIPTION:תל אביב\, ו׳ בְּחֶשְׁוָן תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:24-25‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111153Z
-DTSTART;VALUE=DATE:20271106
-DTEND;VALUE=DATE:20271107
-SUMMARY:פרשת נח
-DESCRIPTION:ו׳ בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_city=IL-Tel%20Av
- iv
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -46030,36 +43957,6 @@ URL:https://maor.orhachaim.org/?cal_day=12&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271112@maor-orhachaim.ics
-DTSTAMP:20261225T111205Z
-DTSTART;TZID=Asia/Jerusalem:20271112T162400
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת לך־לך\nהדלקת נרות: 16:24
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271112@maor-orhachaim.ics
-DTSTAMP:20261225T111205Z
-DTSTART;TZID=Asia/Jerusalem:20271113T171400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת לך־לך\nצאת שבת: 17:14
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271112@maor-orhachaim.ics
-DTSTAMP:20261225T111205Z
-DTSTART;TZID=Asia/Jerusalem:20271113T174800
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת לך־לך\nצאת ר"ת: 17:48
-URL:https://maor.orhachaim.org/?cal_day=12&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111208Z
 DTSTART;TZID=Asia/Jerusalem:20271113T061400
@@ -46195,19 +44092,6 @@ DESCRIPTION:תל אביב\, י״ג בְּחֶשְׁוָן תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:25-26‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
  ופו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111208Z
-DTSTART;VALUE=DATE:20271113
-DTEND;VALUE=DATE:20271114
-SUMMARY:פרשת לך־לך
-DESCRIPTION:י״ג בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://m
- aor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_city=IL-Tel%2
- 0Aviv
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -47053,36 +44937,6 @@ URL:https://maor.orhachaim.org/?cal_day=19&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271119@maor-orhachaim.ics
-DTSTAMP:20261225T111226Z
-DTSTART;TZID=Asia/Jerusalem:20271119T162000
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת וירא\nהדלקת נרות: 16:20
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271119@maor-orhachaim.ics
-DTSTAMP:20261225T111226Z
-DTSTART;TZID=Asia/Jerusalem:20271120T171100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת וירא\nצאת שבת: 17:11
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271119@maor-orhachaim.ics
-DTSTAMP:20261225T111226Z
-DTSTART;TZID=Asia/Jerusalem:20271120T174300
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת וירא\nצאת ר"ת: 17:43
-URL:https://maor.orhachaim.org/?cal_day=19&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111231Z
 DTSTART;TZID=Asia/Jerusalem:20271120T061900
@@ -47218,19 +45072,6 @@ DESCRIPTION:תל אביב\, כ׳ בְּחֶשְׁוָן תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:26-28‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111231Z
-DTSTART;VALUE=DATE:20271120
-DTEND;VALUE=DATE:20271121
-SUMMARY:פרשת וירא
-DESCRIPTION:כ׳ בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -48076,36 +45917,6 @@ URL:https://maor.orhachaim.org/?cal_day=26&cal_month=11&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271126@maor-orhachaim.ics
-DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T161800
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת חיי שרה\nהדלקת נרות: 16:18
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271126@maor-orhachaim.ics
-DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת חיי שרה\nצאת שבת: 17:08
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271126@maor-orhachaim.ics
-DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T174000
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת חיי שרה\nצאת ר"ת: 17:40
-URL:https://maor.orhachaim.org/?cal_day=26&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111255Z
 DTSTART;TZID=Asia/Jerusalem:20271127T062600
@@ -48240,19 +46051,6 @@ DESCRIPTION:תל אביב\, כ״ז בְּחֶשְׁוָן תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:28-31‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
  ופו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111255Z
-DTSTART;VALUE=DATE:20271127
-DTEND;VALUE=DATE:20271128
-SUMMARY:פרשת חיי שרה
-DESCRIPTION:כ״ז בְּחֶשְׁוָן תשפ״ח\n\nמקור: https://m
- aor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_city=IL-Tel%2
- 0Aviv
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -49092,36 +46890,6 @@ URL:https://maor.orhachaim.org/?cal_day=3&cal_month=12&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271203@maor-orhachaim.ics
-DTSTAMP:20261225T111307Z
-DTSTART;TZID=Asia/Jerusalem:20271203T161700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת תולדות\nהדלקת נרות: 16:17
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=12&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271203@maor-orhachaim.ics
-DTSTAMP:20261225T111307Z
-DTSTART;TZID=Asia/Jerusalem:20271204T170800
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת תולדות\nצאת שבת: 17:08
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=12&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271203@maor-orhachaim.ics
-DTSTAMP:20261225T111307Z
-DTSTART;TZID=Asia/Jerusalem:20271204T173900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת תולדות\nצאת ר"ת: 17:39
-URL:https://maor.orhachaim.org/?cal_day=3&cal_month=12&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111308Z
 DTSTART;TZID=Asia/Jerusalem:20271204T063100
@@ -49257,18 +47025,6 @@ DESCRIPTION:תל אביב\, ד׳ בְּכִסְלֵו תשפ״ח\nטווח
  שבועי כפי שפורסם בלוח: ‎11:31-34‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
  \, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
- ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111308Z
-DTSTART;VALUE=DATE:20271204
-DTEND;VALUE=DATE:20271205
-SUMMARY:פרשת תולדות
-DESCRIPTION:ד׳ בְּכִסְלֵו תשפ״ח\n\nמקור: https://maor.
- orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_city=IL-Tel%20Aviv
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -50114,36 +47870,6 @@ URL:https://maor.orhachaim.org/?cal_day=10&cal_month=12&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271210@maor-orhachaim.ics
-DTSTAMP:20261225T111323Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161700
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת ויצא\nהדלקת נרות: 16:17
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271210@maor-orhachaim.ics
-DTSTAMP:20261225T111323Z
-DTSTART;TZID=Asia/Jerusalem:20271211T170900
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת ויצא\nצאת שבת: 17:09
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271210@maor-orhachaim.ics
-DTSTAMP:20261225T111323Z
-DTSTART;TZID=Asia/Jerusalem:20271211T173900
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת ויצא\nצאת ר"ת: 17:39
-URL:https://maor.orhachaim.org/?cal_day=10&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T063700
@@ -50279,19 +48005,6 @@ DESCRIPTION:תל אביב\, י״א בְּכִסְלֵו תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:34-37‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111327Z
-DTSTART;VALUE=DATE:20271211
-DTEND;VALUE=DATE:20271212
-SUMMARY:פרשת ויצא
-DESCRIPTION:י״א בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -51137,36 +48850,6 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=12&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271217@maor-orhachaim.ics
-DTSTAMP:20261225T111339Z
-DTSTART;TZID=Asia/Jerusalem:20271217T161900
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת וישלח\nהדלקת נרות: 16:19
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271217@maor-orhachaim.ics
-DTSTAMP:20261225T111339Z
-DTSTART;TZID=Asia/Jerusalem:20271218T171100
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת וישלח\nצאת שבת: 17:11
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271217@maor-orhachaim.ics
-DTSTAMP:20261225T111339Z
-DTSTART;TZID=Asia/Jerusalem:20271218T174100
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת וישלח\nצאת ר"ת: 17:41
-URL:https://maor.orhachaim.org/?cal_day=17&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111344Z
 DTSTART;TZID=Asia/Jerusalem:20271218T064100
@@ -51302,19 +48985,6 @@ DESCRIPTION:תל אביב\, י״ח בְּכִסְלֵו תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:38-41‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111344Z
-DTSTART;VALUE=DATE:20271218
-DTEND;VALUE=DATE:20271219
-SUMMARY:פרשת וישלח
-DESCRIPTION:י״ח בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -52160,36 +49830,6 @@ URL:https://maor.orhachaim.org/?cal_day=24&cal_month=12&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:candles-tel-aviv-20271224@maor-orhachaim.ics
-DTSTAMP:20261225T111356Z
-DTSTART;TZID=Asia/Jerusalem:20271224T162300
-SUMMARY:כניסת שבת – תל אביב
-DESCRIPTION:פרשת וישב\nהדלקת נרות: 16:23
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-tel-aviv-20271224@maor-orhachaim.ics
-DTSTAMP:20261225T111356Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171400
-SUMMARY:צאת שבת – תל אביב
-DESCRIPTION:פרשת וישב\nצאת שבת: 17:14
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:motzei-rt-tel-aviv-20271224@maor-orhachaim.ics
-DTSTAMP:20261225T111356Z
-DTSTART;TZID=Asia/Jerusalem:20271225T174500
-SUMMARY:צאת ר"ת – תל אביב
-DESCRIPTION:פרשת וישב\nצאת ר"ת: 17:45
-URL:https://maor.orhachaim.org/?cal_day=24&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-tel-aviv-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111357Z
 DTSTART;TZID=Asia/Jerusalem:20271225T064500
@@ -52325,19 +49965,6 @@ DESCRIPTION:תל אביב\, כ״ה בְּכִסְלֵו תשפ״ח\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:41-44‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
  פו\, ולא דקה לכל יום.
-URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
- ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:parasha-tel-aviv-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111357Z
-DTSTART;VALUE=DATE:20271225
-DTEND;VALUE=DATE:20271226
-SUMMARY:פרשת וישב
-DESCRIPTION:כ״ה בְּכִסְלֵו תשפ״ח\n\nמקור: https://mao
- r.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Tel%20A
- viv
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
