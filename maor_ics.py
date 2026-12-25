@@ -8,8 +8,10 @@
 import argparse, html, json, re, sys, threading, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
+from math import acos, asin, cos, degrees, floor, radians, sin, tan
 from pathlib import Path
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
 DATA, OUT = ROOT / "data", ROOT / "ics"
@@ -221,25 +223,127 @@ def minutes(s):
     return int(m[1]) * 60 + int(m[2])
 
 
-def clock_shift(rec):
-    """הזמנים השבועיים מתחלפים בבת אחת, ולכן ביום של מעבר שעון הם נקובים עדיין (או כבר) בשעון חורף.
-    מחזיר את ההפרש בדקות שיש להוסיף כדי להציב את אותו רגע בשעון של אותו יום."""
-    noon, z = dict(rec["weekly"]).get("חצות היום והלילה"), dict(rec["daily"])
-    if not noon:
-        return 0
-    mid = (minutes(z["הנץ החמה"]) + minutes(z["שקיעה"])) / 2
-    diff = mid - minutes(noon)
-    return 0 if abs(diff) < 30 else 60 if diff > 0 else -60
-
-
-def span(text):
-    """'5:36-37' -> (דקות התחלה, דקות סיום); 'H:MM-MM' שבו הסיום יכול לחצות שעה או לרדת."""
+def ends(text):
+    """'15:59-04' -> (959, 964): הערך של ראשון והערך של שבת, לפי הסדר שבלוח (הסיום יכול לחצות שעה או לרדת)."""
     m = re.fullmatch(r"(\d{1,2}):(\d\d)-(\d\d)", text)
     if not m:
         return None
     a = int(m[1]) * 60 + int(m[2])
-    b = min((h * 60 + int(m[3]) for h in range(int(m[1]) - 1, int(m[1]) + 2)), key=lambda x: abs(x - a))
-    return min(a, b), max(a, b)
+    return a, min((h * 60 + int(m[3]) for h in range(int(m[1]) - 1, int(m[1]) + 2)), key=lambda x: abs(x - a))
+
+
+# ---------- פיזור הזמנים השבועיים לימים ----------
+# הלוח מפרסם חצות, מנחה, פלג וטלית כטווח מראשון עד שבת. בעמוד של שבת מופיע כבר הטווח של השבוע הבא.
+# כל זמן מחושב לפי הנוסחה שמשחזרת את קצות הטווחים שבלוח, ומעוגן לשני הקצוות שפורסמו לאותו שבוע:
+#   חצות = רגע חצות השמש;  מנחה גדולה = חצות + חצי שעה זמנית, ולא פחות מ-30 דקות;  מנחה קטנה = שקיעה - 2.5 שעות זמניות;
+#   פלג = 1.25 שעות זמניות לפני צאת הכוכבים;  טלית = כ-1.1 שעות זמניות לפני הזריחה.
+# לכל עיר: קו רוחב, קו אורך, ולכל זמן (זווית זנית לשעה הזמנית, מקדם, תוספת קבועה בדקות שכוללת את אופן העיגול בלוח).
+CHATZOT, GEDOLA, KTANA, PLAG = "חצות היום והלילה", "מנחה גדולה", "מנחה קטנה", "פלג המנחה"
+MODEL = {
+    "jerusalem": (31.778, 35.235, {CHATZOT: (90, 0, .04), GEDOLA: (91.9, .5, .54), KTANA: (91.6, -2.5, 1.58),
+                                   PLAG: (91.4, -1.025, .16), TALLIT: (91.7, -1.075, -2.37)}),
+    "tel-aviv": (32.07, 34.78, {CHATZOT: (90, 0, -.23), GEDOLA: (91.0, .5, .28), KTANA: (91.3, -2.5, -.32),
+                                PLAG: (91.1, -1.05, 1.75), TALLIT: (90.9, -1.1, -.83)}),
+    "haifa": (32.80, 34.99, {CHATZOT: (90, 0, -.03), GEDOLA: (91.4, .5, .48), KTANA: (91.2, -2.5, 1.22),
+                             PLAG: (91.4, -1.05, 2.44), TALLIT: (91.2, -1.1, -1.05)}),
+    "beer-sheva": (31.25, 34.79, {CHATZOT: (90, 0, .04), GEDOLA: (91.4, .5, .49), KTANA: (91.1, -2.5, 1.37),
+                                  PLAG: (91.0, -.975, -1.28), TALLIT: (91.2, -1.075, -2.1)}),
+}
+
+
+def sun(d, minute):
+    """נטיית השמש (רדיאנים) ומשוואת הזמן (דקות) לפי Meeus/NOAA, בדקה נתונה UTC."""
+    t = ((d - date(2000, 1, 1)).days - .5 + minute / 1440) / 36525
+    lon = (280.46646 + t * (36000.76983 + t * .0003032)) % 360
+    an = radians(357.52911 + t * (35999.05029 - .0001537 * t))
+    ecc = .016708634 - t * (.000042037 + .0000001267 * t)
+    c = (sin(an) * (1.914602 - t * (.004817 + .000014 * t)) + sin(2 * an) * (.019993 - .000101 * t) + sin(3 * an) * .000289)
+    om = radians(125.04 - 1934.136 * t)
+    lam = radians(lon + c - .00569 - .00478 * sin(om))
+    eps = radians(23 + (26 + (21.448 - t * 46.815) / 60) / 60 + .00256 * cos(om))
+    y, l2 = tan(eps / 2) ** 2, 2 * radians(lon)
+    eq = 4 * degrees(y * sin(l2) - 2 * ecc * sin(an) + 4 * ecc * y * sin(an) * cos(l2)
+                     - .5 * y * y * sin(2 * l2) - 1.25 * ecc * ecc * sin(2 * an))
+    return asin(sin(eps) * sin(lam)), eq
+
+
+def horizon(d, lat, lon, zenith, side):
+    """דקה UTC שבה השמש בזווית הזנית הנתונה: side=-1 בבוקר, 1 בערב, 0 חצות היום."""
+    t = 720 - 4 * lon + side * 360
+    for _ in range(4):
+        dec, eq = sun(d, t)
+        ha = degrees(acos((cos(radians(zenith)) - sin(radians(lat)) * sin(dec)) / (cos(radians(lat)) * cos(dec)))) if side else 0
+        t = 720 - 4 * lon - eq + side * 4 * ha
+    return t
+
+
+def utc_offset(d, minute=720):
+    """הפרש השעון בישראל בדקות, ברגע נתון (דקה UTC של אותו תאריך)."""
+    t = datetime(d.year, d.month, d.day, tzinfo=timezone.utc) + timedelta(minutes=minute)
+    return int(t.astimezone(ZoneInfo(TZ)).utcoffset().total_seconds() // 60)
+
+
+def exact(key, label, d, shkia):
+    """הזמן המחושב (דקות UTC, לא מעוגל) ליום אחד. shkia היא השקיעה שפורסמה בלוח, בדקות UTC."""
+    lat, lon, params = MODEL[key]
+    zenith, k, const = params[label]
+    noon = horizon(d, lat, lon, zenith, 0)
+    if label == CHATZOT:
+        return noon + const
+    rise, sset = (horizon(d, lat, lon, zenith, i) for i in (-1, 1))
+    hour = (sset - rise) / 12
+    if label == GEDOLA:
+        return noon + max(30, k * hour) + const
+    if label == TALLIT:
+        return rise + k * hour + const
+    return (shkia if label == PLAG and key == "jerusalem" else sset) + k * hour + const
+
+
+def spread(key, recs, tallit, issues):
+    """{תאריך: {זמן: (דקות UTC לא מעוגלות, הטווח שבלוח, תאריך העמוד)}} לכל יום."""
+    out, name = {}, CITIES[key][1]
+    first, last = min(recs), max(recs)
+    sunday = date.fromisoformat(first) - timedelta((date.fromisoformat(first).weekday() + 1) % 7)
+    while sunday.isoformat() <= last:
+        week = [sunday + timedelta(i) for i in range(7)]
+        found = {}
+        for page in (sunday + timedelta(i) for i in range(-1, 6)):  # שבת שלפני השבוע ועד יום שישי שלו
+            iso = page.isoformat()
+            vals = dict(recs[iso]["weekly"]) if iso in recs else {}
+            if tallit.get(iso, {}).get("tallit"):
+                vals[TALLIT] = tallit[iso]["tallit"]
+            for label, text in vals.items():
+                if found.setdefault(label, (text, page))[0] != text:
+                    issues.append(f"{iso} {name}: טווח שונה באותו שבוע, {label} {text}")
+        for label in (TALLIT, CHATZOT, GEDOLA, KTANA, PLAG):
+            if label not in found:
+                issues.append(f"{sunday} {name}: אין טווח שבועי ל{label}"); continue
+            text, page = found[label]
+            pub = ends(text)
+            if not pub:
+                issues.append(f"{page} {name}: ערך לא צפוי {label}={text!r}"); continue
+            raw = []
+            for d in week:
+                z = recs.get(d.isoformat())
+                c = clock(dict(z["daily"])["שקיעה"]) if z else None
+                raw.append(exact(key, label, d, c[0] * 60 + c[1] + c[2] / 60 - utc_offset(d) if c
+                                 else horizon(d, *MODEL[key][:2], 91.7, 1)))
+            fix = []
+            for value, target in ((raw[0], pub[0]), (raw[6], pub[1])):
+                gap = target - value
+                gap -= round(gap / 60) * 60  # הפרשי שעון (UTC, קיץ/חורף) הם שעות שלמות
+                # התיקון הקטן ביותר שאחריו העיגול נותן בדיוק את הדקה שבלוח
+                fix.append(0 if abs(gap) < .499 else gap - .499 if gap > 0 else gap + .499)
+                if abs(fix[-1]) > .5:
+                    issues.append(f"{sunday} {name}: סטייה של {fix[-1]:.2f} דק׳ בין החישוב ללוח, {label} {text}")
+            for i, d in enumerate(week):
+                if d.isoformat() in recs:
+                    value = raw[i] + fix[0] + (fix[1] - fix[0]) * i / 6
+                    base = round((value - pub[0]) / 60) * 60
+                    value = min(max(value, base + min(pub) - .499), base + max(pub) + .499)  # לא לצאת מהטווח שבלוח
+                    out.setdefault(d, {})[label] = (value, text, page)
+        sunday += timedelta(7)
+    return out
 
 
 SLUGS = {"הנץ החמה": "netz", "שקיעה": "shkia", "עלות השחר": "alot", "צאת הכוכבים": "tzet",
@@ -329,7 +433,8 @@ def parasha_event(uid, d, r, u):
 def build(days):
     issues, data = [], {k: load(k) for k in CITIES}
     for key, (code, name) in CITIES.items():
-        evs, shabbat, tallit = [], [], load(f"{key}-tallit")
+        evs, shabbat = [], []
+        days_values = spread(key, data[key], load(f"{key}-tallit"), issues)
         for iso, r in sorted(data[key].items()):
             d = date.fromisoformat(iso)
             u, day, stamp = url_for(d, code), f"{key}-{d:%Y%m%d}", r["fetched"]
@@ -341,35 +446,29 @@ def build(days):
                 out.append(event(f"{uid}-{day}", stamp, ["DTSTART" + at(on, c[0] * 3600 + c[1] * 60 + c[2])],
                                  f"{title} {LRM}{text}{LRM}", desc, url))
 
-            missing = "" if r["weekly"] else "\nהערת היומן (לא מהמקור): בתאריך זה הלוח לא פרסם זמן טלית ותפילין, חצות, מנחה ופלג."
-            if missing:
-                issues.append(f"{iso} {name}: אין זמנים שבועיים בעמוד")
             for label, text in r["daily"]:
                 point(evs, SLUGS[label], d, text, label,
-                      f"{name}, {r['hebrew']}" + (missing if label == "הנץ החמה" else ""))
-            shift = clock_shift(r)
-            if shift:
-                issues.append(f"{iso} {name}: זמנים שבועיים בשעון אחר, הוצבו לפי השעון של אותו יום")
-            t = tallit.get(iso, {}).get("tallit")
-            if r["weekly"] and not t:
-                issues.append(f"{iso} {name}: אין זמן טלית ותפילין")
-            for label, text in ([[TALLIT, t]] if t else []) + r["weekly"]:
-                sp = span(text)
-                if not sp:
-                    issues.append(f"{iso} {name}: ערך לא צפוי {label}={text!r}"); continue
-                x, y = sp[0] + shift, sp[1] + shift
-                hour, rest = text.split(":", 1)
-                shown = f"{int(hour) + shift // 60}:{rest}"  # הכותרת לפי השעון של אותו יום
-                desc = f"{name}, {r['hebrew']}\nטווח שבועי כפי שפורסם בלוח: {LRM}{text}{LRM}\nהלוח מפרסם זמן זה לכל השבוע, מתחילת השבוע ועד סופו, ולא דקה לכל יום."
-                if label == TALLIT and y > x:
-                    x = y  # תחילת זמן: מוצב בקצה המאוחר, כדי שלא יוצג לפני הזמן באף יום בשבוע
-                    desc += "\nהאירוע מוצב בקצה המאוחר של הטווח."
-                if shift:
-                    desc += "\nהערת היומן (לא מהמקור): בלוח הזמן נקוב בשעון חורף. האירוע הוצב לפי שעון קיץ, שנוהג ביום זה."
-                evs.append(event(f"{SLUGS[label]}-{day}", stamp,
-                                 ["DTSTART" + at(d, x * 60)] + (["DTEND" + at(d, y * 60)] if y > x else []),
-                                 f"{label} {LRM}{shown}{LRM}", desc,
-                                 url_for(d, code, TALLIT_PAGE) if label == TALLIT else u))
+                      f"{name}, {r['hebrew']}")
+            for label, (value, text, page) in days_values.get(d, {}).items():
+                sun0 = d - timedelta((d.weekday() + 1) % 7)
+                note = (f"\nבלוח מופיע טווח לכל השבוע ({sun0:%-d.%-m} עד {sun0 + timedelta(6):%-d.%-m}): {LRM}{text}{LRM}"
+                        "\nהדקה ליום זה חושבה ביומן לפי מהלך השמש, בתוך הטווח שבלוח.")
+                if utc_offset(d) != utc_offset(sun0):
+                    note += "\nהטווח בלוח נקוב בשעון שלפני מעבר השעון באותו שבוע. האירוע לפי השעון שנוהג ביום זה."
+                link = url_for(page, code, TALLIT_PAGE) if label == TALLIT else url_for(page, code)
+
+                def put(slug, title, utc, desc):
+                    utc = floor(utc + .5)
+                    t = utc + utc_offset(d, utc)
+                    on, t = d + timedelta(t // 1440), t % 1440
+                    evs.append(event(f"{slug}-{day}", stamp, ["DTSTART" + at(on, t * 60)],
+                                     f"{title} {LRM}{t // 60}:{t % 60:02}{LRM}", desc, link))
+
+                put(SLUGS[label], "חצות היום" if label == CHATZOT else label, value, f"{name}, {r['hebrew']}{note}")
+                if label == CHATZOT:  # אמצע הלילה שאחרי היום: בדיוק בין חצות היום הזה לחצות היום הבא
+                    nxt = days_values.get(d + timedelta(1), {}).get(CHATZOT, (value,))[0]
+                    put("chatzot-layla", "חצות הלילה", (value + nxt) / 2 + 720,
+                        f"{name}, הלילה שבין {d:%-d.%-m} ל-{d + timedelta(1):%-d.%-m}{note}")
             if d.weekday() == 5 and r["parasha"]:
                 shabbat.append(parasha_event(f"parasha-{day}", d, r, u))
             days_off, fast = holidays(d, data[key], key)
