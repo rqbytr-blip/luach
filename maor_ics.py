@@ -518,7 +518,7 @@ def build_computed(key, city, base, issues):
             if label == CHATZOT:
                 title = "חצות היום"
             if slug == "netz":
-                extra = "\nהזריחה הנראית, לפי גובה העיר וההרים שממזרח לה. ייתכן הפרש של כמה דקות."
+                extra = "\nהזריחה הנראית המוקדמת בעיר, מעל ההרים שממזרח, בהתאמה ללוחות חי. בחלק מהשכונות היא מאוחרת יותר."
                 if city["flat_sunrise"]:
                     title, extra = "הנץ החמה (מישורי)", "\nחושב לאופק פתוח, בלי ההרים שממזרח. הזריחה הנראית בעיר מאוחרת יותר."
             if slug in ("shkia", "tzet", "plag") and city["flat_sunset"]:
