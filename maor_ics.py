@@ -14,6 +14,8 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent
 DATA, OUT = ROOT / "data", ROOT / "ics"
 BASE = "https://maor.orhachaim.org/"
+TALLIT_PAGE = BASE + "%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%D7%9D/"  # עמוד "אור החיים", שבו מתפרסם גם זמן טלית ותפילין
+TALLIT = "זמן טלית ותפילין"
 CITIES = {  # ערכי cal_city מתוך בורר הערים באתר
     "jerusalem": ("IL-Jerusalem", "ירושלים"),
     "tel-aviv": ("IL-Tel Aviv", "תל אביב"),
@@ -32,8 +34,8 @@ PARASHA_NOTES = {
 }
 
 
-def url_for(d, code):
-    return f"{BASE}?cal_day={d.day}&cal_month={d.month}&cal_year={d.year}&cal_city={quote(code)}"
+def url_for(d, code, page=BASE):
+    return f"{page}?cal_day={d.day}&cal_month={d.month}&cal_year={d.year}&cal_city={quote(code)}"
 
 
 def clean(s):
@@ -69,8 +71,8 @@ def parse(text, d, code):
     return rec
 
 
-def load(key):
-    recs, f = {}, DATA / f"{key}.jsonl"
+def load(name):
+    recs, f = {}, DATA / f"{name}.jsonl"
     if f.exists():
         for line in f.read_text("utf-8").splitlines():
             try:
@@ -81,6 +83,56 @@ def load(key):
     return recs
 
 
+def get(d, code, page=BASE):
+    err = None
+    for n in range(4):
+        try:
+            req = urllib.request.Request(url_for(d, code, page), headers={"User-Agent": "Mozilla/5.0 (calendar export)"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return parse(r.read().decode("utf-8"), d, code)
+        except Exception as e:
+            err = e
+            time.sleep(5 * 2 ** n)
+    raise err
+
+
+def collect_tallit(key, days, workers, refresh):
+    """הזמן אחיד לכל בלוק שבועי: נבדקים היום הראשון והאחרון בבלוק, וכל בלוק מאומת מול העמוד הראשי."""
+    code, main = CITIES[key][0], load(key)
+    have = {} if refresh else load(f"{key}-tallit")
+    blocks, prev = [], None
+    for iso in (d.isoformat() for d in days):
+        if iso in have or iso not in main:
+            prev = None; continue
+        sig = (main[iso]["weekly"], main[iso]["shabbat"])
+        if sig == prev:
+            blocks[-1].append(iso)
+        else:
+            blocks.append([iso])
+        prev = sig
+
+    def one(block):
+        def value(iso):
+            r = get(date.fromisoformat(iso), code, TALLIT_PAGE)
+            rows = r["weekly"] + r["shabbat"]
+            if [x for x in rows if x[0] != TALLIT] != main[iso]["weekly"] + main[iso]["shabbat"] or r["daily"] != main[iso]["daily"]:
+                raise ValueError(f"{iso}: שני העמודים אינם תואמים")
+            return dict(rows).get(TALLIT)
+        try:
+            vals = {i: value(i) for i in {block[0], block[-1]}}
+            if len(set(vals.values())) > 1:
+                vals = {i: value(i) for i in block}
+            return [{"date": i, "tallit": vals.get(i, vals[block[0]])} for i in block], None
+        except Exception as e:
+            return [], f"{block[0]}..{block[-1]}: {e}"
+    with ThreadPoolExecutor(workers) as ex:
+        res = list(ex.map(one, blocks))
+    with open(DATA / f"{key}-tallit.jsonl", "a", encoding="utf-8") as f:
+        for recs, _ in res:
+            f.writelines(json.dumps(x, ensure_ascii=False) + "\n" for x in recs)
+    print(f"{key} טלית ותפילין: {len(blocks)} בלוקים", *[e for _, e in res if e], flush=True)
+
+
 def collect(key, days, workers, refresh):
     code = CITIES[key][0]
     have = {} if refresh else load(key)
@@ -89,20 +141,13 @@ def collect(key, days, workers, refresh):
     DATA.mkdir(exist_ok=True)
     with open(DATA / f"{key}.jsonl", "a", encoding="utf-8") as f:
         def one(d):
-            err = None
-            for n in range(4):
-                try:
-                    req = urllib.request.Request(url_for(d, code), headers={"User-Agent": "Mozilla/5.0 (calendar export)"})
-                    with urllib.request.urlopen(req, timeout=60) as r:
-                        rec = parse(r.read().decode("utf-8"), d, code)
-                    with lock:
-                        f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
-                    return
-                except Exception as e:
-                    err = e
-                    time.sleep(5 * 2 ** n)
-            with lock:
-                failed.append((d.isoformat(), str(err)))
+            try:
+                rec = get(d, code)
+                with lock:
+                    f.write(json.dumps(rec, ensure_ascii=False) + "\n"); f.flush()
+            except Exception as e:
+                with lock:
+                    failed.append((d.isoformat(), str(e)))
         with ThreadPoolExecutor(workers) as ex:
             list(ex.map(one, todo))
     print(f"{key}: נאספו {len(todo) - len(failed)}/{len(todo)}, נכשלו {len(failed)}", *failed, flush=True)
@@ -188,16 +233,25 @@ def clock_note(d, rec):
             "אך נראה שהם נקובים בשעון " + ("חורף" if minutes(noon) < mid else "קיץ") + " ולכן מוסטים בשעה.")
 
 
+def parasha_event(uid, d, r, u):
+    extra = PARASHA_NOTES.get(d.isoformat())
+    extra = f"\n\nהערת היומן (לא מהמקור): {extra}" if extra else ""
+    return event(uid, r["fetched"], allday(d), " | ".join(r["parasha"]), f"{r['hebrew']}{extra}\n\nמקור: {u}", u)
+
+
 def build(days):
     issues, data = [], {k: load(k) for k in CITIES}
     for key, (code, name) in CITIES.items():
-        evs = []
+        evs, tallit = [], load(f"{key}-tallit")
         for iso, r in sorted(data[key].items()):
             d, u = date.fromisoformat(iso), url_for(date.fromisoformat(iso), code)
             row = lambda ps: [f"{a}: {b}" for a, b in ps]
             desc = [r["hebrew"], "", "זמני היום", *row(r["daily"])]
             if r["weekly"]:
-                desc += ["", "זמנים שבועיים", *row(r["weekly"])]
+                t = tallit.get(iso, {}).get("tallit")
+                desc += ["", "זמנים שבועיים", *([f"{TALLIT}: {t}"] if t else []), *row(r["weekly"])]
+                if not t:
+                    issues.append(f"{iso} {name}: אין זמן טלית ותפילין")
             else:
                 desc += ["", "הערת היומן (לא מהמקור): בעמוד של תאריך זה לא פורסמו זמנים שבועיים."]
                 issues.append(f"{iso} {name}: אין זמנים שבועיים בעמוד")
@@ -210,7 +264,10 @@ def build(days):
             if len(r["daily"]) != 7:
                 issues.append(f"{iso} {name}: {len(r['daily'])} זמני יום במקום 7")
             evs.append(event(f"zmanim-{key}-{d:%Y%m%d}", r["fetched"], allday(d),
-                             f"זמני היום – {name}", "\n".join(desc + ["", f"מקור: {u}"]), u))
+                             f"זמני היום – {name}", "\n".join(desc + ["", f"מקור: {u}"] + (
+                                 [f"מקור לזמן טלית ותפילין: {url_for(d, code, TALLIT_PAGE)}"] if r["weekly"] and t else [])), u))
+            if d.weekday() == 5 and r["parasha"]:
+                evs.append(parasha_event(f"parasha-{key}-{d:%Y%m%d}", d, r, u))
             if d.weekday() == 4:
                 # הבלוק מתחלף בשבת, לכן ההדלקה של שישי היא זו שבעמוד של שישי עצמו
                 t = clock(dict(r["shabbat"]).get("הדלקת נרות", ""))
@@ -238,10 +295,7 @@ def build(days):
             continue
         k, r = named
         u = url_for(d, CITIES[k][0])
-        extra = PARASHA_NOTES.get(iso)
-        extra = f"\n\nהערת היומן (לא מהמקור): {extra}" if extra else ""
-        evs.append(event(f"parasha-{d:%Y%m%d}", r["fetched"], allday(d), " | ".join(r["parasha"]),
-                         f"{r['hebrew']}{extra}\n\nמקור: {u}", u))
+        evs.append(parasha_event(f"parasha-{d:%Y%m%d}", d, r, u))
     write("parasha.ics", "פרשת השבוע", evs, False)
     (OUT / "report.txt").write_text("\n".join(issues) + "\n", "utf-8")
     print(f"חריגות: {len(issues)} (פירוט ב-ics/report.txt)")
@@ -259,7 +313,10 @@ def main():
     a = p.parse_args()
     days = [a.start + timedelta(i) for i in range(a.days)]
     if not a.build_only:
-        ts = [threading.Thread(target=collect, args=(k, days, a.workers, a.refresh))
+        def both(k):
+            collect(k, days, a.workers, a.refresh)
+            collect_tallit(k, days, a.workers, a.refresh)
+        ts = [threading.Thread(target=both, args=(k,))
               for k in ([a.city] if a.city else CITIES)]
         [t.start() for t in ts]; [t.join() for t in ts]
     if not a.fetch_only:

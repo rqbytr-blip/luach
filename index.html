@@ -21,24 +21,29 @@ ul.cals{list-style:none;margin:24px 0 0;padding:0;background:var(--card);border:
 .cals a{background:var(--act);color:var(--on);font-weight:600}.cals button{background:none;color:var(--act)}
 a{color:var(--act)}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
 @media(max-width:560px){.name{flex-basis:100%}.cals a,.cals button{flex:1;justify-content:center}}
-ol{margin:0;padding-inline-start:22px}
+ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 </style>
 </head>
 <body><main>
 <h1>זמני היום ופרשת השבוע ביומן שלך</h1>
-<p>מנוי חינם ליומן של אייפון, אייפד ו־Mac, לפי לוח המאור. בוחרים את העיר שלך, ואם רוצים גם את פרשת השבוע.</p>
+<p>מנוי חינם ליומן של אייפון, אייפד ו־Mac, לפי לוח המאור. בוחרים עיר, וכל הזמנים נכנסים במנוי אחד.</p>
 <ul class="cals" id="cals"></ul>
 <h2>איך מוסיפים באייפון</h2>
-<ol><li>פותחים את הדף הזה ב־Safari ולוחצים "הוספה ליומן".</li><li>מאשרים את המינוי. אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומן בכל המכשירים.</li></ol>
+<ol><li>פותחים את הדף הזה ב־Safari ולוחצים "הוספה ליומן" ליד העיר שלך.</li><li>מאשרים את המינוי. אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומן בכל המכשירים.</li></ol>
 <h2>אם הכפתור לא נפתח</h2>
 <p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
 <h2>מה יש ביומן</h2>
-<p>ביומן של כל עיר: זמני היום בכל יום, וכניסת שבת בכל יום שישי בשעה המדויקת. אין התראות.</p>
+<ul>
+<li><b>בכל יום</b>, בתוך האירוע "זמני היום": עלות השחר, זמן טלית ותפילין, הנץ החמה, סוף זמן קריאת שמע (מג"א וגר"א), סוף זמן תפילה, חצות, מנחה גדולה, מנחה קטנה, פלג המנחה, שקיעה וצאת הכוכבים.</li>
+<li><b>בכל יום שישי</b>: כניסת שבת בשעה המדויקת, ובתוך האירוע גם צאת שבת וצאת ר"ת.</li>
+<li><b>בכל שבת</b>: פרשת השבוע.</li>
+</ul>
+<p>כדי לראות את כל הזמנים לוחצים על האירוע "זמני היום". אין התראות.</p>
 <h2>על המקור</h2>
 <p class="soft">הזמנים נלקחו מ<a href="https://maor.orhachaim.org/">לוח המאור של ישיבת אור החיים</a>. זהו דף עצמאי ולא אתר רשמי של הישיבה. בכל אירוע יש קישור לעמוד המקור. בימים שבהם נתון חסר או חריג במקור מופיעה הערה בתיאור. לפני הסתמכות להלכה כדאי לבדוק מול המקור.</p>
 </main>
 <script>
-const cals=[["parasha","פרשת השבוע","אירוע בכל שבת"],["or-hachaim-jerusalem","ירושלים","זמני היום וכניסת שבת"],["or-hachaim-tel-aviv","תל אביב","זמני היום וכניסת שבת"],["or-hachaim-haifa","חיפה","זמני היום וכניסת שבת"],["or-hachaim-beer-sheva","באר שבע","זמני היום וכניסת שבת"]];
+const cals=[["or-hachaim-jerusalem","ירושלים","כל הזמנים, כניסת שבת ופרשה"],["or-hachaim-tel-aviv","תל אביב","כל הזמנים, כניסת שבת ופרשה"],["or-hachaim-haifa","חיפה","כל הזמנים, כניסת שבת ופרשה"],["or-hachaim-beer-sheva","באר שבע","כל הזמנים, כניסת שבת ופרשה"]];
 const ul=document.getElementById("cals");
 for(const [f,n,s] of cals){
   const url=new URL("ics/"+f+".ics",location.href).href,li=document.createElement("li");
