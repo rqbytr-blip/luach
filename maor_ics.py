@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""לוח המאור (ישיבת אור החיים) -> שני יומני iCalendar לכל עיר (זמני היום; שבת ופרשה). ספרייה סטנדרטית בלבד.
+"""לוח המאור (ישיבת אור החיים) -> שני יומני iCalendar לכל עיר (זמני היום; שבת וחגים). ספרייה סטנדרטית בלבד.
 
   python3 maor_ics.py                 איסוף ימים חסרים לשנה קדימה + הפקה
   python3 maor_ics.py --refresh       איסוף מחדש של כל הטווח + הפקה
@@ -253,6 +253,73 @@ def at(d, secs):
     return f";TZID={TZ}:{t:%Y%m%dT%H%M%S}"
 
 
+# ---------- חגים וצומות: נקבעים מהתאריך העברי שהלוח מפרסם לכל יום (לפי מנהג ארץ ישראל) ----------
+MONTHS = {"תשרי": 7, "חשון": 8, "כסלו": 9, "טבת": 10, "שבט": 11, "אדר א": 12, "אדר": 13, "אדר ב": 13,
+          "ניסן": 1, "אייר": 2, "סיון": 3, "תמוז": 4, "אב": 5, "אלול": 6}
+MONTH_NAMES = {7: "תשרי", 8: "חשוון", 9: "כסלו", 10: "טבת", 11: "שבט", 1: "ניסן", 2: "אייר", 3: "סיוון",
+               4: "תמוז", 5: "אב", 6: "אלול"}
+GEM = dict(zip("אבגדהוזחטיכל", (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30)))
+HEB = "אבגדהוזח"
+
+
+def hebrew_day(text):
+    """'ט״ז בַּאֲדָר ב׳ תשפ״ז' -> (13, 16, 'אדר ב')"""
+    w = re.sub(r"[\u0591-\u05c7׳״'\"]", "", text).split()
+    name = " ".join(w[1:-1])[1:].replace("וו", "ו").replace("מרחשון", "חשון")
+    return MONTHS[name], sum(GEM[c] for c in w[0]), name
+
+
+FIXED = {
+    (7, 1): ("rosh-hashana-1", "ראש השנה א׳"), (7, 2): ("rosh-hashana-2", "ראש השנה ב׳"),
+    (7, 9): ("erev-kippur", "ערב יום הכיפורים"), (7, 10): ("kippur", "יום הכיפורים"),
+    (7, 14): ("erev-sukkot", "ערב סוכות"), (7, 15): ("sukkot", "סוכות"),
+    **{(7, 15 + i): (f"sukkot-chm-{i}", f"חול המועד סוכות {HEB[i - 1]}׳") for i in range(1, 6)},
+    (7, 21): ("hoshana-raba", "הושענא רבה"), (7, 22): ("shmini-atzeret", "שמיני עצרת ושמחת תורה"),
+    (11, 15): ("tu-bishvat", "ט״ו בשבט"),
+    (12, 14): ("purim-katan", "פורים קטן"), (12, 15): ("shushan-purim-katan", "שושן פורים קטן"),
+    (13, 14): ("purim", "פורים"), (13, 15): ("shushan-purim", "שושן פורים"),
+    (1, 14): ("erev-pesach", "ערב פסח"), (1, 15): ("pesach", "פסח"),
+    **{(1, 15 + i): (f"pesach-chm-{i}", f"חול המועד פסח {HEB[i - 1]}׳") for i in range(1, 6)},
+    (1, 21): ("pesach-7", "שביעי של פסח"), (2, 14): ("pesach-sheni", "פסח שני"), (2, 18): ("lag-baomer", "ל״ג בעומר"),
+    (3, 5): ("erev-shavuot", "ערב שבועות"), (3, 6): ("shavuot", "שבועות"),
+    (5, 15): ("tu-beav", "ט״ו באב"), (6, 29): ("erev-rosh-hashana", "ערב ראש השנה"),
+}
+FASTS = {(7, 3): ("gedalia", "צום גדליה"), (10, 10): ("tevet", "צום עשרה בטבת"), (13, 13): ("esther", "תענית אסתר"),
+         (4, 17): ("tamuz", "צום י״ז בתמוז"), (5, 9): ("av", "תשעה באב")}
+
+
+def holidays(d, recs, key):
+    """[(slug, כותרת)] לאירועי יום שלם, ו-(slug, שם) של צום שחל בפועל ביום זה או None."""
+    heb = lambda x: hebrew_day(recs[x.isoformat()]["hebrew"]) if x.isoformat() in recs else None
+    month, day, name = heb(d)
+    out, fast = [], None
+    if (month, day) in FIXED:
+        slug, title = FIXED[month, day]
+        if key == "jerusalem" and slug == "shushan-purim":
+            title = "שושן פורים (פורים בירושלים)"
+        out.append((slug, title))
+    if day == 30 or (day == 1 and month != 7):
+        # ביום ל׳ ראש החודש הוא של החודש הבא
+        nxt = {12: "אדר ב׳", 11: "אדר"}.get(month) if day == 30 else {"אדר א": "אדר א׳", "אדר ב": "אדר ב׳", "אדר": "אדר"}.get(name)
+        if day == 30 and month == 11:
+            after = next((h for h in (heb(d + timedelta(i)) for i in (1, 2)) if h and h[1] < 30), None)
+            nxt = {"אדר א": "אדר א׳"}.get(after[2] if after else "", "אדר")
+        nxt = nxt or MONTH_NAMES[(month % 12 + 1) if day == 30 else month]
+        out.append(("rosh-chodesh", f"ראש חודש {nxt}"))
+    for i in range(8):  # חנוכה: שמונה ימים מכ״ה בכסלו
+        if heb(d - timedelta(i)) == (9, 25, "כסלו"):
+            out.append((f"chanuka-{i + 1}", f"חנוכה {HEB[i]}׳"))
+    wd = d.weekday()
+    if (month, day) in FASTS and wd != 5:
+        fast = FASTS[month, day]
+    yesterday = heb(d - timedelta(1))
+    if wd == 6 and yesterday and yesterday[:2] in FASTS and yesterday[:2] != (13, 13):
+        fast = (FASTS[yesterday[:2]][0], FASTS[yesterday[:2]][1] + " (נדחה)")
+    if wd == 3 and (month, day) == (13, 11):
+        fast = ("esther", "תענית אסתר (מוקדמת)")
+    return out, fast
+
+
 def parasha_event(uid, d, r, u):
     extra = PARASHA_NOTES.get(d.isoformat())
     extra = f"\n\nהערת היומן (לא מהמקור): {extra}" if extra else ""
@@ -305,6 +372,23 @@ def build(days):
                                  url_for(d, code, TALLIT_PAGE) if label == TALLIT else u))
             if d.weekday() == 5 and r["parasha"]:
                 shabbat.append(parasha_event(f"parasha-{day}", d, r, u))
+            days_off, fast = holidays(d, data[key], key)
+            src = f"{name}, {r['hebrew']}\nנקבע לפי התאריך העברי שבלוח."
+            for slug, title in days_off:
+                shabbat.append(event(f"chag-{slug}-{day}", stamp, allday(d), title, src, u))
+            if fast:
+                slug, title = fast
+                shabbat.append(event(f"fast-{slug}-{day}", stamp, allday(d), title, src, u))
+                eve = data[key].get((d - timedelta(1)).isoformat())
+                if slug == "av":
+                    if eve:
+                        point(shabbat, f"fast-start-{slug}", d - timedelta(1), dict(eve["daily"])["שקיעה"], f"תחילת {title}",
+                              f"{name}\nהצום מתחיל בשקיעה של ערב הצום, לפי זמן השקיעה שבלוח.", url_for(d - timedelta(1), code))
+                else:
+                    point(shabbat, f"fast-start-{slug}", d, dict(r["daily"])["עלות השחר"], f"תחילת {title}",
+                          f"{name}\nהצום מתחיל בעלות השחר, לפי הזמן שבלוח.")
+                point(shabbat, f"fast-end-{slug}", d, dict(r["daily"])["צאת הכוכבים"], f"סוף {title}",
+                      f"{name}\nהוצב לפי זמן צאת הכוכבים שבלוח. הלוח עצמו לא מפרסם שעת סיום לצום.")
             # בלוק זמני השבת/חג מסתיים ביום ההדלקה: יום שישי, או ערב חג באמצע השבוע
             tomorrow = data[key].get((d + timedelta(1)).isoformat())
             friday, sh = d.weekday() == 4, dict(r["shabbat"])
@@ -317,9 +401,11 @@ def build(days):
                 for label, slug in (("צאת שבת", "motzei"), ('צאת ר"ת', "motzei-rt")):
                     if label in sh:
                         title = label if friday or slug != "motzei" else "צאת החג"
+                        if title == "צאת החג" and hebrew_day(tomorrow["hebrew"])[:2] == (7, 10):
+                            title = "צאת יום הכיפורים"
                         point(shabbat, slug, d + timedelta(1), sh[label], title, f"{name}, {head}\n{label}: {sh[label]}")
         write(f"or-hachaim-{key}.ics", f"זמני היום – {name}", evs, True, "#2F78B7")
-        write(f"shabbat-{key}.ics", f"שבת ופרשה – {name}", shabbat, True, "#D9822B")
+        write(f"shabbat-{key}.ics", f"שבת וחגים – {name}", shabbat, True, "#CDAA3F")
         issues += [f"{d} {name}: חסר יום" for d in days if d.isoformat() not in data[key]]
     evs = []
     for iso in sorted(set().union(*data.values())):
@@ -336,7 +422,7 @@ def build(days):
         k, r = named
         u = url_for(d, CITIES[k][0])
         evs.append(parasha_event(f"parasha-{d:%Y%m%d}", d, r, u))
-    write("parasha.ics", "פרשת השבוע", evs, False, "#D9822B")
+    write("parasha.ics", "פרשת השבוע", evs, False, "#CDAA3F")
     (OUT / "report.txt").write_text("\n".join(issues) + "\n", "utf-8")
     print(f"חריגות: {len(issues)} (פירוט ב-ics/report.txt)")
 

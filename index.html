@@ -18,7 +18,7 @@ p{margin:0 0 12px}.soft{color:var(--soft)}
 .cals h3{margin:0 0 10px;font-size:19px}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .pair a,.pair button{font:inherit;width:100%;min-height:48px;padding:8px 10px;border-radius:10px;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
-.pair a{font-weight:600;color:#fff}.pair a.day{background:#24639b}.pair a.shabbat{background:#a8550f}
+.pair a{font-weight:600;color:#fff}.pair a.day{background:#24639b}.pair a.shabbat{background:#cdaa3f;color:#1d1705}
 .pair button{background:none;color:var(--act);font-size:15px;min-height:44px}
 .dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-inline-end:6px}
 a{color:var(--act)}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
@@ -32,12 +32,12 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 <h2>איך מוסיפים באייפון</h2>
 <ol>
 <li>פותחים את הדף הזה ב־Safari ולוחצים "הוספת זמני היום" בעיר שלך. מאשרים את המינוי.</li>
-<li>חוזרים לדף, לוחצים "הוספת שבת ופרשה" ומאשרים שוב.</li>
+<li>חוזרים לדף, לוחצים "הוספת שבת וחגים" ומאשרים שוב.</li>
 <li>אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומנים בכל המכשירים.</li>
 </ol>
 <h2>כדאי לבחור צבעים שונים</h2>
 <p>כשלכל יומן יש צבע משלו, מזהים את השבת והפרשה במבט אחד בין שאר הזמנים. למשל:</p>
-<p><span class="dot" style="background:#2f78b7"></span>זמני היום בכחול<br><span class="dot" style="background:#d9822b"></span>שבת ופרשה בכתום</p>
+<p><span class="dot" style="background:#2f78b7"></span>זמני היום בכחול<br><span class="dot" style="background:#cdaa3f"></span>שבת וחגים בזהב (‎#CDAA3F‎)</p>
 <ol>
 <li>פותחים את אפליקציית לוח השנה ולוחצים על "לוחות שנה".</li>
 <li>לוחצים על ⓘ ליד שם היומן.</li>
@@ -48,8 +48,9 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 <p>כל זמן הוא אירוע נפרד בשעה שלו, והשעה כתובה גם בכותרת.</p>
 <ul>
 <li><b>זמני היום</b>: עלות השחר, זמן טלית ותפילין, הנץ החמה, סוף זמן קריאת שמע (מג"א וגר"א), סוף זמן תפילה, חצות, מנחה גדולה, מנחה קטנה, פלג המנחה, שקיעה וצאת הכוכבים.</li>
-<li><b>שבת ופרשה</b>: פרשת השבוע, כניסת שבת, צאת שבת, צאת ר"ת והדלקת נרות בערבי חג.</li>
+<li><b>שבת וחגים</b>: פרשת השבוע, כניסת שבת, צאת שבת, צאת ר"ת, הדלקת נרות וצאת החג, חגים, חול המועד, חנוכה, פורים, ראשי חודשים וצומות עם שעת התחלה וסיום.</li>
 </ul>
+<p>החגים והצומות נקבעים לפי התאריך העברי שבלוח ולפי המנהג בארץ ישראל. הלוח לא מפרסם שעות לצומות, ולכן תחילת הצום מוצבת בעלות השחר (בתשעה באב בשקיעה) וסופו בצאת הכוכבים, לפי הזמנים שבלוח. לזמן סיום מחמיר יותר כדאי לשאול רב. גם שעת היציאה של ראש השנה תשפ״ח, שחל בשבת וראשון, לא מתפרסמת בו ולכן אינה ביומן.</p>
 <p>טלית ותפילין, חצות, מנחה ופלג מתפרסמים בלוח כטווח שבועי, למשל 12:11-13, וכך הם מופיעים ביומן. זמן טלית ותפילין מוצב בשעה המאוחרת של הטווח. הכי נוח לראות את הזמנים בתצוגת יום. אין התראות.</p>
 <h2>אם הכפתור לא נפתח</h2>
 <p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
@@ -58,7 +59,7 @@ ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 </main>
 <script>
 const cities=[["jerusalem","ירושלים"],["tel-aviv","תל אביב"],["haifa","חיפה"],["beer-sheva","באר שבע"]];
-const kinds=[["or-hachaim","זמני היום","day"],["shabbat","שבת ופרשה","shabbat"]];
+const kinds=[["or-hachaim","זמני היום","day"],["shabbat","שבת וחגים","shabbat"]];
 const ul=document.getElementById("cals");
 for(const [k,city] of cities){
   const li=document.createElement("li"),pair=document.createElement("div"),h=document.createElement("h3");
