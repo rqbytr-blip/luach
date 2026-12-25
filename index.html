@@ -13,45 +13,67 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system
 main{max-width:620px;margin:auto;padding:36px 18px 48px}
 h1{font-size:30px;line-height:1.2;margin:0 0 10px}h2{font-size:20px;margin:34px 0 8px}
 p{margin:0 0 12px}.soft{color:var(--soft)}
-ul.cals{list-style:none;margin:24px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
-.cals li{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:14px 16px}
-.cals li+li{border-top:1px solid var(--line)}
-.name{flex:1 1 150px}.name b{display:block}.name span{color:var(--soft);font-size:15px}
-.cals a,.cals button{font:inherit;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--act);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
-.cals a{background:var(--act);color:var(--on);font-weight:600}.cals button{background:none;color:var(--act)}
+.cals{list-style:none;margin:24px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.cals>li{padding:16px}.cals>li+li{border-top:1px solid var(--line)}
+.cals h3{margin:0 0 10px;font-size:19px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair a,.pair button{font:inherit;width:100%;min-height:48px;padding:8px 10px;border-radius:10px;border:0;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
+.pair a{font-weight:600;color:#fff}.pair a.day{background:#24639b}.pair a.shabbat{background:#a8550f}
+.pair button{background:none;color:var(--act);font-size:15px;min-height:44px}
+.dot{display:inline-block;width:.8em;height:.8em;border-radius:50%;margin-inline-end:6px}
 a{color:var(--act)}:focus-visible{outline:3px solid var(--act);outline-offset:2px}
-@media(max-width:560px){.name{flex-basis:100%}.cals a,.cals button{flex:1;justify-content:center}}
 ol,main>ul:not(.cals){margin:0 0 12px;padding-inline-start:22px}
 </style>
 </head>
 <body><main>
 <h1>זמני היום ופרשת השבוע ביומן שלך</h1>
-<p>מנוי חינם ליומן של אייפון, אייפד ו־Mac, לפי לוח המאור. בוחרים עיר, וכל הזמנים נכנסים במנוי אחד.</p>
+<p>מנוי חינם ליומן של אייפון, אייפד ו־Mac, לפי לוח המאור. לכל עיר יש שני יומנים, כדי שאפשר יהיה לצבוע את השבת בצבע אחר.</p>
 <ul class="cals" id="cals"></ul>
 <h2>איך מוסיפים באייפון</h2>
-<ol><li>פותחים את הדף הזה ב־Safari ולוחצים "הוספה ליומן" ליד העיר שלך.</li><li>מאשרים את המינוי. אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומן בכל המכשירים.</li></ol>
-<h2>אם הכפתור לא נפתח</h2>
-<p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
-<h2>מה יש ביומן</h2>
-<p>כל זמן הוא אירוע נפרד שיושב בשעה שלו ביומן:</p>
+<ol>
+<li>פותחים את הדף הזה ב־Safari ולוחצים "הוספת זמני היום" בעיר שלך. מאשרים את המינוי.</li>
+<li>חוזרים לדף, לוחצים "הוספת שבת ופרשה" ומאשרים שוב.</li>
+<li>אם מופיעה בחירת חשבון, בוחרים iCloud כדי לראות את היומנים בכל המכשירים.</li>
+</ol>
+<h2>כדאי לבחור צבעים שונים</h2>
+<p>כשלכל יומן יש צבע משלו, מזהים את השבת והפרשה במבט אחד בין שאר הזמנים. למשל:</p>
+<p><span class="dot" style="background:#2f78b7"></span>זמני היום בכחול<br><span class="dot" style="background:#d9822b"></span>שבת ופרשה בכתום</p>
+<ol>
+<li>פותחים את אפליקציית לוח השנה ולוחצים על "לוחות שנה".</li>
+<li>לוחצים על ⓘ ליד שם היומן.</li>
+<li>בוחרים צבע ומאשרים. חוזרים על זה ביומן השני.</li>
+</ol>
+<p>ב־Mac לוחצים לחיצה ימנית על שם היומן ברשימה ובוחרים צבע. באותה רשימה אפשר גם להסתיר יומן ולהשאיר רק את השבת.</p>
+<h2>מה יש בכל יומן</h2>
+<p>כל זמן הוא אירוע נפרד בשעה שלו, והשעה כתובה גם בכותרת.</p>
 <ul>
-<li><b>בכל יום</b>: עלות השחר, זמן טלית ותפילין, הנץ החמה, סוף זמן קריאת שמע (מג"א וגר"א), סוף זמן תפילה, חצות, מנחה גדולה, מנחה קטנה, פלג המנחה, שקיעה וצאת הכוכבים.</li>
-<li><b>שבת וחג</b>: כניסת שבת, צאת שבת, צאת ר"ת והדלקת נרות בערבי חג.</li>
-<li><b>בכל שבת</b>: פרשת השבוע.</li>
+<li><b>זמני היום</b>: עלות השחר, זמן טלית ותפילין, הנץ החמה, סוף זמן קריאת שמע (מג"א וגר"א), סוף זמן תפילה, חצות, מנחה גדולה, מנחה קטנה, פלג המנחה, שקיעה וצאת הכוכבים.</li>
+<li><b>שבת ופרשה</b>: פרשת השבוע, כניסת שבת, צאת שבת, צאת ר"ת והדלקת נרות בערבי חג.</li>
 </ul>
 <p>טלית ותפילין, חצות, מנחה ופלג מתפרסמים בלוח כטווח שבועי, למשל 12:11-13, וכך הם מופיעים ביומן. זמן טלית ותפילין מוצב בשעה המאוחרת של הטווח. הכי נוח לראות את הזמנים בתצוגת יום. אין התראות.</p>
+<h2>אם הכפתור לא נפתח</h2>
+<p>לוחצים "העתקת קישור". ביומן בוחרים לוחות שנה, הוספת לוח שנה, הוספת מינוי ללוח שנה, ומדביקים.</p>
 <h2>על המקור</h2>
 <p class="soft">הזמנים נלקחו מ<a href="https://maor.orhachaim.org/">לוח המאור של ישיבת אור החיים</a>. זהו דף עצמאי ולא אתר רשמי של הישיבה. בכל אירוע יש קישור לעמוד המקור. בימים שבהם נתון חסר או חריג במקור מופיעה הערה בתיאור. לפני הסתמכות להלכה כדאי לבדוק מול המקור.</p>
 </main>
 <script>
-const cals=[["or-hachaim-jerusalem","ירושלים","כל הזמנים, שבת ופרשה"],["or-hachaim-tel-aviv","תל אביב","כל הזמנים, שבת ופרשה"],["or-hachaim-haifa","חיפה","כל הזמנים, שבת ופרשה"],["or-hachaim-beer-sheva","באר שבע","כל הזמנים, שבת ופרשה"]];
+const cities=[["jerusalem","ירושלים"],["tel-aviv","תל אביב"],["haifa","חיפה"],["beer-sheva","באר שבע"]];
+const kinds=[["or-hachaim","זמני היום","day"],["shabbat","שבת ופרשה","shabbat"]];
 const ul=document.getElementById("cals");
-for(const [f,n,s] of cals){
-  const url=new URL("ics/"+f+".ics",location.href).href,li=document.createElement("li");
-  li.innerHTML=`<div class="name"><b>${n}</b><span>${s}</span></div><a aria-label="הוספת ${n} ליומן">הוספה ליומן</a><button type="button" aria-label="העתקת הקישור של ${n}">העתקת קישור</button>`;
-  li.querySelector("a").href=url.replace(/^https?:/,"webcal:");
-  const b=li.querySelector("button");
-  b.onclick=async()=>{try{await navigator.clipboard.writeText(url);b.textContent="הועתק";setTimeout(()=>b.textContent="העתקת קישור",2000)}catch{prompt("הקישור להעתקה:",url)}};
+for(const [k,city] of cities){
+  const li=document.createElement("li"),pair=document.createElement("div"),h=document.createElement("h3");
+  h.textContent=city;pair.className="pair";li.append(h,pair);
+  const links=kinds.map(([f,n,c])=>[new URL(`ics/${f}-${k}.ics`,location.href).href,n,c]);
+  for(const [url,n,c] of links){
+    const a=document.createElement("a");a.href=url.replace(/^https?:/,"webcal:");a.className=c;a.textContent="הוספת "+n;
+    a.setAttribute("aria-label",`הוספת ${n}, ${city}, ליומן`);pair.append(a);
+  }
+  for(const [url,n] of links){
+    const b=document.createElement("button");b.type="button";b.textContent="העתקת קישור";
+    b.setAttribute("aria-label",`העתקת הקישור של ${n}, ${city}`);
+    b.onclick=async()=>{try{await navigator.clipboard.writeText(url);b.textContent="הועתק";setTimeout(()=>b.textContent="העתקת קישור",2000)}catch{prompt("הקישור להעתקה:",url)}};
+    pair.append(b);
+  }
   ul.append(li);
 }
 </script>

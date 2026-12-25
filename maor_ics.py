@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""לוח המאור (ישיבת אור החיים) -> חמישה יומני iCalendar. ספרייה סטנדרטית בלבד.
+"""לוח המאור (ישיבת אור החיים) -> שני יומני iCalendar לכל עיר (זמני היום; שבת ופרשה). ספרייה סטנדרטית בלבד.
 
   python3 maor_ics.py                 איסוף ימים חסרים לשנה קדימה + הפקה
   python3 maor_ics.py --refresh       איסוף מחדש של כל הטווח + הפקה
@@ -197,9 +197,10 @@ def allday(d):
     return [f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{d + timedelta(1):%Y%m%d}"]
 
 
-def write(name, title, events, tz):
+def write(name, title, events, tz, color):
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//maor-ics//Luach HaMaor//HE", "CALSCALE:GREGORIAN",
              "METHOD:PUBLISH", f"X-WR-CALNAME:{esc(title)}", f"X-WR-TIMEZONE:{TZ}",
+             f"X-APPLE-CALENDAR-COLOR:{color}",
              "REFRESH-INTERVAL;VALUE=DURATION:P1D", "X-PUBLISHED-TTL:P1D"]
     lines += (VTZ if tz else []) + [l for e in events for l in e] + ["END:VCALENDAR"]
     OUT.mkdir(exist_ok=True)
@@ -261,22 +262,23 @@ def parasha_event(uid, d, r, u):
 def build(days):
     issues, data = [], {k: load(k) for k in CITIES}
     for key, (code, name) in CITIES.items():
-        evs, tallit = [], load(f"{key}-tallit")
+        evs, shabbat, tallit = [], [], load(f"{key}-tallit")
         for iso, r in sorted(data[key].items()):
             d = date.fromisoformat(iso)
             u, day, stamp = url_for(d, code), f"{key}-{d:%Y%m%d}", r["fetched"]
 
-            def point(uid, on, text, title, desc, url=u):
+            def point(out, uid, on, text, title, desc, url=u):
                 c = clock(text)
                 if not c:
                     issues.append(f"{iso} {name}: ערך לא צפוי {title}={text!r}"); return
-                evs.append(event(f"{uid}-{day}", stamp, ["DTSTART" + at(on, c[0] * 3600 + c[1] * 60 + c[2])], title, desc, url))
+                out.append(event(f"{uid}-{day}", stamp, ["DTSTART" + at(on, c[0] * 3600 + c[1] * 60 + c[2])],
+                                 f"{title} {LRM}{text}{LRM}", desc, url))
 
             missing = "" if r["weekly"] else "\nהערת היומן (לא מהמקור): בתאריך זה הלוח לא פרסם זמן טלית ותפילין, חצות, מנחה ופלג."
             if missing:
                 issues.append(f"{iso} {name}: אין זמנים שבועיים בעמוד")
             for label, text in r["daily"]:
-                point(SLUGS[label], d, text, f"{label} {LRM}{text}{LRM}",
+                point(evs, SLUGS[label], d, text, label,
                       f"{name}, {r['hebrew']}" + (missing if label == "הנץ החמה" else ""))
             shift = clock_shift(r)
             if shift:
@@ -289,6 +291,8 @@ def build(days):
                 if not sp:
                     issues.append(f"{iso} {name}: ערך לא צפוי {label}={text!r}"); continue
                 x, y = sp[0] + shift, sp[1] + shift
+                hour, rest = text.split(":", 1)
+                shown = f"{int(hour) + shift // 60}:{rest}"  # הכותרת לפי השעון של אותו יום
                 desc = f"{name}, {r['hebrew']}\nטווח שבועי כפי שפורסם בלוח: {LRM}{text}{LRM}\nהלוח מפרסם זמן זה לכל השבוע, מתחילת השבוע ועד סופו, ולא דקה לכל יום."
                 if label == TALLIT and y > x:
                     x = y  # תחילת זמן: מוצב בקצה המאוחר, כדי שלא יוצג לפני הזמן באף יום בשבוע
@@ -297,10 +301,10 @@ def build(days):
                     desc += "\nהערת היומן (לא מהמקור): בלוח הזמן נקוב בשעון חורף. האירוע הוצב לפי שעון קיץ, שנוהג ביום זה."
                 evs.append(event(f"{SLUGS[label]}-{day}", stamp,
                                  ["DTSTART" + at(d, x * 60)] + (["DTEND" + at(d, y * 60)] if y > x else []),
-                                 label + ("" if shift else f" {LRM}{text}{LRM}"), desc,
+                                 f"{label} {LRM}{shown}{LRM}", desc,
                                  url_for(d, code, TALLIT_PAGE) if label == TALLIT else u))
             if d.weekday() == 5 and r["parasha"]:
-                evs.append(parasha_event(f"parasha-{day}", d, r, u))
+                shabbat.append(parasha_event(f"parasha-{day}", d, r, u))
             # בלוק זמני השבת/חג מסתיים ביום ההדלקה: יום שישי, או ערב חג באמצע השבוע
             tomorrow = data[key].get((d + timedelta(1)).isoformat())
             friday, sh = d.weekday() == 4, dict(r["shabbat"])
@@ -308,13 +312,14 @@ def build(days):
                 if "הדלקת נרות" not in sh:
                     issues.append(f"{iso} {name}: אין הדלקת נרות"); continue
                 head = tomorrow["parasha"][0] if friday and tomorrow and tomorrow["parasha"] else r["hebrew"]
-                point("candles", d, sh["הדלקת נרות"], f"{'כניסת שבת' if friday else 'הדלקת נרות'} – {name}",
-                      f"{head}\nהדלקת נרות: {sh['הדלקת נרות']}")
+                point(shabbat, "candles", d, sh["הדלקת נרות"], "כניסת שבת" if friday else "הדלקת נרות",
+                      f"{name}, {head}\nהדלקת נרות: {sh['הדלקת נרות']}")
                 for label, slug in (("צאת שבת", "motzei"), ('צאת ר"ת', "motzei-rt")):
                     if label in sh:
                         title = label if friday or slug != "motzei" else "צאת החג"
-                        point(slug, d + timedelta(1), sh[label], f"{title} – {name}", f"{head}\n{label}: {sh[label]}")
-        write(f"or-hachaim-{key}.ics", f"אור החיים – {name}", evs, True)
+                        point(shabbat, slug, d + timedelta(1), sh[label], title, f"{name}, {head}\n{label}: {sh[label]}")
+        write(f"or-hachaim-{key}.ics", f"זמני היום – {name}", evs, True, "#2F78B7")
+        write(f"shabbat-{key}.ics", f"שבת ופרשה – {name}", shabbat, True, "#D9822B")
         issues += [f"{d} {name}: חסר יום" for d in days if d.isoformat() not in data[key]]
     evs = []
     for iso in sorted(set().union(*data.values())):
@@ -331,7 +336,7 @@ def build(days):
         k, r = named
         u = url_for(d, CITIES[k][0])
         evs.append(parasha_event(f"parasha-{d:%Y%m%d}", d, r, u))
-    write("parasha.ics", "פרשת השבוע", evs, False)
+    write("parasha.ics", "פרשת השבוע", evs, False, "#D9822B")
     (OUT / "report.txt").write_text("\n".join(issues) + "\n", "utf-8")
     print(f"חריגות: {len(issues)} (פירוט ב-ics/report.txt)")
 
