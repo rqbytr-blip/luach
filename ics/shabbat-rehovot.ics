@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172600
-SUMMARY:צאת שבת ‎17:26‎
-DESCRIPTION:רחובות\, פרשת וארא\nצאת שבת: 17:26\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270109T172500
+SUMMARY:צאת שבת ‎17:25‎
+DESCRIPTION:רחובות\, פרשת וארא\nצאת שבת: 17:25\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -192,9 +192,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T164000
-SUMMARY:כניסת שבת ‎16:40‎
-DESCRIPTION:רחובות\, פרשת בא\nהדלקת נרות: 16:40\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270115T163900
+SUMMARY:כניסת שבת ‎16:39‎
+DESCRIPTION:רחובות\, פרשת בא\nהדלקת נרות: 16:39\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -305,9 +305,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165300
-SUMMARY:כניסת שבת ‎16:53‎
-DESCRIPTION:רחובות\, פרשת יתרו\nהדלקת נרות: 16:53\n\
+DTSTART;TZID=Asia/Jerusalem:20270129T165200
+SUMMARY:כניסת שבת ‎16:52‎
+DESCRIPTION:רחובות\, פרשת יתרו\nהדלקת נרות: 16:52\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174500
-SUMMARY:צאת שבת ‎17:45‎
-DESCRIPTION:רחובות\, פרשת יתרו\nצאת שבת: 17:45\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270130T174400
+SUMMARY:צאת שבת ‎17:44‎
+DESCRIPTION:רחובות\, פרשת יתרו\nצאת שבת: 17:44\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -908,9 +908,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193400
-SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:רחובות\, פרשת שמיני\nצאת שבת: 19:34\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270403T193300
+SUMMARY:צאת שבת ‎19:33‎
+DESCRIPTION:רחובות\, פרשת שמיני\nצאת שבת: 19:33\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:רחובות\, פרשת תזריע\nהדלקת נרות: 18:47\
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:רחובות\, פרשת תזריע\nהדלקת נרות: 18:46\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1085,10 +1085,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:רחובות\, י״ד בְּנִיסָן תשפ״ז\nצאת ש
- בת: 19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ בת: 19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1245,10 +1245,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195100
-SUMMARY:צאת החג ‎19:51‎
+DTSTART;TZID=Asia/Jerusalem:20270428T195000
+SUMMARY:צאת החג ‎19:50‎
 DESCRIPTION:רחובות\, כ׳ בְּנִיסָן תשפ״ז\nצאת שב
- ת: 19:51\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:50\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1295,9 +1295,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T195300
-SUMMARY:צאת שבת ‎19:53‎
-DESCRIPTION:רחובות\, פרשת אחרי מות\nצאת שבת: 19:53\n
+DTSTART;TZID=Asia/Jerusalem:20270501T195200
+SUMMARY:צאת שבת ‎19:52‎
+DESCRIPTION:רחובות\, פרשת אחרי מות\nצאת שבת: 19:52\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1357,9 +1357,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270508T195800
-SUMMARY:צאת שבת ‎19:58‎
-DESCRIPTION:רחובות\, פרשת קדשים\nצאת שבת: 19:58\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270508T195700
+SUMMARY:צאת שבת ‎19:57‎
+DESCRIPTION:רחובות\, פרשת קדשים\nצאת שבת: 19:57\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1419,9 +1419,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270515T200300
-SUMMARY:צאת שבת ‎20:03‎
-DESCRIPTION:רחובות\, פרשת אמור\nצאת שבת: 20:03\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270515T200200
+SUMMARY:צאת שבת ‎20:02‎
+DESCRIPTION:רחובות\, פרשת אמור\nצאת שבת: 20:02\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1468,9 +1468,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270521T191600
-SUMMARY:כניסת שבת ‎19:16‎
-DESCRIPTION:רחובות\, שבת פסח שני\nהדלקת נרות: 19:16
+DTSTART;TZID=Asia/Jerusalem:20270521T191500
+SUMMARY:כניסת שבת ‎19:15‎
+DESCRIPTION:רחובות\, שבת פסח שני\nהדלקת נרות: 19:15
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1481,9 +1481,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:רחובות\, שבת פסח שני\nצאת שבת: 20:08\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270522T200700
+SUMMARY:צאת שבת ‎20:07‎
+DESCRIPTION:רחובות\, שבת פסח שני\nצאת שבת: 20:07\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1546,9 +1546,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T201200
-SUMMARY:צאת שבת ‎20:12‎
-DESCRIPTION:רחובות\, פרשת בחקתי\nצאת שבת: 20:12\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270529T201100
+SUMMARY:צאת שבת ‎20:11‎
+DESCRIPTION:רחובות\, פרשת בחקתי\nצאת שבת: 20:11\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1597,9 +1597,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270605T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:רחובות\, פרשת במדבר\nצאת שבת: 20:16\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270605T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:רחובות\, פרשת במדבר\nצאת שבת: 20:15\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1682,9 +1682,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192800
-SUMMARY:כניסת שבת ‎19:28‎
-DESCRIPTION:רחובות\, שבת שבועות\nהדלקת נרות: 19:28\
+DTSTART;TZID=Asia/Jerusalem:20270611T192700
+SUMMARY:כניסת שבת ‎19:27‎
+DESCRIPTION:רחובות\, שבת שבועות\nהדלקת נרות: 19:27\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1695,9 +1695,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270612T201900
-SUMMARY:צאת שבת ‎20:19‎
-DESCRIPTION:רחובות\, שבת שבועות\nצאת שבת: 20:19\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270612T201800
+SUMMARY:צאת שבת ‎20:18‎
+DESCRIPTION:רחובות\, שבת שבועות\nצאת שבת: 20:18\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1736,10 +1736,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270618T193000
-SUMMARY:כניסת שבת ‎19:30‎
-DESCRIPTION:רחובות\, פרשת בהעלתך\nהדלקת נרות: 19:3
- 0\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+DTSTART;TZID=Asia/Jerusalem:20270618T192900
+SUMMARY:כניסת שבת ‎19:29‎
+DESCRIPTION:רחובות\, פרשת בהעלתך\nהדלקת נרות: 19:2
+ 9\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1800,9 +1800,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:רחובות\, פרשת שלח־לך\nצאת שבת: 20:23\n\n
+DTSTART;TZID=Asia/Jerusalem:20270626T202200
+SUMMARY:צאת שבת ‎20:22‎
+DESCRIPTION:רחובות\, פרשת שלח־לך\nצאת שבת: 20:22\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1838,9 +1838,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193200
-SUMMARY:כניסת שבת ‎19:32‎
-DESCRIPTION:רחובות\, פרשת קורח\nהדלקת נרות: 19:32\n\
+DTSTART;TZID=Asia/Jerusalem:20270702T193100
+SUMMARY:כניסת שבת ‎19:31‎
+DESCRIPTION:רחובות\, פרשת קורח\nהדלקת נרות: 19:31\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1851,9 +1851,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270703T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:רחובות\, פרשת קורח\nצאת שבת: 20:23\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270703T202200
+SUMMARY:צאת שבת ‎20:22‎
+DESCRIPTION:רחובות\, פרשת קורח\nצאת שבת: 20:22\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1911,9 +1911,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:רחובות\, פרשת חוקת\nהדלקת נרות: 19:31\n\
+DTSTART;TZID=Asia/Jerusalem:20270709T193000
+SUMMARY:כניסת שבת ‎19:30‎
+DESCRIPTION:רחובות\, פרשת חוקת\nהדלקת נרות: 19:30\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -2118,10 +2118,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270731T201100
-SUMMARY:צאת שבת ‎20:11‎
+DTSTART;TZID=Asia/Jerusalem:20270731T201000
+SUMMARY:צאת שבת ‎20:10‎
 DESCRIPTION:רחובות\, פרשת מטות־מסעי\nצאת שבת: 20:1
- 1\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 0\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2168,9 +2168,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191500
-SUMMARY:כניסת שבת ‎19:15‎
-DESCRIPTION:רחובות\, פרשת דברים\nהדלקת נרות: 19:15\
+DTSTART;TZID=Asia/Jerusalem:20270806T191400
+SUMMARY:כניסת שבת ‎19:14‎
+DESCRIPTION:רחובות\, פרשת דברים\nהדלקת נרות: 19:14\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2181,9 +2181,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200500
-SUMMARY:צאת שבת ‎20:05‎
-DESCRIPTION:רחובות\, פרשת דברים\nצאת שבת: 20:05\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270807T200400
+SUMMARY:צאת שבת ‎20:04‎
+DESCRIPTION:רחובות\, פרשת דברים\nצאת שבת: 20:04\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2320,9 +2320,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:רחובות\, פרשת עקב\nהדלקת נרות: 19:01\n\n
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:רחובות\, פרשת עקב\nהדלקת נרות: 19:00\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2444,10 +2444,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת ‎18:44‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184300
+SUMMARY:כניסת שבת ‎18:43‎
 DESCRIPTION:רחובות\, שבת ראש השנה למעשר בהמה\nהד
- לקת נרות: 18:44\n\nהזמנים בעיר זו אינם הזמנים
+ לקת נרות: 18:43\n\nהזמנים בעיר זו אינם הזמנים
   הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -2458,10 +2458,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193400
-SUMMARY:צאת שבת ‎19:34‎
+DTSTART;TZID=Asia/Jerusalem:20270904T193300
+SUMMARY:צאת שבת ‎19:33‎
 DESCRIPTION:רחובות\, שבת ראש השנה למעשר בהמה\nצא
- ת שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים הר
+ ת שבת: 19:33\n\nהזמנים בעיר זו אינם הזמנים הר
  שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
  בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
  רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
@@ -2501,10 +2501,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183500
-SUMMARY:כניסת שבת ‎18:35‎
+DTSTART;TZID=Asia/Jerusalem:20270910T183400
+SUMMARY:כניסת שבת ‎18:34‎
 DESCRIPTION:רחובות\, פרשת כי־תצא\nהדלקת נרות: 18:3
- 5\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 4\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2552,10 +2552,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-rehovot-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182600
-SUMMARY:כניסת שבת ‎18:26‎
+DTSTART;TZID=Asia/Jerusalem:20270917T182500
+SUMMARY:כניסת שבת ‎18:25‎
 DESCRIPTION:רחובות\, פרשת כי־תבוא\nהדלקת נרות: 18
- :26\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ :25\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2766,8 +2766,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-gedalia-rehovot-20271004@maor-orhachaim.ics
 DTSTAMP:20261225T111020Z
-DTSTART;TZID=Asia/Jerusalem:20271004T183800
-SUMMARY:סוף צום גדליה ‎18:38‎
+DTSTART;TZID=Asia/Jerusalem:20271004T183700
+SUMMARY:סוף צום גדליה ‎18:37‎
 DESCRIPTION:רחובות\nהוצב לפי זמן צאת הכוכבים המ
  חושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
@@ -2857,10 +2857,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T184600
-SUMMARY:צאת יום הכיפורים ‎18:46‎
+DTSTART;TZID=Asia/Jerusalem:20271011T184500
+SUMMARY:צאת יום הכיפורים ‎18:45‎
 DESCRIPTION:רחובות\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת 
- שבת: 18:46\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ שבת: 18:45\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2918,9 +2918,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271016T184000
-SUMMARY:צאת שבת ‎18:40‎
-DESCRIPTION:רחובות\, שבת ערב סוכות\nצאת שבת: 18:40\n
+DTSTART;TZID=Asia/Jerusalem:20271016T183900
+SUMMARY:צאת שבת ‎18:39‎
+DESCRIPTION:רחובות\, שבת ערב סוכות\nצאת שבת: 18:39\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3347,9 +3347,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170900
-SUMMARY:צאת שבת ‎17:09‎
-DESCRIPTION:רחובות\, פרשת חיי שרה\nצאת שבת: 17:09\n\n
+DTSTART;TZID=Asia/Jerusalem:20271127T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:רחובות\, פרשת חיי שרה\nצאת שבת: 17:08\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3576,9 +3576,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-rehovot-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:רחובות\, פרשת וישב\nצאת שבת: 17:15\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271225T171400
+SUMMARY:צאת שבת ‎17:14‎
+DESCRIPTION:רחובות\, פרשת וישב\nצאת שבת: 17:14\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה

@@ -2814,8 +2814,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-beer-sheva-20270112@maor-orhachaim.ics
 DTSTAMP:20261225T105615Z
-DTSTART;TZID=Asia/Jerusalem:20270112T121900
-SUMMARY:מנחה גדולה ‎12:19‎
+DTSTART;TZID=Asia/Jerusalem:20270112T122000
+SUMMARY:מנחה גדולה ‎12:20‎
 DESCRIPTION:באר שבע\, ד׳ בִּשְׁבָט תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (10.1 עד 16.1): ‎12:19-21‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -3298,8 +3298,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105619Z
-DTSTART;TZID=Asia/Jerusalem:20270115T160900
-SUMMARY:פלג המנחה ‎16:09‎
+DTSTART;TZID=Asia/Jerusalem:20270115T161000
+SUMMARY:פלג המנחה ‎16:10‎
 DESCRIPTION:באר שבע\, ז׳ בִּשְׁבָט תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (10.1 עד 16.1): ‎16:06-10‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -7322,8 +7322,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270211@maor-orhachaim.ics
 DTSTAMP:20261225T105740Z
-DTSTART;TZID=Asia/Jerusalem:20270211T163100
-SUMMARY:פלג המנחה ‎16:31‎
+DTSTART;TZID=Asia/Jerusalem:20270211T163000
+SUMMARY:פלג המנחה ‎16:30‎
 DESCRIPTION:באר שבע\, ד׳ בַּאֲדָר א׳ תשפ״ז\nבלוח
   מופיע טווח לכל השבוע (7.2 עד 13.2): ‎16:28-32‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -9106,8 +9106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270223@maor-orhachaim.ics
 DTSTAMP:20261225T105822Z
-DTSTART;TZID=Asia/Jerusalem:20270223T163800
-SUMMARY:פלג המנחה ‎16:38‎
+DTSTART;TZID=Asia/Jerusalem:20270223T163900
+SUMMARY:פלג המנחה ‎16:39‎
 DESCRIPTION:באר שבע\, ט״ז בַּאֲדָר א׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (21.2 עד 27.2): ‎16:37-41‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -14346,8 +14346,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270330@maor-orhachaim.ics
 DTSTAMP:20261225T110000Z
-DTSTART;TZID=Asia/Jerusalem:20270330T175700
-SUMMARY:פלג המנחה ‎17:57‎
+DTSTART;TZID=Asia/Jerusalem:20270330T175800
+SUMMARY:פלג המנחה ‎17:58‎
 DESCRIPTION:באר שבע\, כ״א בַּאֲדָר ב׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (28.3 עד 3.4): ‎17:56-59‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -14484,8 +14484,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-ktana-beer-sheva-20270331@maor-orhachaim.ics
 DTSTAMP:20261225T110001Z
-DTSTART;TZID=Asia/Jerusalem:20270331T162600
-SUMMARY:מנחה קטנה ‎16:26‎
+DTSTART;TZID=Asia/Jerusalem:20270331T162500
+SUMMARY:מנחה קטנה ‎16:25‎
 DESCRIPTION:באר שבע\, כ״ב בַּאֲדָר ב׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (28.3 עד 3.4): ‎16:25-26‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -15474,8 +15474,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-beer-sheva-20270407@maor-orhachaim.ics
 DTSTAMP:20261225T110037Z
-DTSTART;TZID=Asia/Jerusalem:20270407T051100
-SUMMARY:זמן טלית ותפילין ‎5:11‎
+DTSTART;TZID=Asia/Jerusalem:20270407T051000
+SUMMARY:זמן טלית ותפילין ‎5:10‎
 DESCRIPTION:באר שבע\, כ״ט בַּאֲדָר ב׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (4.4 עד 10.4): ‎5:15-06‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -16724,8 +16724,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-ktana-beer-sheva-20270415@maor-orhachaim.ics
 DTSTAMP:20261225T110111Z
-DTSTART;TZID=Asia/Jerusalem:20270415T163000
-SUMMARY:מנחה קטנה ‎16:30‎
+DTSTART;TZID=Asia/Jerusalem:20270415T162900
+SUMMARY:מנחה קטנה ‎16:29‎
 DESCRIPTION:באר שבע\, ח׳ בְּנִיסָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (11.4 עד 17.4): ‎16:28-30‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -16738,8 +16738,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270415@maor-orhachaim.ics
 DTSTAMP:20261225T110111Z
-DTSTART;TZID=Asia/Jerusalem:20270415T180600
-SUMMARY:פלג המנחה ‎18:06‎
+DTSTART;TZID=Asia/Jerusalem:20270415T180500
+SUMMARY:פלג המנחה ‎18:05‎
 DESCRIPTION:באר שבע\, ח׳ בְּנִיסָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (11.4 עד 17.4): ‎18:03-06‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -18674,8 +18674,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110142Z
-DTSTART;TZID=Asia/Jerusalem:20270428T181200
-SUMMARY:פלג המנחה ‎18:12‎
+DTSTART;TZID=Asia/Jerusalem:20270428T181300
+SUMMARY:פלג המנחה ‎18:13‎
 DESCRIPTION:באר שבע\, כ״א בְּנִיסָן תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (25.4 עד 1.5): ‎18:11-14‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -22822,8 +22822,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-beer-sheva-20270526@maor-orhachaim.ics
 DTSTAMP:20261225T110308Z
-DTSTART;TZID=Asia/Jerusalem:20270526T131400
-SUMMARY:מנחה גדולה ‎13:14‎
+DTSTART;TZID=Asia/Jerusalem:20270526T131300
+SUMMARY:מנחה גדולה ‎13:13‎
 DESCRIPTION:באר שבע\, י״ט בְּאִיָיר תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (23.5 עד 29.5): ‎13:13-14‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -23002,8 +23002,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270527@maor-orhachaim.ics
 DTSTAMP:20261225T110310Z
-DTSTART;TZID=Asia/Jerusalem:20270527T182800
-SUMMARY:פלג המנחה ‎18:28‎
+DTSTART;TZID=Asia/Jerusalem:20270527T182900
+SUMMARY:פלג המנחה ‎18:29‎
 DESCRIPTION:באר שבע\, כ׳ בְּאִיָיר תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (23.5 עד 29.5): ‎18:26-30‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -27276,8 +27276,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-beer-sheva-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110428Z
-DTSTART;TZID=Asia/Jerusalem:20270625T124400
-SUMMARY:חצות היום ‎12:44‎
+DTSTART;TZID=Asia/Jerusalem:20270625T124300
+SUMMARY:חצות היום ‎12:43‎
 DESCRIPTION:באר שבע\, כ׳ בְּסִיוָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (20.6 עד 26.6): ‎12:42-44‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -31506,8 +31506,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T183400
-SUMMARY:פלג המנחה ‎18:34‎
+DTSTART;TZID=Asia/Jerusalem:20270723T183500
+SUMMARY:פלג המנחה ‎18:35‎
 DESCRIPTION:באר שבע\, י״ח בְּתַמּוּז תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (18.7 עד 24.7): ‎18:37-34‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -32218,8 +32218,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-beer-sheva-20270728@maor-orhachaim.ics
 DTSTAMP:20261225T110608Z
-DTSTART;TZID=Asia/Jerusalem:20270728T132300
-SUMMARY:מנחה גדולה ‎13:23‎
+DTSTART;TZID=Asia/Jerusalem:20270728T132200
+SUMMARY:מנחה גדולה ‎13:22‎
 DESCRIPTION:באר שבע\, כ״ג בְּתַמּוּז תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (25.7 עד 31.7): ‎13:23-22‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -37770,8 +37770,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110811Z
-DTSTART;TZID=Asia/Jerusalem:20270903T180000
-SUMMARY:פלג המנחה ‎18:00‎
+DTSTART;TZID=Asia/Jerusalem:20270903T175900
+SUMMARY:פלג המנחה ‎17:59‎
 DESCRIPTION:באר שבע\, א׳ בֶּאֱלוּל תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (29.8 עד 4.9): ‎18:05-58‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -38020,8 +38020,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-beer-sheva-20270905@maor-orhachaim.ics
 DTSTAMP:20261225T110816Z
-DTSTART;TZID=Asia/Jerusalem:20270906T004000
-SUMMARY:חצות הלילה ‎0:40‎
+DTSTART;TZID=Asia/Jerusalem:20270906T003900
+SUMMARY:חצות הלילה ‎0:39‎
 DESCRIPTION:באר שבע\, הלילה שבין 5.9 ל-6.9\nהזמן אינ
  ו מופיע בלוח. הוא חושב כאמצע בין חצות היו
  ם של שני הימים\, וייתכן הפרש של דקה.
@@ -42686,8 +42686,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20271006@maor-orhachaim.ics
 DTSTAMP:20261225T111021Z
-DTSTART;TZID=Asia/Jerusalem:20271006T172300
-SUMMARY:פלג המנחה ‎17:23‎
+DTSTART;TZID=Asia/Jerusalem:20271006T172200
+SUMMARY:פלג המנחה ‎17:22‎
 DESCRIPTION:באר שבע\, ה׳ בְּתִשְׁרֵי תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (3.10 עד 9.10): ‎17:26-19‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -44926,8 +44926,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111105Z
-DTSTART;TZID=Asia/Jerusalem:20271021T170800
-SUMMARY:פלג המנחה ‎17:08‎
+DTSTART;TZID=Asia/Jerusalem:20271021T170700
+SUMMARY:פלג המנחה ‎17:07‎
 DESCRIPTION:באר שבע\, כ׳ בְּתִשְׁרֵי תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎17:11-06
  ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
@@ -47014,8 +47014,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-beer-sheva-20271104@maor-orhachaim.ics
 DTSTAMP:20261225T111143Z
-DTSTART;TZID=Asia/Jerusalem:20271104T155600
-SUMMARY:פלג המנחה ‎15:56‎
+DTSTART;TZID=Asia/Jerusalem:20271104T155700
+SUMMARY:פלג המנחה ‎15:57‎
 DESCRIPTION:באר שבע\, ד׳ בְּחֶשְׁוָן תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (31.10 עד 6.11): ‎15:59-55‎
  \nהדקה ליום זה אינה מופיעה בלוח. היא חושבה
@@ -54434,8 +54434,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-beer-sheva-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111354Z
-DTSTART;TZID=Asia/Jerusalem:20271224T234100
-SUMMARY:חצות הלילה ‎23:41‎
+DTSTART;TZID=Asia/Jerusalem:20271224T234000
+SUMMARY:חצות הלילה ‎23:40‎
 DESCRIPTION:באר שבע\, הלילה שבין 24.12 ל-25.12\nהזמן א
  ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
  יום של שני הימים\, וייתכן הפרש של דקה.

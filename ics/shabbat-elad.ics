@@ -28,9 +28,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-elad-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162400
-SUMMARY:כניסת שבת ‎16:24‎
-DESCRIPTION:אלעד\, פרשת ויחי\nהדלקת נרות: 16:24\n\nה
+DTSTART;TZID=Asia/Jerusalem:20261225T162300
+SUMMARY:כניסת שבת ‎16:23‎
+DESCRIPTION:אלעד\, פרשת ויחי\nהדלקת נרות: 16:23\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -41,9 +41,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261226T171600
-SUMMARY:צאת שבת ‎17:16‎
-DESCRIPTION:אלעד\, פרשת ויחי\nצאת שבת: 17:16\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20261226T171500
+SUMMARY:צאת שבת ‎17:15‎
+DESCRIPTION:אלעד\, פרשת ויחי\nצאת שבת: 17:15\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -79,9 +79,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T162900
-SUMMARY:כניסת שבת ‎16:29‎
-DESCRIPTION:אלעד\, פרשת שמות\nהדלקת נרות: 16:29\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270101T162800
+SUMMARY:כניסת שבת ‎16:28‎
+DESCRIPTION:אלעד\, פרשת שמות\nהדלקת נרות: 16:28\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172600
-SUMMARY:צאת שבת ‎17:26‎
-DESCRIPTION:אלעד\, פרשת וארא\nצאת שבת: 17:26\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270109T172500
+SUMMARY:צאת שבת ‎17:25‎
+DESCRIPTION:אלעד\, פרשת וארא\nצאת שבת: 17:25\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -205,9 +205,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173200
-SUMMARY:צאת שבת ‎17:32‎
-DESCRIPTION:אלעד\, פרשת בא\nצאת שבת: 17:32\n\nהזמנים 
+DTSTART;TZID=Asia/Jerusalem:20270116T173100
+SUMMARY:צאת שבת ‎17:31‎
+DESCRIPTION:אלעד\, פרשת בא\nצאת שבת: 17:31\n\nהזמנים 
  בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
   המאור. הם חושבו בעזרת בינה מלאכותית\, על 
  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
@@ -305,9 +305,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165300
-SUMMARY:כניסת שבת ‎16:53‎
-DESCRIPTION:אלעד\, פרשת יתרו\nהדלקת נרות: 16:53\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270129T165200
+SUMMARY:כניסת שבת ‎16:52‎
+DESCRIPTION:אלעד\, פרשת יתרו\nהדלקת נרות: 16:52\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174500
-SUMMARY:צאת שבת ‎17:45‎
-DESCRIPTION:אלעד\, פרשת יתרו\nצאת שבת: 17:45\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270130T174400
+SUMMARY:צאת שבת ‎17:44‎
+DESCRIPTION:אלעד\, פרשת יתרו\nצאת שבת: 17:44\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -429,9 +429,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270212T170600
-SUMMARY:כניסת שבת ‎17:06‎
-DESCRIPTION:אלעד\, פרשת תרומה\nהדלקת נרות: 17:06\n\n
+DTSTART;TZID=Asia/Jerusalem:20270212T170500
+SUMMARY:כניסת שבת ‎17:05‎
+DESCRIPTION:אלעד\, פרשת תרומה\nהדלקת נרות: 17:05\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -567,9 +567,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180900
-SUMMARY:צאת שבת ‎18:09‎
-DESCRIPTION:אלעד\, פרשת כי תשא\nצאת שבת: 18:09\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270227T180800
+SUMMARY:צאת שבת ‎18:08‎
+DESCRIPTION:אלעד\, פרשת כי תשא\nצאת שבת: 18:08\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -679,9 +679,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270312T172800
-SUMMARY:כניסת שבת ‎17:28‎
-DESCRIPTION:אלעד\, פרשת פקודי\nהדלקת נרות: 17:28\n\n
+DTSTART;TZID=Asia/Jerusalem:20270312T172700
+SUMMARY:כניסת שבת ‎17:27‎
+DESCRIPTION:אלעד\, פרשת פקודי\nהדלקת נרות: 17:27\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -908,9 +908,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193400
-SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:אלעד\, פרשת שמיני\nצאת שבת: 19:34\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270403T193300
+SUMMARY:צאת שבת ‎19:33‎
+DESCRIPTION:אלעד\, פרשת שמיני\nצאת שבת: 19:33\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:אלעד\, פרשת תזריע\nהדלקת נרות: 18:47\n\n
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:אלעד\, פרשת תזריע\nהדלקת נרות: 18:46\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -971,9 +971,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270410T193900
-SUMMARY:צאת שבת ‎19:39‎
-DESCRIPTION:אלעד\, פרשת תזריע\nצאת שבת: 19:39\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270410T193800
+SUMMARY:צאת שבת ‎19:38‎
+DESCRIPTION:אלעד\, פרשת תזריע\nצאת שבת: 19:38\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1009,9 +1009,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270416@maor-orhachaim.ics
 DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270416T185200
-SUMMARY:כניסת שבת ‎18:52‎
-DESCRIPTION:אלעד\, פרשת מצרע\nהדלקת נרות: 18:52\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270416T185100
+SUMMARY:כניסת שבת ‎18:51‎
+DESCRIPTION:אלעד\, פרשת מצרע\nהדלקת נרות: 18:51\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1084,10 +1084,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:אלעד\, י״ד בְּנִיסָן תשפ״ז\nצאת שבת:
-  19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1132,10 +1132,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270423T185700
-SUMMARY:כניסת שבת ‎18:57‎
+DTSTART;TZID=Asia/Jerusalem:20270423T185600
+SUMMARY:כניסת שבת ‎18:56‎
 DESCRIPTION:אלעד\, שבת חול המועד פסח ב׳ (חוה״מ)\n
- הדלקת נרות: 18:57\n\nהזמנים בעיר זו אינם הזמנ
+ הדלקת נרות: 18:56\n\nהזמנים בעיר זו אינם הזמנ
  ים הרשמיים שפורסמו בלוח המאור. הם חושבו ב
  עזרת בינה מלאכותית\, על בסיס הזמנים שבלוח
   המקורי\, וייתכנו הבדלים. למעשה יש להתייע
@@ -1280,9 +1280,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270430T190200
-SUMMARY:כניסת שבת ‎19:02‎
-DESCRIPTION:אלעד\, פרשת אחרי מות\nהדלקת נרות: 19:02
+DTSTART;TZID=Asia/Jerusalem:20270430T190100
+SUMMARY:כניסת שבת ‎19:01‎
+DESCRIPTION:אלעד\, פרשת אחרי מות\nהדלקת נרות: 19:01
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1342,9 +1342,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270507T190700
-SUMMARY:כניסת שבת ‎19:07‎
-DESCRIPTION:אלעד\, פרשת קדשים\nהדלקת נרות: 19:07\n\n
+DTSTART;TZID=Asia/Jerusalem:20270507T190600
+SUMMARY:כניסת שבת ‎19:06‎
+DESCRIPTION:אלעד\, פרשת קדשים\nהדלקת נרות: 19:06\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1404,9 +1404,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270514T191200
-SUMMARY:כניסת שבת ‎19:12‎
-DESCRIPTION:אלעד\, פרשת אמור\nהדלקת נרות: 19:12\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270514T191100
+SUMMARY:כניסת שבת ‎19:11‎
+DESCRIPTION:אלעד\, פרשת אמור\nהדלקת נרות: 19:11\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1479,9 +1479,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:אלעד\, שבת פסח שני\nצאת שבת: 20:08\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270522T200700
+SUMMARY:צאת שבת ‎20:07‎
+DESCRIPTION:אלעד\, שבת פסח שני\nצאת שבת: 20:07\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1531,9 +1531,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192100
-SUMMARY:כניסת שבת ‎19:21‎
-DESCRIPTION:אלעד\, פרשת בחקתי\nהדלקת נרות: 19:21\n\n
+DTSTART;TZID=Asia/Jerusalem:20270528T192000
+SUMMARY:כניסת שבת ‎19:20‎
+DESCRIPTION:אלעד\, פרשת בחקתי\nהדלקת נרות: 19:20\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1582,9 +1582,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192500
-SUMMARY:כניסת שבת ‎19:25‎
-DESCRIPTION:אלעד\, פרשת במדבר\nהדלקת נרות: 19:25\n\n
+DTSTART;TZID=Asia/Jerusalem:20270604T192400
+SUMMARY:כניסת שבת ‎19:24‎
+DESCRIPTION:אלעד\, פרשת במדבר\nהדלקת נרות: 19:24\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1655,10 +1655,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192800
-SUMMARY:הדלקת נרות ‎19:28‎
+DTSTART;TZID=Asia/Jerusalem:20270610T192700
+SUMMARY:הדלקת נרות ‎19:27‎
 DESCRIPTION:אלעד\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת נר
- ות: 19:28\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ות: 19:27\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1692,9 +1692,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270612T202000
-SUMMARY:צאת שבת ‎20:20‎
-DESCRIPTION:אלעד\, שבת שבועות\nצאת שבת: 20:20\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270612T201900
+SUMMARY:צאת שבת ‎20:19‎
+DESCRIPTION:אלעד\, שבת שבועות\nצאת שבת: 20:19\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1733,9 +1733,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270618T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:אלעד\, פרשת בהעלתך\nהדלקת נרות: 19:31\n\
+DTSTART;TZID=Asia/Jerusalem:20270618T193000
+SUMMARY:כניסת שבת ‎19:30‎
+DESCRIPTION:אלעד\, פרשת בהעלתך\nהדלקת נרות: 19:30\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1746,9 +1746,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:אלעד\, פרשת בהעלתך\nצאת שבת: 20:22\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270619T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:אלעד\, פרשת בהעלתך\nצאת שבת: 20:21\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1784,9 +1784,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193200
-SUMMARY:כניסת שבת ‎19:32‎
-DESCRIPTION:אלעד\, פרשת שלח־לך\nהדלקת נרות: 19:32\n\
+DTSTART;TZID=Asia/Jerusalem:20270625T193100
+SUMMARY:כניסת שבת ‎19:31‎
+DESCRIPTION:אלעד\, פרשת שלח־לך\nהדלקת נרות: 19:31\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1921,9 +1921,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:אלעד\, פרשת חוקת\nצאת שבת: 20:22\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270710T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:אלעד\, פרשת חוקת\nצאת שבת: 20:21\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -1959,9 +1959,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:אלעד\, פרשת בלק\nהדלקת נרות: 19:29\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270716T192800
+SUMMARY:כניסת שבת ‎19:28‎
+DESCRIPTION:אלעד\, פרשת בלק\nהדלקת נרות: 19:28\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1972,9 +1972,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270717T202000
-SUMMARY:צאת שבת ‎20:20‎
-DESCRIPTION:אלעד\, פרשת בלק\nצאת שבת: 20:20\n\nהזמני
+DTSTART;TZID=Asia/Jerusalem:20270717T201900
+SUMMARY:צאת שבת ‎20:19‎
+DESCRIPTION:אלעד\, פרשת בלק\nצאת שבת: 20:19\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
  ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
@@ -2036,8 +2036,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-tamuz-elad-20270722@maor-orhachaim.ics
 DTSTAMP:20261225T110553Z
-DTSTART;TZID=Asia/Jerusalem:20270722T200300
-SUMMARY:סוף צום י״ז בתמוז ‎20:03‎
+DTSTART;TZID=Asia/Jerusalem:20270722T200200
+SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
 DESCRIPTION:אלעד\nהוצב לפי זמן צאת הכוכבים המחו
  שב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
@@ -2050,9 +2050,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T192600
-SUMMARY:כניסת שבת ‎19:26‎
-DESCRIPTION:אלעד\, פרשת פינחס\nהדלקת נרות: 19:26\n\n
+DTSTART;TZID=Asia/Jerusalem:20270723T192500
+SUMMARY:כניסת שבת ‎19:25‎
+DESCRIPTION:אלעד\, פרשת פינחס\nהדלקת נרות: 19:25\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2063,9 +2063,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:אלעד\, פרשת פינחס\nצאת שבת: 20:16\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270724T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:אלעד\, פרשת פינחס\nצאת שבת: 20:15\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -2102,10 +2102,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192100
-SUMMARY:כניסת שבת ‎19:21‎
+DTSTART;TZID=Asia/Jerusalem:20270730T192000
+SUMMARY:כניסת שבת ‎19:20‎
 DESCRIPTION:אלעד\, פרשת מטות־מסעי\nהדלקת נרות: 19
- :21\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ :20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2241,8 +2241,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-av-elad-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
-DTSTART;TZID=Asia/Jerusalem:20270812T194600
-SUMMARY:סוף תשעה באב ‎19:46‎
+DTSTART;TZID=Asia/Jerusalem:20270812T194500
+SUMMARY:סוף תשעה באב ‎19:45‎
 DESCRIPTION:אלעד\nהוצב לפי זמן צאת הכוכבים המחו
  שב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
@@ -2317,9 +2317,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:אלעד\, פרשת עקב\nהדלקת נרות: 19:01\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:אלעד\, פרשת עקב\nהדלקת נרות: 19:00\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2330,9 +2330,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270821T195100
-SUMMARY:צאת שבת ‎19:51‎
-DESCRIPTION:אלעד\, פרשת עקב\nצאת שבת: 19:51\n\nהזמני
+DTSTART;TZID=Asia/Jerusalem:20270821T195000
+SUMMARY:צאת שבת ‎19:50‎
+DESCRIPTION:אלעד\, פרשת עקב\nצאת שבת: 19:50\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
  ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
@@ -2368,9 +2368,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270827@maor-orhachaim.ics
 DTSTAMP:20261225T110753Z
-DTSTART;TZID=Asia/Jerusalem:20270827T185300
-SUMMARY:כניסת שבת ‎18:53‎
-DESCRIPTION:אלעד\, פרשת ראה\nהדלקת נרות: 18:53\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270827T185200
+SUMMARY:כניסת שבת ‎18:52‎
+DESCRIPTION:אלעד\, פרשת ראה\nהדלקת נרות: 18:52\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2455,10 +2455,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193400
-SUMMARY:צאת שבת ‎19:34‎
+DTSTART;TZID=Asia/Jerusalem:20270904T193300
+SUMMARY:צאת שבת ‎19:33‎
 DESCRIPTION:אלעד\, שבת ראש השנה למעשר בהמה\nצאת 
- שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ שבת: 19:33\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2509,9 +2509,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270911T192500
-SUMMARY:צאת שבת ‎19:25‎
-DESCRIPTION:אלעד\, פרשת כי־תצא\nצאת שבת: 19:25\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270911T192400
+SUMMARY:צאת שבת ‎19:24‎
+DESCRIPTION:אלעד\, פרשת כי־תצא\nצאת שבת: 19:24\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2547,9 +2547,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182600
-SUMMARY:כניסת שבת ‎18:26‎
-DESCRIPTION:אלעד\, פרשת כי־תבוא\nהדלקת נרות: 18:26\
+DTSTART;TZID=Asia/Jerusalem:20270917T182500
+SUMMARY:כניסת שבת ‎18:25‎
+DESCRIPTION:אלעד\, פרשת כי־תבוא\nהדלקת נרות: 18:25\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2761,8 +2761,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-gedalia-elad-20271004@maor-orhachaim.ics
 DTSTAMP:20261225T111020Z
-DTSTART;TZID=Asia/Jerusalem:20271004T183800
-SUMMARY:סוף צום גדליה ‎18:38‎
+DTSTART;TZID=Asia/Jerusalem:20271004T183700
+SUMMARY:סוף צום גדליה ‎18:37‎
 DESCRIPTION:אלעד\nהוצב לפי זמן צאת הכוכבים המחו
  שב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
@@ -2852,10 +2852,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T184600
-SUMMARY:צאת יום הכיפורים ‎18:46‎
+DTSTART;TZID=Asia/Jerusalem:20271011T184500
+SUMMARY:צאת יום הכיפורים ‎18:45‎
 DESCRIPTION:אלעד\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת שב
- ת: 18:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 18:45\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2913,9 +2913,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271016T184000
-SUMMARY:צאת שבת ‎18:40‎
-DESCRIPTION:אלעד\, שבת ערב סוכות\nצאת שבת: 18:40\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271016T183900
+SUMMARY:צאת שבת ‎18:39‎
+DESCRIPTION:אלעד\, שבת ערב סוכות\nצאת שבת: 18:39\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3237,9 +3237,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:אלעד\, פרשת לך־לך\nצאת שבת: 17:15\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271113T171400
+SUMMARY:צאת שבת ‎17:14‎
+DESCRIPTION:אלעד\, פרשת לך־לך\nצאת שבת: 17:14\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -3276,9 +3276,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271119T162100
-SUMMARY:כניסת שבת ‎16:21‎
-DESCRIPTION:אלעד\, פרשת וירא\nהדלקת נרות: 16:21\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271119T162000
+SUMMARY:כניסת שבת ‎16:20‎
+DESCRIPTION:אלעד\, פרשת וירא\nהדלקת נרות: 16:20\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3341,9 +3341,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170900
-SUMMARY:צאת שבת ‎17:09‎
-DESCRIPTION:אלעד\, פרשת חיי שרה\nצאת שבת: 17:09\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271127T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:אלעד\, פרשת חיי שרה\nצאת שבת: 17:08\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -3453,9 +3453,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161800
-SUMMARY:כניסת שבת ‎16:18‎
-DESCRIPTION:אלעד\, פרשת ויצא\nהדלקת נרות: 16:18\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271210T161700
+SUMMARY:כניסת שבת ‎16:17‎
+DESCRIPTION:אלעד\, פרשת ויצא\nהדלקת נרות: 16:17\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3505,9 +3505,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-elad-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T162000
-SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:אלעד\, פרשת וישלח\nהדלקת נרות: 16:20\n\n
+DTSTART;TZID=Asia/Jerusalem:20271217T161900
+SUMMARY:כניסת שבת ‎16:19‎
+DESCRIPTION:אלעד\, פרשת וישלח\nהדלקת נרות: 16:19\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3570,9 +3570,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-elad-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:אלעד\, פרשת וישב\nצאת שבת: 17:15\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20271225T171400
+SUMMARY:צאת שבת ‎17:14‎
+DESCRIPTION:אלעד\, פרשת וישב\nצאת שבת: 17:14\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד

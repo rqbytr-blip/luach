@@ -2926,8 +2926,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-tel-aviv-20270113@maor-orhachaim.ics
 DTSTAMP:20261225T105616Z
-DTSTART;TZID=Asia/Jerusalem:20270113T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
+DTSTART;TZID=Asia/Jerusalem:20270113T054400
+SUMMARY:זמן טלית ותפילין ‎5:44‎
 DESCRIPTION:תל אביב\, ה׳ בִּשְׁבָט תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (10.1 עד 16.1): ‎5:45-44‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -9522,8 +9522,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-tel-aviv-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270226T235400
-SUMMARY:חצות הלילה ‎23:54‎
+DTSTART;TZID=Asia/Jerusalem:20270226T235300
+SUMMARY:חצות הלילה ‎23:53‎
 DESCRIPTION:תל אביב\, הלילה שבין 26.2 ל-27.2\nהזמן אי
  נו מופיע בלוח. הוא חושב כאמצע בין חצות הי
  ום של שני הימים\, וייתכן הפרש של דקה.
@@ -10988,8 +10988,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270308@maor-orhachaim.ics
 DTSTAMP:20261225T105856Z
-DTSTART;TZID=Asia/Jerusalem:20270308T115200
-SUMMARY:חצות היום ‎11:52‎
+DTSTART;TZID=Asia/Jerusalem:20270308T115100
+SUMMARY:חצות היום ‎11:51‎
 DESCRIPTION:תל אביב\, כ״ט בַּאֲדָר א׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (7.3 עד 13.3): ‎11:52-50‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -13434,8 +13434,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270324@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
-DTSTART;TZID=Asia/Jerusalem:20270324T165300
-SUMMARY:פלג המנחה ‎16:53‎
+DTSTART;TZID=Asia/Jerusalem:20270324T165400
+SUMMARY:פלג המנחה ‎16:54‎
 DESCRIPTION:תל אביב\, ט״ו בַּאֲדָר ב׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (21.3 עד 27.3): ‎16:52-55‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -13746,8 +13746,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
-DTSTART;TZID=Asia/Jerusalem:20270326T175400
-SUMMARY:פלג המנחה ‎17:54‎
+DTSTART;TZID=Asia/Jerusalem:20270326T175500
+SUMMARY:פלג המנחה ‎17:55‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nבלו
  ח מופיע טווח לכל השבוע (21.3 עד 27.3): ‎16:52-55‎\
  nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -19870,8 +19870,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270506@maor-orhachaim.ics
 DTSTAMP:20261225T110223Z
-DTSTART;TZID=Asia/Jerusalem:20270506T181600
-SUMMARY:פלג המנחה ‎18:16‎
+DTSTART;TZID=Asia/Jerusalem:20270506T181700
+SUMMARY:פלג המנחה ‎18:17‎
 DESCRIPTION:תל אביב\, כ״ט בְּנִיסָן תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (2.5 עד 8.5): ‎18:14-18‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -21654,8 +21654,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270518@maor-orhachaim.ics
 DTSTAMP:20261225T110253Z
-DTSTART;TZID=Asia/Jerusalem:20270518T182300
-SUMMARY:פלג המנחה ‎18:23‎
+DTSTART;TZID=Asia/Jerusalem:20270518T182400
+SUMMARY:פלג המנחה ‎18:24‎
 DESCRIPTION:תל אביב\, י״א בְּאִיָיר תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (16.5 עד 22.5): ‎18:22-26‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -22492,8 +22492,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270524@maor-orhachaim.ics
 DTSTAMP:20261225T110306Z
-DTSTART;TZID=Asia/Jerusalem:20270524T123800
-SUMMARY:חצות היום ‎12:38‎
+DTSTART;TZID=Asia/Jerusalem:20270524T123700
+SUMMARY:חצות היום ‎12:37‎
 DESCRIPTION:תל אביב\, י״ז בְּאִיָיר תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (23.5 עד 29.5): ‎12:37-38‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -24032,8 +24032,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-ktana-tel-aviv-20270603@maor-orhachaim.ics
 DTSTAMP:20261225T110333Z
-DTSTART;TZID=Asia/Jerusalem:20270603T164700
-SUMMARY:מנחה קטנה ‎16:47‎
+DTSTART;TZID=Asia/Jerusalem:20270603T164800
+SUMMARY:מנחה קטנה ‎16:48‎
 DESCRIPTION:תל אביב\, כ״ז בְּאִיָיר תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (30.5 עד 5.6): ‎16:46-48‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -24580,8 +24580,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270607@maor-orhachaim.ics
 DTSTAMP:20261225T110343Z
-DTSTART;TZID=Asia/Jerusalem:20270607T124000
-SUMMARY:חצות היום ‎12:40‎
+DTSTART;TZID=Asia/Jerusalem:20270607T123900
+SUMMARY:חצות היום ‎12:39‎
 DESCRIPTION:תל אביב\, ב׳ בְּסִיוָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (6.6 עד 12.6): ‎12:39-40‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -25678,8 +25678,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270614@maor-orhachaim.ics
 DTSTAMP:20261225T110359Z
-DTSTART;TZID=Asia/Jerusalem:20270614T183600
-SUMMARY:פלג המנחה ‎18:36‎
+DTSTART;TZID=Asia/Jerusalem:20270614T183700
+SUMMARY:פלג המנחה ‎18:37‎
 DESCRIPTION:תל אביב\, ט׳ בְּסִיוָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (13.6 עד 19.6): ‎18:36-38‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -26654,8 +26654,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-tel-aviv-20270621@maor-orhachaim.ics
 DTSTAMP:20261225T110418Z
-DTSTART;TZID=Asia/Jerusalem:20270621T041600
-SUMMARY:זמן טלית ותפילין ‎4:16‎
+DTSTART;TZID=Asia/Jerusalem:20270621T041500
+SUMMARY:זמן טלית ותפילין ‎4:15‎
 DESCRIPTION:תל אביב\, ט״ז בְּסִיוָן תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (20.6 עד 26.6): ‎4:15-17‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -27302,8 +27302,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-tel-aviv-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110430Z
-DTSTART;TZID=Asia/Jerusalem:20270625T131900
-SUMMARY:מנחה גדולה ‎13:19‎
+DTSTART;TZID=Asia/Jerusalem:20270625T132000
+SUMMARY:מנחה גדולה ‎13:20‎
 DESCRIPTION:תל אביב\, כ׳ בְּסִיוָן תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (20.6 עד 26.6): ‎13:18-20‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -28922,8 +28922,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-tel-aviv-20270706@maor-orhachaim.ics
 DTSTAMP:20261225T110500Z
-DTSTART;TZID=Asia/Jerusalem:20270707T004500
-SUMMARY:חצות הלילה ‎0:45‎
+DTSTART;TZID=Asia/Jerusalem:20270707T004600
+SUMMARY:חצות הלילה ‎0:46‎
 DESCRIPTION:תל אביב\, הלילה שבין 6.7 ל-7.7\nהזמן אינ
  ו מופיע בלוח. הוא חושב כאמצע בין חצות היו
  ם של שני הימים\, וייתכן הפרש של דקה.
@@ -35530,8 +35530,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270819@maor-orhachaim.ics
 DTSTAMP:20261225T110733Z
-DTSTART;TZID=Asia/Jerusalem:20270819T181400
-SUMMARY:פלג המנחה ‎18:14‎
+DTSTART;TZID=Asia/Jerusalem:20270819T181500
+SUMMARY:פלג המנחה ‎18:15‎
 DESCRIPTION:תל אביב\, ט״ז בְּאָב תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (15.8 עד 21.8): ‎18:18-13‎\nהדקה
   ליום זה אינה מופיעה בלוח. היא חושבה בעזר
@@ -35932,8 +35932,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-tel-aviv-20270822@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270823T004400
-SUMMARY:חצות הלילה ‎0:44‎
+DTSTART;TZID=Asia/Jerusalem:20270823T004300
+SUMMARY:חצות הלילה ‎0:43‎
 DESCRIPTION:תל אביב\, הלילה שבין 22.8 ל-23.8\nהזמן אי
  נו מופיע בלוח. הוא חושב כאמצע בין חצות הי
  ום של שני הימים\, וייתכן הפרש של דקה.
@@ -39250,8 +39250,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20270913@maor-orhachaim.ics
 DTSTAMP:20261225T110914Z
-DTSTART;TZID=Asia/Jerusalem:20270913T174800
-SUMMARY:פלג המנחה ‎17:48‎
+DTSTART;TZID=Asia/Jerusalem:20270913T174700
+SUMMARY:פלג המנחה ‎17:47‎
 DESCRIPTION:תל אביב\, י״א בֶּאֱלוּל תשפ״ז\nבלוח 
  מופיע טווח לכל השבוע (12.9 עד 18.9): ‎17:49-42‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -40570,8 +40570,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-tel-aviv-20270922@maor-orhachaim.ics
 DTSTAMP:20261225T110949Z
-DTSTART;TZID=Asia/Jerusalem:20270922T130500
-SUMMARY:מנחה גדולה ‎13:05‎
+DTSTART;TZID=Asia/Jerusalem:20270922T130400
+SUMMARY:מנחה גדולה ‎13:04‎
 DESCRIPTION:תל אביב\, כ׳ בֶּאֱלוּל תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (19.9 עד 25.9): ‎13:06-03‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -45764,8 +45764,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271027@maor-orhachaim.ics
 DTSTAMP:20261225T111130Z
-DTSTART;TZID=Asia/Jerusalem:20271027T122400
-SUMMARY:חצות היום ‎12:24‎
+DTSTART;TZID=Asia/Jerusalem:20271027T122500
+SUMMARY:חצות היום ‎12:25‎
 DESCRIPTION:תל אביב\, כ״ו בְּתִשְׁרֵי תשפ״ח\nבל
  וח מופיע טווח לכל השבוע (24.10 עד 30.10): ‎12:25-24
  ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
@@ -47852,8 +47852,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271110@maor-orhachaim.ics
 DTSTAMP:20261225T111200Z
-DTSTART;TZID=Asia/Jerusalem:20271110T112400
-SUMMARY:חצות היום ‎11:24‎
+DTSTART;TZID=Asia/Jerusalem:20271110T112500
+SUMMARY:חצות היום ‎11:25‎
 DESCRIPTION:תל אביב\, י׳ בְּחֶשְׁוָן תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (7.11 עד 13.11): ‎11:24-25‎
  \nהדקה ליום זה אינה מופיעה בלוח. היא חושבה
@@ -49102,8 +49102,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-tel-aviv-20271118@maor-orhachaim.ics
 DTSTAMP:20261225T111225Z
-DTSTART;TZID=Asia/Jerusalem:20271118T154700
-SUMMARY:פלג המנחה ‎15:47‎
+DTSTART;TZID=Asia/Jerusalem:20271118T154800
+SUMMARY:פלג המנחה ‎15:48‎
 DESCRIPTION:תל אביב\, י״ח בְּחֶשְׁוָן תשפ״ח\nבל
  וח מופיע טווח לכל השבוע (14.11 עד 20.11): ‎15:49-47
  ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש

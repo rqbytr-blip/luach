@@ -92,9 +92,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270102T171900
-SUMMARY:צאת שבת ‎17:19‎
-DESCRIPTION:רמת גן\, פרשת שמות\nצאת שבת: 17:19\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270102T172000
+SUMMARY:צאת שבת ‎17:20‎
+DESCRIPTION:רמת גן\, פרשת שמות\nצאת שבת: 17:20\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -567,9 +567,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180900
-SUMMARY:צאת שבת ‎18:09‎
-DESCRIPTION:רמת גן\, פרשת כי תשא\nצאת שבת: 18:09\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270227T180800
+SUMMARY:צאת שבת ‎18:08‎
+DESCRIPTION:רמת גן\, פרשת כי תשא\nצאת שבת: 18:08\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1085,10 +1085,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:רמת גן\, י״ד בְּנִיסָן תשפ״ז\nצאת שב
- ת: 19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1480,9 +1480,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:רמת גן\, שבת פסח שני\nצאת שבת: 20:08\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270522T200700
+SUMMARY:צאת שבת ‎20:07‎
+DESCRIPTION:רמת גן\, שבת פסח שני\nצאת שבת: 20:07\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1785,9 +1785,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193200
-SUMMARY:כניסת שבת ‎19:32‎
-DESCRIPTION:רמת גן\, פרשת שלח־לך\nהדלקת נרות: 19:32
+DTSTART;TZID=Asia/Jerusalem:20270625T193100
+SUMMARY:כניסת שבת ‎19:31‎
+DESCRIPTION:רמת גן\, פרשת שלח־לך\nהדלקת נרות: 19:31
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1922,9 +1922,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:רמת גן\, פרשת חוקת\nצאת שבת: 20:22\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270710T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:רמת גן\, פרשת חוקת\nצאת שבת: 20:21\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1960,9 +1960,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:רמת גן\, פרשת בלק\nהדלקת נרות: 19:29\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270716T192800
+SUMMARY:כניסת שבת ‎19:28‎
+DESCRIPTION:רמת גן\, פרשת בלק\nהדלקת נרות: 19:28\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2064,9 +2064,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:רמת גן\, פרשת פינחס\nצאת שבת: 20:16\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270724T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:רמת גן\, פרשת פינחס\nצאת שבת: 20:15\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2318,9 +2318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:רמת גן\, פרשת עקב\nהדלקת נרות: 19:01\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:רמת גן\, פרשת עקב\nהדלקת נרות: 19:00\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2841,10 +2841,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175600
-SUMMARY:הדלקת נרות ‎17:56‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175500
+SUMMARY:הדלקת נרות ‎17:55‎
 DESCRIPTION:רמת גן\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדלק
- ת נרות: 17:56\n\nהזמנים בעיר זו אינם הזמנים ה
+ ת נרות: 17:55\n\nהזמנים בעיר זו אינם הזמנים ה
  רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
  ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
  קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
@@ -3228,9 +3228,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271112T162300
-SUMMARY:כניסת שבת ‎16:23‎
-DESCRIPTION:רמת גן\, פרשת לך־לך\nהדלקת נרות: 16:23\n
+DTSTART;TZID=Asia/Jerusalem:20271112T162400
+SUMMARY:כניסת שבת ‎16:24‎
+DESCRIPTION:רמת גן\, פרשת לך־לך\nהדלקת נרות: 16:24\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3332,10 +3332,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ramat-gan-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T161700
-SUMMARY:כניסת שבת ‎16:17‎
+DTSTART;TZID=Asia/Jerusalem:20271126T161800
+SUMMARY:כניסת שבת ‎16:18‎
 DESCRIPTION:רמת גן\, פרשת חיי שרה\nהדלקת נרות: 16:1
- 7\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 8\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3470,9 +3470,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ramat-gan-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271211T170800
-SUMMARY:צאת שבת ‎17:08‎
-DESCRIPTION:רמת גן\, פרשת ויצא\nצאת שבת: 17:08\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271211T170900
+SUMMARY:צאת שבת ‎17:09‎
+DESCRIPTION:רמת גן\, פרשת ויצא\nצאת שבת: 17:09\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב

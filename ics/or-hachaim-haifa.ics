@@ -138,8 +138,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-haifa-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T121100
-SUMMARY:מנחה גדולה ‎12:11‎
+DTSTART;TZID=Asia/Jerusalem:20261225T121000
+SUMMARY:מנחה גדולה ‎12:10‎
 DESCRIPTION:חיפה\, ט״ו בְּטֵבֵת תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (20.12 עד 26.12): ‎12:08-11‎\nהדק
  ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
@@ -1196,8 +1196,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-ktana-haifa-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T144100
-SUMMARY:מנחה קטנה ‎14:41‎
+DTSTART;TZID=Asia/Jerusalem:20270101T144200
+SUMMARY:מנחה קטנה ‎14:42‎
 DESCRIPTION:חיפה\, כ״ב בְּטֵבֵת תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (27.12 עד 2.1): ‎14:39-42‎\nהדקה
   ליום זה אינה מופיעה בלוח. היא חושבה בעזר
@@ -2926,8 +2926,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270113@maor-orhachaim.ics
 DTSTAMP:20261225T105615Z
-DTSTART;TZID=Asia/Jerusalem:20270113T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
+DTSTART;TZID=Asia/Jerusalem:20270113T054400
+SUMMARY:זמן טלית ותפילין ‎5:44‎
 DESCRIPTION:חיפה\, ה׳ בִּשְׁבָט תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (10.1 עד 16.1): ‎5:44-43‎\nהדקה 
  ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
@@ -5166,8 +5166,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270128@maor-orhachaim.ics
 DTSTAMP:20261225T105659Z
-DTSTART;TZID=Asia/Jerusalem:20270128T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
+DTSTART;TZID=Asia/Jerusalem:20270128T053700
+SUMMARY:זמן טלית ותפילין ‎5:37‎
 DESCRIPTION:חיפה\, כ׳ בִּשְׁבָט תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (24.1 עד 30.1): ‎5:39-35‎\nהדקה 
  ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
@@ -6430,8 +6430,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270205@maor-orhachaim.ics
 DTSTAMP:20261225T105720Z
-DTSTART;TZID=Asia/Jerusalem:20270205T162500
-SUMMARY:פלג המנחה ‎16:25‎
+DTSTART;TZID=Asia/Jerusalem:20270205T162400
+SUMMARY:פלג המנחה ‎16:24‎
 DESCRIPTION:חיפה\, כ״ח בִּשְׁבָט תשפ״ז\nבלוח מו
  פיע טווח לכל השבוע (31.1 עד 6.2): ‎16:21-25‎\nהדק
  ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
@@ -9106,8 +9106,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270223@maor-orhachaim.ics
 DTSTAMP:20261225T105814Z
-DTSTART;TZID=Asia/Jerusalem:20270223T163700
-SUMMARY:פלג המנחה ‎16:37‎
+DTSTART;TZID=Asia/Jerusalem:20270223T163800
+SUMMARY:פלג המנחה ‎16:38‎
 DESCRIPTION:חיפה\, ט״ז בַּאֲדָר א׳ תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (21.2 עד 27.2): ‎16:36-40‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -9812,8 +9812,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-haifa-20270228@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270228T235200
-SUMMARY:חצות הלילה ‎23:52‎
+DTSTART;TZID=Asia/Jerusalem:20270228T235300
+SUMMARY:חצות הלילה ‎23:53‎
 DESCRIPTION:חיפה\, הלילה שבין 28.2 ל-1.3\nהזמן אינו 
  מופיע בלוח. הוא חושב כאמצע בין חצות היום 
  של שני הימים\, וייתכן הפרש של דקה.
@@ -11582,8 +11582,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105857Z
-DTSTART;TZID=Asia/Jerusalem:20270312T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
+DTSTART;TZID=Asia/Jerusalem:20270312T044600
+SUMMARY:זמן טלית ותפילין ‎4:46‎
 DESCRIPTION:חיפה\, ג׳ בַּאֲדָר ב׳ תשפ״ז\nבלוח מו
  פיע טווח לכל השבוע (7.3 עד 13.3): ‎4:54-45‎\nהדקה
   ליום זה אינה מופיעה בלוח. היא חושבה בעזר
@@ -14802,8 +14802,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110010Z
-DTSTART;TZID=Asia/Jerusalem:20270402T180000
-SUMMARY:פלג המנחה ‎18:00‎
+DTSTART;TZID=Asia/Jerusalem:20270402T175900
+SUMMARY:פלג המנחה ‎17:59‎
 DESCRIPTION:חיפה\, כ״ד בַּאֲדָר ב׳ תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (28.3 עד 3.4): ‎17:57-00‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -15626,8 +15626,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270408@maor-orhachaim.ics
 DTSTAMP:20261225T110040Z
-DTSTART;TZID=Asia/Jerusalem:20270408T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
+DTSTART;TZID=Asia/Jerusalem:20270408T050600
+SUMMARY:זמן טלית ותפילין ‎5:06‎
 DESCRIPTION:חיפה\, א׳ בְּנִיסָן תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (4.4 עד 10.4): ‎5:12-04‎\nהדקה 
  ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
@@ -16434,8 +16434,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270413@maor-orhachaim.ics
 DTSTAMP:20261225T110101Z
-DTSTART;TZID=Asia/Jerusalem:20270413T180600
-SUMMARY:פלג המנחה ‎18:06‎
+DTSTART;TZID=Asia/Jerusalem:20270413T180500
+SUMMARY:פלג המנחה ‎18:05‎
 DESCRIPTION:חיפה\, ו׳ בְּנִיסָן תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (11.4 עד 17.4): ‎18:04-08‎\nהדקה
   ליום זה אינה מופיעה בלוח. היא חושבה בעזר
@@ -17742,8 +17742,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-haifa-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270423T003800
-SUMMARY:חצות הלילה ‎0:38‎
+DTSTART;TZID=Asia/Jerusalem:20270423T003900
+SUMMARY:חצות הלילה ‎0:39‎
 DESCRIPTION:חיפה\, הלילה שבין 22.4 ל-23.4\nהזמן אינו 
  מופיע בלוח. הוא חושב כאמצע בין חצות היום 
  של שני הימים\, וייתכן הפרש של דקה.
@@ -21066,8 +21066,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110239Z
-DTSTART;TZID=Asia/Jerusalem:20270514T182400
-SUMMARY:פלג המנחה ‎18:24‎
+DTSTART;TZID=Asia/Jerusalem:20270514T182300
+SUMMARY:פלג המנחה ‎18:23‎
 DESCRIPTION:חיפה\, ז׳ בְּאִיָיר תשפ״ז\nבלוח מופ
  יע טווח לכל השבוע (9.5 עד 15.5): ‎18:21-24‎\nהדקה 
  ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
@@ -21806,8 +21806,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270519@maor-orhachaim.ics
 DTSTAMP:20261225T110251Z
-DTSTART;TZID=Asia/Jerusalem:20270519T182700
-SUMMARY:פלג המנחה ‎18:27‎
+DTSTART;TZID=Asia/Jerusalem:20270519T182600
+SUMMARY:פלג המנחה ‎18:26‎
 DESCRIPTION:חיפה\, י״ב בְּאִיָיר תשפ״ז\nבלוח מו
  פיע טווח לכל השבוע (16.5 עד 22.5): ‎18:25-28‎\nהדק
  ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
@@ -22850,8 +22850,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20270526@maor-orhachaim.ics
 DTSTAMP:20261225T110303Z
-DTSTART;TZID=Asia/Jerusalem:20270526T183000
-SUMMARY:פלג המנחה ‎18:30‎
+DTSTART;TZID=Asia/Jerusalem:20270526T183100
+SUMMARY:פלג המנחה ‎18:31‎
 DESCRIPTION:חיפה\, י״ט בְּאִיָיר תשפ״ז\nבלוח מו
  פיע טווח לכל השבוע (23.5 עד 29.5): ‎18:29-32‎\nהדק
  ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
@@ -28346,8 +28346,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mincha-gedola-haifa-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110444Z
-DTSTART;TZID=Asia/Jerusalem:20270702T132100
-SUMMARY:מנחה גדולה ‎13:21‎
+DTSTART;TZID=Asia/Jerusalem:20270702T132000
+SUMMARY:מנחה גדולה ‎13:20‎
 DESCRIPTION:חיפה\, כ״ז בְּסִיוָן תשפ״ז\nבלוח מו
  פיע טווח לכל השבוע (27.6 עד 3.7): ‎13:20-21‎\nהדק
  ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
@@ -30830,8 +30830,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270719@maor-orhachaim.ics
 DTSTAMP:20261225T110532Z
-DTSTART;TZID=Asia/Jerusalem:20270719T042400
-SUMMARY:זמן טלית ותפילין ‎4:24‎
+DTSTART;TZID=Asia/Jerusalem:20270719T042500
+SUMMARY:זמן טלית ותפילין ‎4:25‎
 DESCRIPTION:חיפה\, י״ד בְּתַמּוּז תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (18.7 עד 24.7): ‎4:24-28‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -31438,8 +31438,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110546Z
-DTSTART;TZID=Asia/Jerusalem:20270723T042700
-SUMMARY:זמן טלית ותפילין ‎4:27‎
+DTSTART;TZID=Asia/Jerusalem:20270723T042800
+SUMMARY:זמן טלית ותפילין ‎4:28‎
 DESCRIPTION:חיפה\, י״ח בְּתַמּוּז תשפ״ז\nבלוח מ
  ופיע טווח לכל השבוע (18.7 עד 24.7): ‎4:24-28‎\nהד
  קה ליום זה אינה מופיעה בלוח. היא חושבה בע
@@ -43426,8 +43426,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111037Z
-DTSTART;TZID=Asia/Jerusalem:20271011T171600
-SUMMARY:פלג המנחה ‎17:16‎
+DTSTART;TZID=Asia/Jerusalem:20271011T171700
+SUMMARY:פלג המנחה ‎17:17‎
 DESCRIPTION:חיפה\, י׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
  ופיע טווח לכל השבוע (10.10 עד 16.10): ‎17:18-11‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -45024,8 +45024,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-haifa-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111105Z
-DTSTART;TZID=Asia/Jerusalem:20271022T122400
-SUMMARY:חצות היום ‎12:24‎
+DTSTART;TZID=Asia/Jerusalem:20271022T122500
+SUMMARY:חצות היום ‎12:25‎
 DESCRIPTION:חיפה\, כ״א בְּתִשְׁרֵי תשפ״ח\nבלוח 
  מופיע טווח לכל השבוע (17.10 עד 23.10): ‎12:25-24‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -45446,8 +45446,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20271025@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
-DTSTART;TZID=Asia/Jerusalem:20271025T054700
-SUMMARY:זמן טלית ותפילין ‎5:47‎
+DTSTART;TZID=Asia/Jerusalem:20271025T054800
+SUMMARY:זמן טלית ותפילין ‎5:48‎
 DESCRIPTION:חיפה\, כ״ד בְּתִשְׁרֵי תשפ״ח\nבלוח 
  מופיע טווח לכל השבוע (24.10 עד 30.10): ‎5:47-52‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -45598,8 +45598,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tallit-haifa-20271026@maor-orhachaim.ics
 DTSTAMP:20261225T111116Z
-DTSTART;TZID=Asia/Jerusalem:20271026T054800
-SUMMARY:זמן טלית ותפילין ‎5:48‎
+DTSTART;TZID=Asia/Jerusalem:20271026T054900
+SUMMARY:זמן טלית ותפילין ‎5:49‎
 DESCRIPTION:חיפה\, כ״ה בְּתִשְׁרֵי תשפ״ח\nבלוח 
  מופיע טווח לכל השבוע (24.10 עד 30.10): ‎5:47-52‎\n
  הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
@@ -46862,8 +46862,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20271103@maor-orhachaim.ics
 DTSTAMP:20261225T111142Z
-DTSTART;TZID=Asia/Jerusalem:20271103T155500
-SUMMARY:פלג המנחה ‎15:55‎
+DTSTART;TZID=Asia/Jerusalem:20271103T155600
+SUMMARY:פלג המנחה ‎15:56‎
 DESCRIPTION:חיפה\, ג׳ בְּחֶשְׁוָן תשפ״ח\nבלוח מ
  ופיע טווח לכל השבוע (31.10 עד 6.11): ‎15:58-54‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
@@ -53126,8 +53126,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:plag-haifa-20271215@maor-orhachaim.ics
 DTSTAMP:20261225T111331Z
-DTSTART;TZID=Asia/Jerusalem:20271215T154700
-SUMMARY:פלג המנחה ‎15:47‎
+DTSTART;TZID=Asia/Jerusalem:20271215T154800
+SUMMARY:פלג המנחה ‎15:48‎
 DESCRIPTION:חיפה\, ט״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
  ופיע טווח לכל השבוע (12.12 עד 18.12): ‎15:47-49‎\nה
  דקה ליום זה אינה מופיעה בלוח. היא חושבה ב

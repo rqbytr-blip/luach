@@ -28,10 +28,10 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-petah-tikva-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162300
-SUMMARY:כניסת שבת ‎16:23‎
+DTSTART;TZID=Asia/Jerusalem:20261225T162100
+SUMMARY:כניסת שבת ‎16:21‎
 DESCRIPTION:פתח תקווה\, פרשת ויחי\nהדלקת נרות: 16:
- 23\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 21\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -41,9 +41,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261226T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:פתח תקווה\, פרשת ויחי\nצאת שבת: 17:15\n\n
+DTSTART;TZID=Asia/Jerusalem:20261226T171300
+SUMMARY:צאת שבת ‎17:13‎
+DESCRIPTION:פתח תקווה\, פרשת ויחי\nצאת שבת: 17:13\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -79,10 +79,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T162800
-SUMMARY:כניסת שבת ‎16:28‎
+DTSTART;TZID=Asia/Jerusalem:20270101T162600
+SUMMARY:כניסת שבת ‎16:26‎
 DESCRIPTION:פתח תקווה\, פרשת שמות\nהדלקת נרות: 16:
- 28\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 26\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -92,9 +92,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270102T171900
-SUMMARY:צאת שבת ‎17:19‎
-DESCRIPTION:פתח תקווה\, פרשת שמות\nצאת שבת: 17:19\n\n
+DTSTART;TZID=Asia/Jerusalem:20270102T171700
+SUMMARY:צאת שבת ‎17:17‎
+DESCRIPTION:פתח תקווה\, פרשת שמות\nצאת שבת: 17:17\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -130,10 +130,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163300
-SUMMARY:כניסת שבת ‎16:33‎
+DTSTART;TZID=Asia/Jerusalem:20270108T163100
+SUMMARY:כניסת שבת ‎16:31‎
 DESCRIPTION:פתח תקווה\, פרשת וארא\nהדלקת נרות: 16:
- 33\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 31\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172500
-SUMMARY:צאת שבת ‎17:25‎
-DESCRIPTION:פתח תקווה\, פרשת וארא\nצאת שבת: 17:25\n\n
+DTSTART;TZID=Asia/Jerusalem:20270109T172300
+SUMMARY:צאת שבת ‎17:23‎
+DESCRIPTION:פתח תקווה\, פרשת וארא\nצאת שבת: 17:23\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -192,9 +192,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T163900
-SUMMARY:כניסת שבת ‎16:39‎
-DESCRIPTION:פתח תקווה\, פרשת בא\nהדלקת נרות: 16:39\n
+DTSTART;TZID=Asia/Jerusalem:20270115T163700
+SUMMARY:כניסת שבת ‎16:37‎
+DESCRIPTION:פתח תקווה\, פרשת בא\nהדלקת נרות: 16:37\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -205,9 +205,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173100
-SUMMARY:צאת שבת ‎17:31‎
-DESCRIPTION:פתח תקווה\, פרשת בא\nצאת שבת: 17:31\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270116T172900
+SUMMARY:צאת שבת ‎17:29‎
+DESCRIPTION:פתח תקווה\, פרשת בא\nצאת שבת: 17:29\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -243,10 +243,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
-DTSTART;TZID=Asia/Jerusalem:20270122T164600
-SUMMARY:כניסת שבת ‎16:46‎
+DTSTART;TZID=Asia/Jerusalem:20270122T164300
+SUMMARY:כניסת שבת ‎16:43‎
 DESCRIPTION:פתח תקווה\, פרשת בשלח\nהדלקת נרות: 16:
- 46\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 43\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -256,9 +256,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
-DTSTART;TZID=Asia/Jerusalem:20270123T173800
-SUMMARY:צאת שבת ‎17:38‎
-DESCRIPTION:פתח תקווה\, פרשת בשלח\nצאת שבת: 17:38\n\n
+DTSTART;TZID=Asia/Jerusalem:20270123T173500
+SUMMARY:צאת שבת ‎17:35‎
+DESCRIPTION:פתח תקווה\, פרשת בשלח\nצאת שבת: 17:35\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -305,10 +305,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165200
-SUMMARY:כניסת שבת ‎16:52‎
+DTSTART;TZID=Asia/Jerusalem:20270129T164900
+SUMMARY:כניסת שבת ‎16:49‎
 DESCRIPTION:פתח תקווה\, פרשת יתרו\nהדלקת נרות: 16:
- 52\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 49\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174400
-SUMMARY:צאת שבת ‎17:44‎
-DESCRIPTION:פתח תקווה\, פרשת יתרו\nצאת שבת: 17:44\n\n
+DTSTART;TZID=Asia/Jerusalem:20270130T174100
+SUMMARY:צאת שבת ‎17:41‎
+DESCRIPTION:פתח תקווה\, פרשת יתרו\nצאת שבת: 17:41\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -356,10 +356,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270205@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270205T165900
-SUMMARY:כניסת שבת ‎16:59‎
+DTSTART;TZID=Asia/Jerusalem:20270205T165600
+SUMMARY:כניסת שבת ‎16:56‎
 DESCRIPTION:פתח תקווה\, פרשת משפטים\nהדלקת נרות:
-  16:59\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  16:56\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -369,9 +369,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270205@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270206T175100
-SUMMARY:צאת שבת ‎17:51‎
-DESCRIPTION:פתח תקווה\, פרשת משפטים\nצאת שבת: 17:51
+DTSTART;TZID=Asia/Jerusalem:20270206T174700
+SUMMARY:צאת שבת ‎17:47‎
+DESCRIPTION:פתח תקווה\, פרשת משפטים\nצאת שבת: 17:47
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -429,10 +429,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270212T170500
-SUMMARY:כניסת שבת ‎17:05‎
+DTSTART;TZID=Asia/Jerusalem:20270212T170200
+SUMMARY:כניסת שבת ‎17:02‎
 DESCRIPTION:פתח תקווה\, פרשת תרומה\nהדלקת נרות: 1
- 7:05\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:02\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -442,9 +442,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270213T175700
-SUMMARY:צאת שבת ‎17:57‎
-DESCRIPTION:פתח תקווה\, פרשת תרומה\nצאת שבת: 17:57\n
+DTSTART;TZID=Asia/Jerusalem:20270213T175400
+SUMMARY:צאת שבת ‎17:54‎
+DESCRIPTION:פתח תקווה\, פרשת תרומה\nצאת שבת: 17:54\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -480,10 +480,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105809Z
-DTSTART;TZID=Asia/Jerusalem:20270219T171100
-SUMMARY:כניסת שבת ‎17:11‎
+DTSTART;TZID=Asia/Jerusalem:20270219T170900
+SUMMARY:כניסת שבת ‎17:09‎
 DESCRIPTION:פתח תקווה\, פרשת תצוה\nהדלקת נרות: 17:
- 11\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 09\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -493,9 +493,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105809Z
-DTSTART;TZID=Asia/Jerusalem:20270220T180200
-SUMMARY:צאת שבת ‎18:02‎
-DESCRIPTION:פתח תקווה\, פרשת תצוה\nצאת שבת: 18:02\n\n
+DTSTART;TZID=Asia/Jerusalem:20270220T180000
+SUMMARY:צאת שבת ‎18:00‎
+DESCRIPTION:פתח תקווה\, פרשת תצוה\nצאת שבת: 18:00\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -554,10 +554,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270226T171600
-SUMMARY:כניסת שבת ‎17:16‎
+DTSTART;TZID=Asia/Jerusalem:20270226T171500
+SUMMARY:כניסת שבת ‎17:15‎
 DESCRIPTION:פתח תקווה\, פרשת כי תשא\nהדלקת נרות: 
- 17:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ 17:15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -567,9 +567,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180800
-SUMMARY:צאת שבת ‎18:08‎
-DESCRIPTION:פתח תקווה\, פרשת כי תשא\nצאת שבת: 18:08\
+DTSTART;TZID=Asia/Jerusalem:20270227T180700
+SUMMARY:צאת שבת ‎18:07‎
+DESCRIPTION:פתח תקווה\, פרשת כי תשא\nצאת שבת: 18:07\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -605,10 +605,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105849Z
-DTSTART;TZID=Asia/Jerusalem:20270305T172200
-SUMMARY:כניסת שבת ‎17:22‎
+DTSTART;TZID=Asia/Jerusalem:20270305T172000
+SUMMARY:כניסת שבת ‎17:20‎
 DESCRIPTION:פתח תקווה\, פרשת ויקהל\nהדלקת נרות: 1
- 7:22\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -618,9 +618,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105849Z
-DTSTART;TZID=Asia/Jerusalem:20270306T181300
-SUMMARY:צאת שבת ‎18:13‎
-DESCRIPTION:פתח תקווה\, פרשת ויקהל\nצאת שבת: 18:13\n
+DTSTART;TZID=Asia/Jerusalem:20270306T181200
+SUMMARY:צאת שבת ‎18:12‎
+DESCRIPTION:פתח תקווה\, פרשת ויקהל\nצאת שבת: 18:12\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -679,10 +679,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270312T172700
-SUMMARY:כניסת שבת ‎17:27‎
+DTSTART;TZID=Asia/Jerusalem:20270312T172500
+SUMMARY:כניסת שבת ‎17:25‎
 DESCRIPTION:פתח תקווה\, פרשת פקודי\nהדלקת נרות: 1
- 7:27\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:25\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -692,9 +692,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270313T181900
-SUMMARY:צאת שבת ‎18:19‎
-DESCRIPTION:פתח תקווה\, פרשת פקודי\nצאת שבת: 18:19\n
+DTSTART;TZID=Asia/Jerusalem:20270313T181700
+SUMMARY:צאת שבת ‎18:17‎
+DESCRIPTION:פתח תקווה\, פרשת פקודי\nצאת שבת: 18:17\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -730,10 +730,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270319@maor-orhachaim.ics
 DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270319T173200
-SUMMARY:כניסת שבת ‎17:32‎
+DTSTART;TZID=Asia/Jerusalem:20270319T173000
+SUMMARY:כניסת שבת ‎17:30‎
 DESCRIPTION:פתח תקווה\, פרשת ויקרא\nהדלקת נרות: 1
- 7:32\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:30\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -743,9 +743,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270319@maor-orhachaim.ics
 DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270320T182400
-SUMMARY:צאת שבת ‎18:24‎
-DESCRIPTION:פתח תקווה\, פרשת ויקרא\nצאת שבת: 18:24\n
+DTSTART;TZID=Asia/Jerusalem:20270320T182200
+SUMMARY:צאת שבת ‎18:22‎
+DESCRIPTION:פתח תקווה\, פרשת ויקרא\nצאת שבת: 18:22\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -807,8 +807,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-esther-petah-tikva-20270322@maor-orhachaim.ics
 DTSTAMP:20261225T105941Z
-DTSTART;TZID=Asia/Jerusalem:20270322T180900
-SUMMARY:סוף תענית אסתר ‎18:09‎
+DTSTART;TZID=Asia/Jerusalem:20270322T180700
+SUMMARY:סוף תענית אסתר ‎18:07‎
 DESCRIPTION:פתח תקווה\nהוצב לפי זמן צאת הכוכבים
   המחושב. הלוח עצמו לא מפרסם שעת סיום לצום.
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
@@ -843,9 +843,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105952Z
-DTSTART;TZID=Asia/Jerusalem:20270326T183700
-SUMMARY:כניסת שבת ‎18:37‎
-DESCRIPTION:פתח תקווה\, פרשת צו\nהדלקת נרות: 18:37\n
+DTSTART;TZID=Asia/Jerusalem:20270326T183600
+SUMMARY:כניסת שבת ‎18:36‎
+DESCRIPTION:פתח תקווה\, פרשת צו\nהדלקת נרות: 18:36\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -856,9 +856,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105952Z
-DTSTART;TZID=Asia/Jerusalem:20270327T192900
-SUMMARY:צאת שבת ‎19:29‎
-DESCRIPTION:פתח תקווה\, פרשת צו\nצאת שבת: 19:29\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270327T192800
+SUMMARY:צאת שבת ‎19:28‎
+DESCRIPTION:פתח תקווה\, פרשת צו\nצאת שבת: 19:28\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -895,10 +895,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270402T184200
-SUMMARY:כניסת שבת ‎18:42‎
+DTSTART;TZID=Asia/Jerusalem:20270402T184100
+SUMMARY:כניסת שבת ‎18:41‎
 DESCRIPTION:פתח תקווה\, פרשת שמיני\nהדלקת נרות: 1
- 8:42\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 8:41\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1022,9 +1022,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270416@maor-orhachaim.ics
 DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270417T194300
-SUMMARY:צאת שבת ‎19:43‎
-DESCRIPTION:פתח תקווה\, פרשת מצרע\nצאת שבת: 19:43\n\n
+DTSTART;TZID=Asia/Jerusalem:20270417T194200
+SUMMARY:צאת שבת ‎19:42‎
+DESCRIPTION:פתח תקווה\, פרשת מצרע\nצאת שבת: 19:42\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1071,10 +1071,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270421T185500
-SUMMARY:הדלקת נרות ‎18:55‎
+DTSTART;TZID=Asia/Jerusalem:20270421T185400
+SUMMARY:הדלקת נרות ‎18:54‎
 DESCRIPTION:פתח תקווה\, י״ד בְּנִיסָן תשפ״ז\nהד
- לקת נרות: 18:55\n\nהזמנים בעיר זו אינם הזמנים
+ לקת נרות: 18:54\n\nהזמנים בעיר זו אינם הזמנים
   הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -1149,10 +1149,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270424T194800
-SUMMARY:צאת שבת ‎19:48‎
+DTSTART;TZID=Asia/Jerusalem:20270424T194700
+SUMMARY:צאת שבת ‎19:47‎
 DESCRIPTION:פתח תקווה\, שבת חול המועד פסח ב׳ (חו
- ה״מ)\nצאת שבת: 19:48\n\nהזמנים בעיר זו אינם הז
+ ה״מ)\nצאת שבת: 19:47\n\nהזמנים בעיר זו אינם הז
  מנים הרשמיים שפורסמו בלוח המאור. הם חושב
  ו בעזרת בינה מלאכותית\, על בסיס הזמנים שב
  לוח המקורי\, וייתכנו הבדלים. למעשה יש להת
@@ -1233,10 +1233,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T185900
-SUMMARY:הדלקת נרות ‎18:59‎
+DTSTART;TZID=Asia/Jerusalem:20270427T185800
+SUMMARY:הדלקת נרות ‎18:58‎
 DESCRIPTION:פתח תקווה\, כ׳ בְּנִיסָן תשפ״ז\nהדל
- קת נרות: 18:59\n\nהזמנים בעיר זו אינם הזמנים 
+ קת נרות: 18:58\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -1247,10 +1247,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195100
-SUMMARY:צאת החג ‎19:51‎
+DTSTART;TZID=Asia/Jerusalem:20270428T195000
+SUMMARY:צאת החג ‎19:50‎
 DESCRIPTION:פתח תקווה\, כ׳ בְּנִיסָן תשפ״ז\nצאת 
- שבת: 19:51\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ שבת: 19:50\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1284,10 +1284,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270430T190100
-SUMMARY:כניסת שבת ‎19:01‎
+DTSTART;TZID=Asia/Jerusalem:20270430T190000
+SUMMARY:כניסת שבת ‎19:00‎
 DESCRIPTION:פתח תקווה\, פרשת אחרי מות\nהדלקת נרו
- ת: 19:01\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:00\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1297,10 +1297,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T195300
-SUMMARY:צאת שבת ‎19:53‎
+DTSTART;TZID=Asia/Jerusalem:20270501T195200
+SUMMARY:צאת שבת ‎19:52‎
 DESCRIPTION:פתח תקווה\, פרשת אחרי מות\nצאת שבת: 19
- :53\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ :52\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1346,10 +1346,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270507T190600
-SUMMARY:כניסת שבת ‎19:06‎
+DTSTART;TZID=Asia/Jerusalem:20270507T190500
+SUMMARY:כניסת שבת ‎19:05‎
 DESCRIPTION:פתח תקווה\, פרשת קדשים\nהדלקת נרות: 1
- 9:06\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:05\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1359,9 +1359,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270508T195800
-SUMMARY:צאת שבת ‎19:58‎
-DESCRIPTION:פתח תקווה\, פרשת קדשים\nצאת שבת: 19:58\n
+DTSTART;TZID=Asia/Jerusalem:20270508T195700
+SUMMARY:צאת שבת ‎19:57‎
+DESCRIPTION:פתח תקווה\, פרשת קדשים\nצאת שבת: 19:57\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1408,10 +1408,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270514T191100
-SUMMARY:כניסת שבת ‎19:11‎
+DTSTART;TZID=Asia/Jerusalem:20270514T191000
+SUMMARY:כניסת שבת ‎19:10‎
 DESCRIPTION:פתח תקווה\, פרשת אמור\nהדלקת נרות: 19:
- 11\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 10\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1421,9 +1421,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270515T200300
-SUMMARY:צאת שבת ‎20:03‎
-DESCRIPTION:פתח תקווה\, פרשת אמור\nצאת שבת: 20:03\n\n
+DTSTART;TZID=Asia/Jerusalem:20270515T200200
+SUMMARY:צאת שבת ‎20:02‎
+DESCRIPTION:פתח תקווה\, פרשת אמור\nצאת שבת: 20:02\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1470,10 +1470,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270521T191600
-SUMMARY:כניסת שבת ‎19:16‎
+DTSTART;TZID=Asia/Jerusalem:20270521T191500
+SUMMARY:כניסת שבת ‎19:15‎
 DESCRIPTION:פתח תקווה\, שבת פסח שני\nהדלקת נרות: 
- 19:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ 19:15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1483,9 +1483,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:פתח תקווה\, שבת פסח שני\nצאת שבת: 20:08\
+DTSTART;TZID=Asia/Jerusalem:20270522T200600
+SUMMARY:צאת שבת ‎20:06‎
+DESCRIPTION:פתח תקווה\, שבת פסח שני\nצאת שבת: 20:06\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1535,10 +1535,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192000
-SUMMARY:כניסת שבת ‎19:20‎
+DTSTART;TZID=Asia/Jerusalem:20270528T191900
+SUMMARY:כניסת שבת ‎19:19‎
 DESCRIPTION:פתח תקווה\, פרשת בחקתי\nהדלקת נרות: 1
- 9:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:19\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1548,9 +1548,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T201200
-SUMMARY:צאת שבת ‎20:12‎
-DESCRIPTION:פתח תקווה\, פרשת בחקתי\nצאת שבת: 20:12\n
+DTSTART;TZID=Asia/Jerusalem:20270529T201100
+SUMMARY:צאת שבת ‎20:11‎
+DESCRIPTION:פתח תקווה\, פרשת בחקתי\nצאת שבת: 20:11\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1586,10 +1586,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192400
-SUMMARY:כניסת שבת ‎19:24‎
+DTSTART;TZID=Asia/Jerusalem:20270604T192300
+SUMMARY:כניסת שבת ‎19:23‎
 DESCRIPTION:פתח תקווה\, פרשת במדבר\nהדלקת נרות: 1
- 9:24\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:23\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1599,9 +1599,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270605T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:פתח תקווה\, פרשת במדבר\nצאת שבת: 20:16\n
+DTSTART;TZID=Asia/Jerusalem:20270605T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:פתח תקווה\, פרשת במדבר\nצאת שבת: 20:15\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1659,10 +1659,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192700
-SUMMARY:הדלקת נרות ‎19:27‎
+DTSTART;TZID=Asia/Jerusalem:20270610T192600
+SUMMARY:הדלקת נרות ‎19:26‎
 DESCRIPTION:פתח תקווה\, ה׳ בְּסִיוָן תשפ״ז\nהדל
- קת נרות: 19:27\n\nהזמנים בעיר זו אינם הזמנים 
+ קת נרות: 19:26\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -1684,10 +1684,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192800
-SUMMARY:כניסת שבת ‎19:28‎
+DTSTART;TZID=Asia/Jerusalem:20270611T192600
+SUMMARY:כניסת שבת ‎19:26‎
 DESCRIPTION:פתח תקווה\, שבת שבועות\nהדלקת נרות: 1
- 9:28\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:26\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1697,9 +1697,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270612T201900
-SUMMARY:צאת שבת ‎20:19‎
-DESCRIPTION:פתח תקווה\, שבת שבועות\nצאת שבת: 20:19\n
+DTSTART;TZID=Asia/Jerusalem:20270612T201800
+SUMMARY:צאת שבת ‎20:18‎
+DESCRIPTION:פתח תקווה\, שבת שבועות\nצאת שבת: 20:18\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1738,10 +1738,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270618T193000
-SUMMARY:כניסת שבת ‎19:30‎
+DTSTART;TZID=Asia/Jerusalem:20270618T192900
+SUMMARY:כניסת שבת ‎19:29‎
 DESCRIPTION:פתח תקווה\, פרשת בהעלתך\nהדלקת נרות:
-  19:30\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:29\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1751,9 +1751,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202100
-SUMMARY:צאת שבת ‎20:21‎
-DESCRIPTION:פתח תקווה\, פרשת בהעלתך\nצאת שבת: 20:21
+DTSTART;TZID=Asia/Jerusalem:20270619T202000
+SUMMARY:צאת שבת ‎20:20‎
+DESCRIPTION:פתח תקווה\, פרשת בהעלתך\nצאת שבת: 20:20
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1789,10 +1789,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193200
-SUMMARY:כניסת שבת ‎19:32‎
+DTSTART;TZID=Asia/Jerusalem:20270625T193000
+SUMMARY:כניסת שבת ‎19:30‎
 DESCRIPTION:פתח תקווה\, פרשת שלח־לך\nהדלקת נרות:
-  19:32\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:30\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1802,9 +1802,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:פתח תקווה\, פרשת שלח־לך\nצאת שבת: 20:23
+DTSTART;TZID=Asia/Jerusalem:20270626T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:פתח תקווה\, פרשת שלח־לך\nצאת שבת: 20:21
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1840,10 +1840,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193200
-SUMMARY:כניסת שבת ‎19:32‎
+DTSTART;TZID=Asia/Jerusalem:20270702T193100
+SUMMARY:כניסת שבת ‎19:31‎
 DESCRIPTION:פתח תקווה\, פרשת קורח\nהדלקת נרות: 19:
- 32\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 31\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1853,9 +1853,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270703T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:פתח תקווה\, פרשת קורח\nצאת שבת: 20:23\n\n
+DTSTART;TZID=Asia/Jerusalem:20270703T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:פתח תקווה\, פרשת קורח\nצאת שבת: 20:21\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1913,10 +1913,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193100
-SUMMARY:כניסת שבת ‎19:31‎
+DTSTART;TZID=Asia/Jerusalem:20270709T193000
+SUMMARY:כניסת שבת ‎19:30‎
 DESCRIPTION:פתח תקווה\, פרשת חוקת\nהדלקת נרות: 19:
- 31\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 30\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1926,9 +1926,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:פתח תקווה\, פרשת חוקת\nצאת שבת: 20:22\n\n
+DTSTART;TZID=Asia/Jerusalem:20270710T202000
+SUMMARY:צאת שבת ‎20:20‎
+DESCRIPTION:פתח תקווה\, פרשת חוקת\nצאת שבת: 20:20\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1964,9 +1964,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:פתח תקווה\, פרשת בלק\nהדלקת נרות: 19:29
+DTSTART;TZID=Asia/Jerusalem:20270716T192700
+SUMMARY:כניסת שבת ‎19:27‎
+DESCRIPTION:פתח תקווה\, פרשת בלק\nהדלקת נרות: 19:27
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1977,9 +1977,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270717T201900
-SUMMARY:צאת שבת ‎20:19‎
-DESCRIPTION:פתח תקווה\, פרשת בלק\nצאת שבת: 20:19\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270717T201800
+SUMMARY:צאת שבת ‎20:18‎
+DESCRIPTION:פתח תקווה\, פרשת בלק\nצאת שבת: 20:18\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2041,8 +2041,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-tamuz-petah-tikva-20270722@maor-orhachaim.ics
 DTSTAMP:20261225T110553Z
-DTSTART;TZID=Asia/Jerusalem:20270722T200200
-SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
+DTSTART;TZID=Asia/Jerusalem:20270722T200100
+SUMMARY:סוף צום י״ז בתמוז ‎20:01‎
 DESCRIPTION:פתח תקווה\nהוצב לפי זמן צאת הכוכבים
   המחושב. הלוח עצמו לא מפרסם שעת סיום לצום.
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
@@ -2055,10 +2055,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T192500
-SUMMARY:כניסת שבת ‎19:25‎
+DTSTART;TZID=Asia/Jerusalem:20270723T192400
+SUMMARY:כניסת שבת ‎19:24‎
 DESCRIPTION:פתח תקווה\, פרשת פינחס\nהדלקת נרות: 1
- 9:25\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:24\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2068,9 +2068,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:פתח תקווה\, פרשת פינחס\nצאת שבת: 20:16\n
+DTSTART;TZID=Asia/Jerusalem:20270724T201400
+SUMMARY:צאת שבת ‎20:14‎
+DESCRIPTION:פתח תקווה\, פרשת פינחס\nצאת שבת: 20:14\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -2107,10 +2107,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192100
-SUMMARY:כניסת שבת ‎19:21‎
+DTSTART;TZID=Asia/Jerusalem:20270730T191900
+SUMMARY:כניסת שבת ‎19:19‎
 DESCRIPTION:פתח תקווה\, פרשת מטות־מסעי\nהדלקת נ
- רות: 19:21\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 19:19\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2120,10 +2120,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270731T201100
-SUMMARY:צאת שבת ‎20:11‎
+DTSTART;TZID=Asia/Jerusalem:20270731T200900
+SUMMARY:צאת שבת ‎20:09‎
 DESCRIPTION:פתח תקווה\, פרשת מטות־מסעי\nצאת שבת:
-  20:11\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  20:09\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2170,10 +2170,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191500
-SUMMARY:כניסת שבת ‎19:15‎
+DTSTART;TZID=Asia/Jerusalem:20270806T191400
+SUMMARY:כניסת שבת ‎19:14‎
 DESCRIPTION:פתח תקווה\, פרשת דברים\nהדלקת נרות: 1
- 9:15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 9:14\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2183,9 +2183,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200500
-SUMMARY:צאת שבת ‎20:05‎
-DESCRIPTION:פתח תקווה\, פרשת דברים\nצאת שבת: 20:05\n
+DTSTART;TZID=Asia/Jerusalem:20270807T200400
+SUMMARY:צאת שבת ‎20:04‎
+DESCRIPTION:פתח תקווה\, פרשת דברים\nצאת שבת: 20:04\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -2232,8 +2232,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-start-av-petah-tikva-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
-DTSTART;TZID=Asia/Jerusalem:20270811T193000
-SUMMARY:תחילת תשעה באב ‎19:30‎
+DTSTART;TZID=Asia/Jerusalem:20270811T192900
+SUMMARY:תחילת תשעה באב ‎19:29‎
 DESCRIPTION:פתח תקווה\nהצום מתחיל בשקיעה של ערב
   הצום\, לפי זמן השקיעה המחושב.\n\nהזמנים בע
  יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
@@ -2246,8 +2246,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-av-petah-tikva-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
-DTSTART;TZID=Asia/Jerusalem:20270812T194500
-SUMMARY:סוף תשעה באב ‎19:45‎
+DTSTART;TZID=Asia/Jerusalem:20270812T194400
+SUMMARY:סוף תשעה באב ‎19:44‎
 DESCRIPTION:פתח תקווה\nהוצב לפי זמן צאת הכוכבים
   המחושב. הלוח עצמו לא מפרסם שעת סיום לצום.
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
@@ -2260,10 +2260,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110714Z
-DTSTART;TZID=Asia/Jerusalem:20270813T190800
-SUMMARY:כניסת שבת ‎19:08‎
+DTSTART;TZID=Asia/Jerusalem:20270813T190700
+SUMMARY:כניסת שבת ‎19:07‎
 DESCRIPTION:פתח תקווה\, פרשת ואתחנן\nהדלקת נרות:
-  19:08\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:07\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2273,9 +2273,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110714Z
-DTSTART;TZID=Asia/Jerusalem:20270814T195800
-SUMMARY:צאת שבת ‎19:58‎
-DESCRIPTION:פתח תקווה\, פרשת ואתחנן\nצאת שבת: 19:58
+DTSTART;TZID=Asia/Jerusalem:20270814T195700
+SUMMARY:צאת שבת ‎19:57‎
+DESCRIPTION:פתח תקווה\, פרשת ואתחנן\nצאת שבת: 19:57
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2322,9 +2322,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:פתח תקווה\, פרשת עקב\nהדלקת נרות: 19:01
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:פתח תקווה\, פרשת עקב\nהדלקת נרות: 19:00
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2386,9 +2386,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270827@maor-orhachaim.ics
 DTSTAMP:20261225T110753Z
-DTSTART;TZID=Asia/Jerusalem:20270828T194200
-SUMMARY:צאת שבת ‎19:42‎
-DESCRIPTION:פתח תקווה\, פרשת ראה\nצאת שבת: 19:42\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270828T194100
+SUMMARY:צאת שבת ‎19:41‎
+DESCRIPTION:פתח תקווה\, פרשת ראה\nצאת שבת: 19:41\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2446,10 +2446,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת ‎18:44‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184300
+SUMMARY:כניסת שבת ‎18:43‎
 DESCRIPTION:פתח תקווה\, שבת ראש השנה למעשר בהמה\
- nהדלקת נרות: 18:44\n\nהזמנים בעיר זו אינם הזמ
+ nהדלקת נרות: 18:43\n\nהזמנים בעיר זו אינם הזמ
  נים הרשמיים שפורסמו בלוח המאור. הם חושבו 
  בעזרת בינה מלאכותית\, על בסיס הזמנים שבלו
  ח המקורי\, וייתכנו הבדלים. למעשה יש להתיי
@@ -2567,10 +2567,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270918T191500
-SUMMARY:צאת שבת ‎19:15‎
+DTSTART;TZID=Asia/Jerusalem:20270918T191400
+SUMMARY:צאת שבת ‎19:14‎
 DESCRIPTION:פתח תקווה\, פרשת כי־תבוא\nצאת שבת: 19:
- 15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 14\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2605,10 +2605,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270924T181600
-SUMMARY:כניסת שבת ‎18:16‎
+DTSTART;TZID=Asia/Jerusalem:20270924T181400
+SUMMARY:כניסת שבת ‎18:14‎
 DESCRIPTION:פתח תקווה\, פרשת נצבים־וילך\nהדלקת 
- נרות: 18:16\n\nהזמנים בעיר זו אינם הזמנים הרש
+ נרות: 18:14\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -2619,10 +2619,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270925T190600
-SUMMARY:צאת שבת ‎19:06‎
+DTSTART;TZID=Asia/Jerusalem:20270925T190400
+SUMMARY:צאת שבת ‎19:04‎
 DESCRIPTION:פתח תקווה\, פרשת נצבים־וילך\nצאת שב
- ת: 19:06\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:04\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2668,10 +2668,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271001T180700
-SUMMARY:כניסת שבת ‎18:07‎
+DTSTART;TZID=Asia/Jerusalem:20271001T180500
+SUMMARY:כניסת שבת ‎18:05‎
 DESCRIPTION:פתח תקווה\, שבת ערב ראש השנה\nהדלקת 
- נרות: 18:07\n\nהזמנים בעיר זו אינם הזמנים הרש
+ נרות: 18:05\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -2682,10 +2682,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271002T185600
-SUMMARY:צאת שבת ‎18:56‎
+DTSTART;TZID=Asia/Jerusalem:20271002T185500
+SUMMARY:צאת שבת ‎18:55‎
 DESCRIPTION:פתח תקווה\, שבת ערב ראש השנה\nצאת שב
- ת: 18:56\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 18:55\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2770,8 +2770,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-gedalia-petah-tikva-20271004@maor-orhachaim.ics
 DTSTAMP:20261225T111020Z
-DTSTART;TZID=Asia/Jerusalem:20271004T183700
-SUMMARY:סוף צום גדליה ‎18:37‎
+DTSTART;TZID=Asia/Jerusalem:20271004T183500
+SUMMARY:סוף צום גדליה ‎18:35‎
 DESCRIPTION:פתח תקווה\nהוצב לפי זמן צאת הכוכבים
   המחושב. הלוח עצמו לא מפרסם שעת סיום לצום.
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
@@ -2784,10 +2784,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271008T175800
-SUMMARY:כניסת שבת ‎17:58‎
+DTSTART;TZID=Asia/Jerusalem:20271008T175600
+SUMMARY:כניסת שבת ‎17:56‎
 DESCRIPTION:פתח תקווה\, פרשת האזינו\nהדלקת נרות:
-  17:58\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  17:56\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2797,9 +2797,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271009T184800
-SUMMARY:צאת שבת ‎18:48‎
-DESCRIPTION:פתח תקווה\, פרשת האזינו\nצאת שבת: 18:48
+DTSTART;TZID=Asia/Jerusalem:20271009T184600
+SUMMARY:צאת שבת ‎18:46‎
+DESCRIPTION:פתח תקווה\, פרשת האזינו\nצאת שבת: 18:46
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2847,10 +2847,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175500
-SUMMARY:הדלקת נרות ‎17:55‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175300
+SUMMARY:הדלקת נרות ‎17:53‎
 DESCRIPTION:פתח תקווה\, ט׳ בְּתִשְׁרֵי תשפ״ח\nה
- דלקת נרות: 17:55\n\nהזמנים בעיר זו אינם הזמני
+ דלקת נרות: 17:53\n\nהזמנים בעיר זו אינם הזמני
  ם הרשמיים שפורסמו בלוח המאור. הם חושבו בע
  זרת בינה מלאכותית\, על בסיס הזמנים שבלוח 
  המקורי\, וייתכנו הבדלים. למעשה יש להתייעץ
@@ -2861,10 +2861,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T184500
-SUMMARY:צאת יום הכיפורים ‎18:45‎
+DTSTART;TZID=Asia/Jerusalem:20271011T184300
+SUMMARY:צאת יום הכיפורים ‎18:43‎
 DESCRIPTION:פתח תקווה\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצ
- את שבת: 18:45\n\nהזמנים בעיר זו אינם הזמנים ה
+ את שבת: 18:43\n\nהזמנים בעיר זו אינם הזמנים ה
  רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
  ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
  קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
@@ -2911,10 +2911,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271015T174900
-SUMMARY:כניסת שבת ‎17:49‎
+DTSTART;TZID=Asia/Jerusalem:20271015T174800
+SUMMARY:כניסת שבת ‎17:48‎
 DESCRIPTION:פתח תקווה\, שבת ערב סוכות\nהדלקת נרו
- ת: 17:49\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 17:48\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2924,10 +2924,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271016T183900
-SUMMARY:צאת שבת ‎18:39‎
+DTSTART;TZID=Asia/Jerusalem:20271016T183800
+SUMMARY:צאת שבת ‎18:38‎
 DESCRIPTION:פתח תקווה\, שבת ערב סוכות\nצאת שבת: 18
- :39\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ :38\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3042,10 +3042,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271022T174100
-SUMMARY:כניסת שבת ‎17:41‎
+DTSTART;TZID=Asia/Jerusalem:20271022T173900
+SUMMARY:כניסת שבת ‎17:39‎
 DESCRIPTION:פתח תקווה\, שבת סוכות ז׳ (הושענא רבה
- )\nהדלקת נרות: 17:41\n\nהזמנים בעיר זו אינם הז
+ )\nהדלקת נרות: 17:39\n\nהזמנים בעיר זו אינם הז
  מנים הרשמיים שפורסמו בלוח המאור. הם חושב
  ו בעזרת בינה מלאכותית\, על בסיס הזמנים שב
  לוח המקורי\, וייתכנו הבדלים. למעשה יש להת
@@ -3056,10 +3056,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271023T183100
-SUMMARY:צאת שבת ‎18:31‎
+DTSTART;TZID=Asia/Jerusalem:20271023T182900
+SUMMARY:צאת שבת ‎18:29‎
 DESCRIPTION:פתח תקווה\, שבת סוכות ז׳ (הושענא רבה
- )\nצאת שבת: 18:31\n\nהזמנים בעיר זו אינם הזמני
+ )\nצאת שבת: 18:29\n\nהזמנים בעיר זו אינם הזמני
  ם הרשמיים שפורסמו בלוח המאור. הם חושבו בע
  זרת בינה מלאכותית\, על בסיס הזמנים שבלוח 
  המקורי\, וייתכנו הבדלים. למעשה יש להתייעץ
@@ -3110,10 +3110,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111135Z
-DTSTART;TZID=Asia/Jerusalem:20271029T173500
-SUMMARY:כניסת שבת ‎17:35‎
+DTSTART;TZID=Asia/Jerusalem:20271029T173200
+SUMMARY:כניסת שבת ‎17:32‎
 DESCRIPTION:פתח תקווה\, פרשת בראשית\nהדלקת נרות:
-  17:35\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  17:32\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3123,9 +3123,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111135Z
-DTSTART;TZID=Asia/Jerusalem:20271030T182500
-SUMMARY:צאת שבת ‎18:25‎
-DESCRIPTION:פתח תקווה\, פרשת בראשית\nצאת שבת: 18:25
+DTSTART;TZID=Asia/Jerusalem:20271030T182200
+SUMMARY:צאת שבת ‎18:22‎
+DESCRIPTION:פתח תקווה\, פרשת בראשית\nצאת שבת: 18:22
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3184,9 +3184,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271105@maor-orhachaim.ics
 DTSTAMP:20261225T111150Z
-DTSTART;TZID=Asia/Jerusalem:20271105T162900
-SUMMARY:כניסת שבת ‎16:29‎
-DESCRIPTION:פתח תקווה\, פרשת נח\nהדלקת נרות: 16:29\n
+DTSTART;TZID=Asia/Jerusalem:20271105T162600
+SUMMARY:כניסת שבת ‎16:26‎
+DESCRIPTION:פתח תקווה\, פרשת נח\nהדלקת נרות: 16:26\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3197,9 +3197,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271105@maor-orhachaim.ics
 DTSTAMP:20261225T111150Z
-DTSTART;TZID=Asia/Jerusalem:20271106T171900
-SUMMARY:צאת שבת ‎17:19‎
-DESCRIPTION:פתח תקווה\, פרשת נח\nצאת שבת: 17:19\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271106T171600
+SUMMARY:צאת שבת ‎17:16‎
+DESCRIPTION:פתח תקווה\, פרשת נח\nצאת שבת: 17:16\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -3236,10 +3236,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271112T162400
-SUMMARY:כניסת שבת ‎16:24‎
+DTSTART;TZID=Asia/Jerusalem:20271112T162100
+SUMMARY:כניסת שבת ‎16:21‎
 DESCRIPTION:פתח תקווה\, פרשת לך־לך\nהדלקת נרות: 1
- 6:24\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 6:21\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3249,9 +3249,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T171400
-SUMMARY:צאת שבת ‎17:14‎
-DESCRIPTION:פתח תקווה\, פרשת לך־לך\nצאת שבת: 17:14\n
+DTSTART;TZID=Asia/Jerusalem:20271113T171100
+SUMMARY:צאת שבת ‎17:11‎
+DESCRIPTION:פתח תקווה\, פרשת לך־לך\nצאת שבת: 17:11\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3288,10 +3288,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271119T162000
-SUMMARY:כניסת שבת ‎16:20‎
+DTSTART;TZID=Asia/Jerusalem:20271119T161700
+SUMMARY:כניסת שבת ‎16:17‎
 DESCRIPTION:פתח תקווה\, פרשת וירא\nהדלקת נרות: 16:
- 20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3301,9 +3301,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271120T171000
-SUMMARY:צאת שבת ‎17:10‎
-DESCRIPTION:פתח תקווה\, פרשת וירא\nצאת שבת: 17:10\n\n
+DTSTART;TZID=Asia/Jerusalem:20271120T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:פתח תקווה\, פרשת וירא\nצאת שבת: 17:08\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3340,10 +3340,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T161800
-SUMMARY:כניסת שבת ‎16:18‎
+DTSTART;TZID=Asia/Jerusalem:20271126T161500
+SUMMARY:כניסת שבת ‎16:15‎
 DESCRIPTION:פתח תקווה\, פרשת חיי שרה\nהדלקת נרות
- : 16:18\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
+ : 16:15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
   שפורסמו בלוח המאור. הם חושבו בעזרת בינה 
  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, ו
  ייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3353,10 +3353,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170800
-SUMMARY:צאת שבת ‎17:08‎
+DTSTART;TZID=Asia/Jerusalem:20271127T170600
+SUMMARY:צאת שבת ‎17:06‎
 DESCRIPTION:פתח תקווה\, פרשת חיי שרה\nצאת שבת: 17:0
- 8\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3414,10 +3414,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
-DTSTART;TZID=Asia/Jerusalem:20271203T161700
-SUMMARY:כניסת שבת ‎16:17‎
+DTSTART;TZID=Asia/Jerusalem:20271203T161400
+SUMMARY:כניסת שבת ‎16:14‎
 DESCRIPTION:פתח תקווה\, פרשת תולדות\nהדלקת נרות:
-  16:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  16:14\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3427,9 +3427,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
-DTSTART;TZID=Asia/Jerusalem:20271204T170800
-SUMMARY:צאת שבת ‎17:08‎
-DESCRIPTION:פתח תקווה\, פרשת תולדות\nצאת שבת: 17:08
+DTSTART;TZID=Asia/Jerusalem:20271204T170500
+SUMMARY:צאת שבת ‎17:05‎
+DESCRIPTION:פתח תקווה\, פרשת תולדות\nצאת שבת: 17:05
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3465,10 +3465,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161700
-SUMMARY:כניסת שבת ‎16:17‎
+DTSTART;TZID=Asia/Jerusalem:20271210T161500
+SUMMARY:כניסת שבת ‎16:15‎
 DESCRIPTION:פתח תקווה\, פרשת ויצא\nהדלקת נרות: 16:
- 17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3478,9 +3478,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271211T170800
-SUMMARY:צאת שבת ‎17:08‎
-DESCRIPTION:פתח תקווה\, פרשת ויצא\nצאת שבת: 17:08\n\n
+DTSTART;TZID=Asia/Jerusalem:20271211T170600
+SUMMARY:צאת שבת ‎17:06‎
+DESCRIPTION:פתח תקווה\, פרשת ויצא\nצאת שבת: 17:06\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3517,10 +3517,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T161900
-SUMMARY:כניסת שבת ‎16:19‎
+DTSTART;TZID=Asia/Jerusalem:20271217T161700
+SUMMARY:כניסת שבת ‎16:17‎
 DESCRIPTION:פתח תקווה\, פרשת וישלח\nהדלקת נרות: 1
- 6:19\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 6:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3530,9 +3530,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271218T171000
-SUMMARY:צאת שבת ‎17:10‎
-DESCRIPTION:פתח תקווה\, פרשת וישלח\nצאת שבת: 17:10\n
+DTSTART;TZID=Asia/Jerusalem:20271218T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:פתח תקווה\, פרשת וישלח\nצאת שבת: 17:08\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3569,10 +3569,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-petah-tikva-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271224T162200
-SUMMARY:כניסת שבת ‎16:22‎
+DTSTART;TZID=Asia/Jerusalem:20271224T162000
+SUMMARY:כניסת שבת ‎16:20‎
 DESCRIPTION:פתח תקווה\, פרשת וישב\nהדלקת נרות: 16:
- 22\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3582,9 +3582,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-petah-tikva-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171400
-SUMMARY:צאת שבת ‎17:14‎
-DESCRIPTION:פתח תקווה\, פרשת וישב\nצאת שבת: 17:14\n\n
+DTSTART;TZID=Asia/Jerusalem:20271225T171200
+SUMMARY:צאת שבת ‎17:12‎
+DESCRIPTION:פתח תקווה\, פרשת וישב\nצאת שבת: 17:12\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו

@@ -41,10 +41,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261226T171700
-SUMMARY:צאת שבת ‎17:17‎
+DTSTART;TZID=Asia/Jerusalem:20261226T171600
+SUMMARY:צאת שבת ‎17:16‎
 DESCRIPTION:מודיעין עילית\, פרשת ויחי\nצאת שבת: 1
- 7:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -79,10 +79,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T163000
-SUMMARY:כניסת שבת ‎16:30‎
+DTSTART;TZID=Asia/Jerusalem:20270101T162900
+SUMMARY:כניסת שבת ‎16:29‎
 DESCRIPTION:מודיעין עילית\, פרשת שמות\nהדלקת נר
- ות: 16:30\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ות: 16:29\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -143,10 +143,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172700
-SUMMARY:צאת שבת ‎17:27‎
+DTSTART;TZID=Asia/Jerusalem:20270109T172600
+SUMMARY:צאת שבת ‎17:26‎
 DESCRIPTION:מודיעין עילית\, פרשת וארא\nצאת שבת: 1
- 7:27\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:26\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -305,10 +305,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165400
-SUMMARY:כניסת שבת ‎16:54‎
+DTSTART;TZID=Asia/Jerusalem:20270129T165300
+SUMMARY:כניסת שבת ‎16:53‎
 DESCRIPTION:מודיעין עילית\, פרשת יתרו\nהדלקת נר
- ות: 16:54\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ות: 16:53\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -318,10 +318,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174600
-SUMMARY:צאת שבת ‎17:46‎
+DTSTART;TZID=Asia/Jerusalem:20270130T174500
+SUMMARY:צאת שבת ‎17:45‎
 DESCRIPTION:מודיעין עילית\, פרשת יתרו\nצאת שבת: 1
- 7:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:45\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -568,10 +568,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T181000
-SUMMARY:צאת שבת ‎18:10‎
+DTSTART;TZID=Asia/Jerusalem:20270227T180900
+SUMMARY:צאת שבת ‎18:09‎
 DESCRIPTION:מודיעין עילית\, פרשת כי תשא\nצאת שבת
- : 18:10\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
+ : 18:09\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
   שפורסמו בלוח המאור. הם חושבו בעזרת בינה 
  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, ו
  ייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -857,9 +857,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105952Z
-DTSTART;TZID=Asia/Jerusalem:20270327T193000
-SUMMARY:צאת שבת ‎19:30‎
-DESCRIPTION:מודיעין עילית\, פרשת צו\nצאת שבת: 19:30
+DTSTART;TZID=Asia/Jerusalem:20270327T192900
+SUMMARY:צאת שבת ‎19:29‎
+DESCRIPTION:מודיעין עילית\, פרשת צו\nצאת שבת: 19:29
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -896,10 +896,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270402T184300
-SUMMARY:כניסת שבת ‎18:43‎
+DTSTART;TZID=Asia/Jerusalem:20270402T184200
+SUMMARY:כניסת שבת ‎18:42‎
 DESCRIPTION:מודיעין עילית\, פרשת שמיני\nהדלקת נ
- רות: 18:43\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 18:42\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1072,10 +1072,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270421T185600
-SUMMARY:הדלקת נרות ‎18:56‎
+DTSTART;TZID=Asia/Jerusalem:20270421T185500
+SUMMARY:הדלקת נרות ‎18:55‎
 DESCRIPTION:מודיעין עילית\, י״ד בְּנִיסָן תשפ״
- ז\nהדלקת נרות: 18:56\n\nהזמנים בעיר זו אינם הז
+ ז\nהדלקת נרות: 18:55\n\nהזמנים בעיר זו אינם הז
  מנים הרשמיים שפורסמו בלוח המאור. הם חושב
  ו בעזרת בינה מלאכותית\, על בסיס הזמנים שב
  לוח המקורי\, וייתכנו הבדלים. למעשה יש להת
@@ -1248,10 +1248,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195200
-SUMMARY:צאת החג ‎19:52‎
+DTSTART;TZID=Asia/Jerusalem:20270428T195100
+SUMMARY:צאת החג ‎19:51‎
 DESCRIPTION:מודיעין עילית\, כ׳ בְּנִיסָן תשפ״ז\
- nצאת שבת: 19:52\n\nהזמנים בעיר זו אינם הזמנים 
+ nצאת שבת: 19:51\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -1301,10 +1301,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T195400
-SUMMARY:צאת שבת ‎19:54‎
+DTSTART;TZID=Asia/Jerusalem:20270501T195300
+SUMMARY:צאת שבת ‎19:53‎
 DESCRIPTION:מודיעין עילית\, פרשת אחרי מות\nצאת ש
- בת: 19:54\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ בת: 19:53\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1363,10 +1363,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270508T195900
-SUMMARY:צאת שבת ‎19:59‎
+DTSTART;TZID=Asia/Jerusalem:20270508T195800
+SUMMARY:צאת שבת ‎19:58‎
 DESCRIPTION:מודיעין עילית\, פרשת קדשים\nצאת שבת:
-  19:59\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:58\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1425,10 +1425,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270515T200400
-SUMMARY:צאת שבת ‎20:04‎
+DTSTART;TZID=Asia/Jerusalem:20270515T200300
+SUMMARY:צאת שבת ‎20:03‎
 DESCRIPTION:מודיעין עילית\, פרשת אמור\nצאת שבת: 2
- 0:04\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 0:03\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1474,10 +1474,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270521T191700
-SUMMARY:כניסת שבת ‎19:17‎
+DTSTART;TZID=Asia/Jerusalem:20270521T191600
+SUMMARY:כניסת שבת ‎19:16‎
 DESCRIPTION:מודיעין עילית\, שבת פסח שני\nהדלקת נ
- רות: 19:17\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 19:16\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1603,10 +1603,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270605T201700
-SUMMARY:צאת שבת ‎20:17‎
+DTSTART;TZID=Asia/Jerusalem:20270605T201600
+SUMMARY:צאת שבת ‎20:16‎
 DESCRIPTION:מודיעין עילית\, פרשת במדבר\nצאת שבת:
-  20:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  20:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1688,10 +1688,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192900
-SUMMARY:כניסת שבת ‎19:29‎
+DTSTART;TZID=Asia/Jerusalem:20270611T192800
+SUMMARY:כניסת שבת ‎19:28‎
 DESCRIPTION:מודיעין עילית\, שבת שבועות\nהדלקת נ
- רות: 19:29\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 19:28\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1808,10 +1808,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202400
-SUMMARY:צאת שבת ‎20:24‎
+DTSTART;TZID=Asia/Jerusalem:20270626T202300
+SUMMARY:צאת שבת ‎20:23‎
 DESCRIPTION:מודיעין עילית\, פרשת שלח־לך\nצאת שב
- ת: 20:24\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 20:23\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1846,10 +1846,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193300
-SUMMARY:כניסת שבת ‎19:33‎
+DTSTART;TZID=Asia/Jerusalem:20270702T193200
+SUMMARY:כניסת שבת ‎19:32‎
 DESCRIPTION:מודיעין עילית\, פרשת קורח\nהדלקת נר
- ות: 19:33\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ות: 19:32\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1859,10 +1859,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270703T202400
-SUMMARY:צאת שבת ‎20:24‎
+DTSTART;TZID=Asia/Jerusalem:20270703T202300
+SUMMARY:צאת שבת ‎20:23‎
 DESCRIPTION:מודיעין עילית\, פרשת קורח\nצאת שבת: 2
- 0:24\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 0:23\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1919,10 +1919,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193200
-SUMMARY:כניסת שבת ‎19:32‎
+DTSTART;TZID=Asia/Jerusalem:20270709T193100
+SUMMARY:כניסת שבת ‎19:31‎
 DESCRIPTION:מודיעין עילית\, פרשת חוקת\nהדלקת נר
- ות: 19:32\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ות: 19:31\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2127,10 +2127,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270731T201200
-SUMMARY:צאת שבת ‎20:12‎
+DTSTART;TZID=Asia/Jerusalem:20270731T201100
+SUMMARY:צאת שבת ‎20:11‎
 DESCRIPTION:מודיעין עילית\, פרשת מטות־מסעי\nצאת
-  שבת: 20:12\n\nהזמנים בעיר זו אינם הזמנים הרש
+  שבת: 20:11\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -2178,10 +2178,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191600
-SUMMARY:כניסת שבת ‎19:16‎
+DTSTART;TZID=Asia/Jerusalem:20270806T191500
+SUMMARY:כניסת שבת ‎19:15‎
 DESCRIPTION:מודיעין עילית\, פרשת דברים\nהדלקת נ
- רות: 19:16\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 19:15\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2191,10 +2191,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200600
-SUMMARY:צאת שבת ‎20:06‎
+DTSTART;TZID=Asia/Jerusalem:20270807T200500
+SUMMARY:צאת שבת ‎20:05‎
 DESCRIPTION:מודיעין עילית\, פרשת דברים\nצאת שבת:
-  20:06\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  20:05\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2455,10 +2455,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184500
-SUMMARY:כניסת שבת ‎18:45‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184400
+SUMMARY:כניסת שבת ‎18:44‎
 DESCRIPTION:מודיעין עילית\, שבת ראש השנה למעשר 
- בהמה\nהדלקת נרות: 18:45\n\nהזמנים בעיר זו אינ
+ בהמה\nהדלקת נרות: 18:44\n\nהזמנים בעיר זו אינ
  ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
  ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
   שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
@@ -2512,10 +2512,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183600
-SUMMARY:כניסת שבת ‎18:36‎
+DTSTART;TZID=Asia/Jerusalem:20270910T183500
+SUMMARY:כניסת שבת ‎18:35‎
 DESCRIPTION:מודיעין עילית\, פרשת כי־תצא\nהדלקת 
- נרות: 18:36\n\nהזמנים בעיר זו אינם הזמנים הרש
+ נרות: 18:35\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -2630,10 +2630,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270925T190700
-SUMMARY:צאת שבת ‎19:07‎
+DTSTART;TZID=Asia/Jerusalem:20270925T190600
+SUMMARY:צאת שבת ‎19:06‎
 DESCRIPTION:מודיעין עילית\, פרשת נצבים־וילך\nצא
- ת שבת: 19:07\n\nהזמנים בעיר זו אינם הזמנים הר
+ ת שבת: 19:06\n\nהזמנים בעיר זו אינם הזמנים הר
  שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
  בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
  רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
@@ -2695,10 +2695,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271002T185800
-SUMMARY:צאת שבת ‎18:58‎
+DTSTART;TZID=Asia/Jerusalem:20271002T185700
+SUMMARY:צאת שבת ‎18:57‎
 DESCRIPTION:מודיעין עילית\, שבת ערב ראש השנה\nצא
- ת שבת: 18:58\n\nהזמנים בעיר זו אינם הזמנים הר
+ ת שבת: 18:57\n\nהזמנים בעיר זו אינם הזמנים הר
  שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
  בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
  רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
@@ -2863,10 +2863,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175700
-SUMMARY:הדלקת נרות ‎17:57‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175600
+SUMMARY:הדלקת נרות ‎17:56‎
 DESCRIPTION:מודיעין עילית\, ט׳ בְּתִשְׁרֵי תשפ
- ״ח\nהדלקת נרות: 17:57\n\nהזמנים בעיר זו אינם ה
+ ״ח\nהדלקת נרות: 17:56\n\nהזמנים בעיר זו אינם ה
  זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
  בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
  בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
@@ -2927,10 +2927,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-modiin-illit-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271015T175100
-SUMMARY:כניסת שבת ‎17:51‎
+DTSTART;TZID=Asia/Jerusalem:20271015T175000
+SUMMARY:כניסת שבת ‎17:50‎
 DESCRIPTION:מודיעין עילית\, שבת ערב סוכות\nהדלק
- ת נרות: 17:51\n\nהזמנים בעיר זו אינם הזמנים ה
+ ת נרות: 17:50\n\nהזמנים בעיר זו אינם הזמנים ה
  רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
  ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
  קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
@@ -3602,10 +3602,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-modiin-illit-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171600
-SUMMARY:צאת שבת ‎17:16‎
+DTSTART;TZID=Asia/Jerusalem:20271225T171500
+SUMMARY:צאת שבת ‎17:15‎
 DESCRIPTION:מודיעין עילית\, פרשת וישב\nצאת שבת: 1
- 7:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:15\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.

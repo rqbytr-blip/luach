@@ -28,9 +28,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-netanya-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162300
-SUMMARY:כניסת שבת ‎16:23‎
-DESCRIPTION:נתניה\, פרשת ויחי\nהדלקת נרות: 16:23\n\n
+DTSTART;TZID=Asia/Jerusalem:20261225T162200
+SUMMARY:כניסת שבת ‎16:22‎
+DESCRIPTION:נתניה\, פרשת ויחי\nהדלקת נרות: 16:22\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -130,9 +130,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163300
-SUMMARY:כניסת שבת ‎16:33‎
-DESCRIPTION:נתניה\, פרשת וארא\nהדלקת נרות: 16:33\n\n
+DTSTART;TZID=Asia/Jerusalem:20270108T163200
+SUMMARY:כניסת שבת ‎16:32‎
+DESCRIPTION:נתניה\, פרשת וארא\nהדלקת נרות: 16:32\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172500
-SUMMARY:צאת שבת ‎17:25‎
-DESCRIPTION:נתניה\, פרשת וארא\nצאת שבת: 17:25\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270109T172400
+SUMMARY:צאת שבת ‎17:24‎
+DESCRIPTION:נתניה\, פרשת וארא\nצאת שבת: 17:24\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -192,9 +192,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T163900
-SUMMARY:כניסת שבת ‎16:39‎
-DESCRIPTION:נתניה\, פרשת בא\nהדלקת נרות: 16:39\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270115T163800
+SUMMARY:כניסת שבת ‎16:38‎
+DESCRIPTION:נתניה\, פרשת בא\nהדלקת נרות: 16:38\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -205,9 +205,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173100
-SUMMARY:צאת שבת ‎17:31‎
-DESCRIPTION:נתניה\, פרשת בא\nצאת שבת: 17:31\n\nהזמני
+DTSTART;TZID=Asia/Jerusalem:20270116T173000
+SUMMARY:צאת שבת ‎17:30‎
+DESCRIPTION:נתניה\, פרשת בא\nצאת שבת: 17:30\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
  ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
@@ -305,9 +305,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165200
-SUMMARY:כניסת שבת ‎16:52‎
-DESCRIPTION:נתניה\, פרשת יתרו\nהדלקת נרות: 16:52\n\n
+DTSTART;TZID=Asia/Jerusalem:20270129T165100
+SUMMARY:כניסת שבת ‎16:51‎
+DESCRIPTION:נתניה\, פרשת יתרו\nהדלקת נרות: 16:51\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174400
-SUMMARY:צאת שבת ‎17:44‎
-DESCRIPTION:נתניה\, פרשת יתרו\nצאת שבת: 17:44\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270130T174300
+SUMMARY:צאת שבת ‎17:43‎
+DESCRIPTION:נתניה\, פרשת יתרו\nצאת שבת: 17:43\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -429,9 +429,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270212T170500
-SUMMARY:כניסת שבת ‎17:05‎
-DESCRIPTION:נתניה\, פרשת תרומה\nהדלקת נרות: 17:05\n\
+DTSTART;TZID=Asia/Jerusalem:20270212T170400
+SUMMARY:כניסת שבת ‎17:04‎
+DESCRIPTION:נתניה\, פרשת תרומה\nהדלקת נרות: 17:04\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -442,9 +442,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270213T175700
-SUMMARY:צאת שבת ‎17:57‎
-DESCRIPTION:נתניה\, פרשת תרומה\nצאת שבת: 17:57\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270213T175600
+SUMMARY:צאת שבת ‎17:56‎
+DESCRIPTION:נתניה\, פרשת תרומה\nצאת שבת: 17:56\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -480,9 +480,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105809Z
-DTSTART;TZID=Asia/Jerusalem:20270219T171100
-SUMMARY:כניסת שבת ‎17:11‎
-DESCRIPTION:נתניה\, פרשת תצוה\nהדלקת נרות: 17:11\n\n
+DTSTART;TZID=Asia/Jerusalem:20270219T171000
+SUMMARY:כניסת שבת ‎17:10‎
+DESCRIPTION:נתניה\, פרשת תצוה\nהדלקת נרות: 17:10\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -493,9 +493,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105809Z
-DTSTART;TZID=Asia/Jerusalem:20270220T180300
-SUMMARY:צאת שבת ‎18:03‎
-DESCRIPTION:נתניה\, פרשת תצוה\nצאת שבת: 18:03\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270220T180200
+SUMMARY:צאת שבת ‎18:02‎
+DESCRIPTION:נתניה\, פרשת תצוה\nצאת שבת: 18:02\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -605,9 +605,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105849Z
-DTSTART;TZID=Asia/Jerusalem:20270305T172200
-SUMMARY:כניסת שבת ‎17:22‎
-DESCRIPTION:נתניה\, פרשת ויקהל\nהדלקת נרות: 17:22\n\
+DTSTART;TZID=Asia/Jerusalem:20270305T172100
+SUMMARY:כניסת שבת ‎17:21‎
+DESCRIPTION:נתניה\, פרשת ויקהל\nהדלקת נרות: 17:21\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -692,9 +692,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270313T181900
-SUMMARY:צאת שבת ‎18:19‎
-DESCRIPTION:נתניה\, פרשת פקודי\nצאת שבת: 18:19\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270313T181800
+SUMMARY:צאת שבת ‎18:18‎
+DESCRIPTION:נתניה\, פרשת פקודי\nצאת שבת: 18:18\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -743,9 +743,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270319@maor-orhachaim.ics
 DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270320T182400
-SUMMARY:צאת שבת ‎18:24‎
-DESCRIPTION:נתניה\, פרשת ויקרא\nצאת שבת: 18:24\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270320T182300
+SUMMARY:צאת שבת ‎18:23‎
+DESCRIPTION:נתניה\, פרשת ויקרא\nצאת שבת: 18:23\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -807,8 +807,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-esther-netanya-20270322@maor-orhachaim.ics
 DTSTAMP:20261225T105941Z
-DTSTART;TZID=Asia/Jerusalem:20270322T180900
-SUMMARY:סוף תענית אסתר ‎18:09‎
+DTSTART;TZID=Asia/Jerusalem:20270322T180800
+SUMMARY:סוף תענית אסתר ‎18:08‎
 DESCRIPTION:נתניה\nהוצב לפי זמן צאת הכוכבים המח
  ושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
@@ -856,9 +856,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105952Z
-DTSTART;TZID=Asia/Jerusalem:20270327T192900
-SUMMARY:צאת שבת ‎19:29‎
-DESCRIPTION:נתניה\, פרשת צו\nצאת שבת: 19:29\n\nהזמני
+DTSTART;TZID=Asia/Jerusalem:20270327T192800
+SUMMARY:צאת שבת ‎19:28‎
+DESCRIPTION:נתניה\, פרשת צו\nצאת שבת: 19:28\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
  ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
@@ -895,9 +895,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270402T184200
-SUMMARY:כניסת שבת ‎18:42‎
-DESCRIPTION:נתניה\, פרשת שמיני\nהדלקת נרות: 18:42\n\
+DTSTART;TZID=Asia/Jerusalem:20270402T184100
+SUMMARY:כניסת שבת ‎18:41‎
+DESCRIPTION:נתניה\, פרשת שמיני\nהדלקת נרות: 18:41\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:נתניה\, פרשת תזריע\nהדלקת נרות: 18:47\n\
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:נתניה\, פרשת תזריע\nהדלקת נרות: 18:46\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1085,10 +1085,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:נתניה\, י״ד בְּנִיסָן תשפ״ז\nצאת שב
- ת: 19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1532,9 +1532,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192100
-SUMMARY:כניסת שבת ‎19:21‎
-DESCRIPTION:נתניה\, פרשת בחקתי\nהדלקת נרות: 19:21\n\
+DTSTART;TZID=Asia/Jerusalem:20270528T192000
+SUMMARY:כניסת שבת ‎19:20‎
+DESCRIPTION:נתניה\, פרשת בחקתי\nהדלקת נרות: 19:20\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1583,9 +1583,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192500
-SUMMARY:כניסת שבת ‎19:25‎
-DESCRIPTION:נתניה\, פרשת במדבר\nהדלקת נרות: 19:25\n\
+DTSTART;TZID=Asia/Jerusalem:20270604T192400
+SUMMARY:כניסת שבת ‎19:24‎
+DESCRIPTION:נתניה\, פרשת במדבר\nהדלקת נרות: 19:24\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1656,10 +1656,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192800
-SUMMARY:הדלקת נרות ‎19:28‎
+DTSTART;TZID=Asia/Jerusalem:20270610T192700
+SUMMARY:הדלקת נרות ‎19:27‎
 DESCRIPTION:נתניה\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת נ
- רות: 19:28\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ רות: 19:27\n\nהזמנים בעיר זו אינם הזמנים הרשמ
  יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
  נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
  \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1693,9 +1693,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270612T202000
-SUMMARY:צאת שבת ‎20:20‎
-DESCRIPTION:נתניה\, שבת שבועות\nצאת שבת: 20:20\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270612T201900
+SUMMARY:צאת שבת ‎20:19‎
+DESCRIPTION:נתניה\, שבת שבועות\nצאת שבת: 20:19\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1734,9 +1734,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270618T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:נתניה\, פרשת בהעלתך\nהדלקת נרות: 19:31\
+DTSTART;TZID=Asia/Jerusalem:20270618T193000
+SUMMARY:כניסת שבת ‎19:30‎
+DESCRIPTION:נתניה\, פרשת בהעלתך\nהדלקת נרות: 19:30\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1747,9 +1747,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:נתניה\, פרשת בהעלתך\nצאת שבת: 20:22\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270619T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:נתניה\, פרשת בהעלתך\nצאת שבת: 20:21\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1973,9 +1973,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270717T202000
-SUMMARY:צאת שבת ‎20:20‎
-DESCRIPTION:נתניה\, פרשת בלק\nצאת שבת: 20:20\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270717T201900
+SUMMARY:צאת שבת ‎20:19‎
+DESCRIPTION:נתניה\, פרשת בלק\nצאת שבת: 20:19\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -2037,8 +2037,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-tamuz-netanya-20270722@maor-orhachaim.ics
 DTSTAMP:20261225T110553Z
-DTSTART;TZID=Asia/Jerusalem:20270722T200300
-SUMMARY:סוף צום י״ז בתמוז ‎20:03‎
+DTSTART;TZID=Asia/Jerusalem:20270722T200200
+SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
 DESCRIPTION:נתניה\nהוצב לפי זמן צאת הכוכבים המח
  ושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
@@ -2103,10 +2103,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192100
-SUMMARY:כניסת שבת ‎19:21‎
+DTSTART;TZID=Asia/Jerusalem:20270730T192000
+SUMMARY:כניסת שבת ‎19:20‎
 DESCRIPTION:נתניה\, פרשת מטות־מסעי\nהדלקת נרות: 
- 19:21\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ 19:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2318,9 +2318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:נתניה\, פרשת עקב\nהדלקת נרות: 19:01\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:נתניה\, פרשת עקב\nהדלקת נרות: 19:00\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2442,10 +2442,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת ‎18:44‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184300
+SUMMARY:כניסת שבת ‎18:43‎
 DESCRIPTION:נתניה\, שבת ראש השנה למעשר בהמה\nהדל
- קת נרות: 18:44\n\nהזמנים בעיר זו אינם הזמנים 
+ קת נרות: 18:43\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -2498,9 +2498,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183500
-SUMMARY:כניסת שבת ‎18:35‎
-DESCRIPTION:נתניה\, פרשת כי־תצא\nהדלקת נרות: 18:35\
+DTSTART;TZID=Asia/Jerusalem:20270910T183400
+SUMMARY:כניסת שבת ‎18:34‎
+DESCRIPTION:נתניה\, פרשת כי־תצא\nהדלקת נרות: 18:34\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2613,10 +2613,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270925T190600
-SUMMARY:צאת שבת ‎19:06‎
+DTSTART;TZID=Asia/Jerusalem:20270925T190500
+SUMMARY:צאת שבת ‎19:05‎
 DESCRIPTION:נתניה\, פרשת נצבים־וילך\nצאת שבת: 19:0
- 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 5\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2662,10 +2662,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271001T180700
-SUMMARY:כניסת שבת ‎18:07‎
+DTSTART;TZID=Asia/Jerusalem:20271001T180600
+SUMMARY:כניסת שבת ‎18:06‎
 DESCRIPTION:נתניה\, שבת ערב ראש השנה\nהדלקת נרות
- : 18:07\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
+ : 18:06\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
   שפורסמו בלוח המאור. הם חושבו בעזרת בינה 
  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, ו
  ייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2777,9 +2777,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271008T175800
-SUMMARY:כניסת שבת ‎17:58‎
-DESCRIPTION:נתניה\, פרשת האזינו\nהדלקת נרות: 17:58\
+DTSTART;TZID=Asia/Jerusalem:20271008T175700
+SUMMARY:כניסת שבת ‎17:57‎
+DESCRIPTION:נתניה\, פרשת האזינו\nהדלקת נרות: 17:57\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2790,9 +2790,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271009T184800
-SUMMARY:צאת שבת ‎18:48‎
-DESCRIPTION:נתניה\, פרשת האזינו\nצאת שבת: 18:48\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271009T184700
+SUMMARY:צאת שבת ‎18:47‎
+DESCRIPTION:נתניה\, פרשת האזינו\nצאת שבת: 18:47\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3240,9 +3240,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T171400
-SUMMARY:צאת שבת ‎17:14‎
-DESCRIPTION:נתניה\, פרשת לך־לך\nצאת שבת: 17:14\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271113T171300
+SUMMARY:צאת שבת ‎17:13‎
+DESCRIPTION:נתניה\, פרשת לך־לך\nצאת שבת: 17:13\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -3292,9 +3292,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271120T171000
-SUMMARY:צאת שבת ‎17:10‎
-DESCRIPTION:נתניה\, פרשת וירא\nצאת שבת: 17:10\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271120T170900
+SUMMARY:צאת שבת ‎17:09‎
+DESCRIPTION:נתניה\, פרשת וירא\nצאת שבת: 17:09\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -3331,9 +3331,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T161700
-SUMMARY:כניסת שבת ‎16:17‎
-DESCRIPTION:נתניה\, פרשת חיי שרה\nהדלקת נרות: 16:17
+DTSTART;TZID=Asia/Jerusalem:20271126T161600
+SUMMARY:כניסת שבת ‎16:16‎
+DESCRIPTION:נתניה\, פרשת חיי שרה\nהדלקת נרות: 16:16
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3344,9 +3344,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170800
-SUMMARY:צאת שבת ‎17:08‎
-DESCRIPTION:נתניה\, פרשת חיי שרה\nצאת שבת: 17:08\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271127T170700
+SUMMARY:צאת שבת ‎17:07‎
+DESCRIPTION:נתניה\, פרשת חיי שרה\nצאת שבת: 17:07\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3456,9 +3456,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161700
-SUMMARY:כניסת שבת ‎16:17‎
-DESCRIPTION:נתניה\, פרשת ויצא\nהדלקת נרות: 16:17\n\n
+DTSTART;TZID=Asia/Jerusalem:20271210T161600
+SUMMARY:כניסת שבת ‎16:16‎
+DESCRIPTION:נתניה\, פרשת ויצא\nהדלקת נרות: 16:16\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3469,9 +3469,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271211T170800
-SUMMARY:צאת שבת ‎17:08‎
-DESCRIPTION:נתניה\, פרשת ויצא\nצאת שבת: 17:08\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271211T170700
+SUMMARY:צאת שבת ‎17:07‎
+DESCRIPTION:נתניה\, פרשת ויצא\nצאת שבת: 17:07\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -3508,9 +3508,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T161900
-SUMMARY:כניסת שבת ‎16:19‎
-DESCRIPTION:נתניה\, פרשת וישלח\nהדלקת נרות: 16:19\n\
+DTSTART;TZID=Asia/Jerusalem:20271217T161800
+SUMMARY:כניסת שבת ‎16:18‎
+DESCRIPTION:נתניה\, פרשת וישלח\nהדלקת נרות: 16:18\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3560,9 +3560,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netanya-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271224T162200
-SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:נתניה\, פרשת וישב\nהדלקת נרות: 16:22\n\n
+DTSTART;TZID=Asia/Jerusalem:20271224T162100
+SUMMARY:כניסת שבת ‎16:21‎
+DESCRIPTION:נתניה\, פרשת וישב\nהדלקת נרות: 16:21\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3573,9 +3573,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-netanya-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171400
-SUMMARY:צאת שבת ‎17:14‎
-DESCRIPTION:נתניה\, פרשת וישב\nצאת שבת: 17:14\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271225T171300
+SUMMARY:צאת שבת ‎17:13‎
+DESCRIPTION:נתניה\, פרשת וישב\nצאת שבת: 17:13\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב

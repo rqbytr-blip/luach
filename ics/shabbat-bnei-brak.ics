@@ -28,9 +28,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-bnei-brak-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162400
-SUMMARY:כניסת שבת ‎16:24‎
-DESCRIPTION:בני ברק\, פרשת ויחי\nהדלקת נרות: 16:24\n
+DTSTART;TZID=Asia/Jerusalem:20261225T162300
+SUMMARY:כניסת שבת ‎16:23‎
+DESCRIPTION:בני ברק\, פרשת ויחי\nהדלקת נרות: 16:23\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -130,9 +130,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163400
-SUMMARY:כניסת שבת ‎16:34‎
-DESCRIPTION:בני ברק\, פרשת וארא\nהדלקת נרות: 16:34\n
+DTSTART;TZID=Asia/Jerusalem:20270108T163300
+SUMMARY:כניסת שבת ‎16:33‎
+DESCRIPTION:בני ברק\, פרשת וארא\nהדלקת נרות: 16:33\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172600
-SUMMARY:צאת שבת ‎17:26‎
-DESCRIPTION:בני ברק\, פרשת וארא\nצאת שבת: 17:26\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270109T172500
+SUMMARY:צאת שבת ‎17:25‎
+DESCRIPTION:בני ברק\, פרשת וארא\nצאת שבת: 17:25\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -192,9 +192,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T164000
-SUMMARY:כניסת שבת ‎16:40‎
-DESCRIPTION:בני ברק\, פרשת בא\nהדלקת נרות: 16:40\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270115T163900
+SUMMARY:כניסת שבת ‎16:39‎
+DESCRIPTION:בני ברק\, פרשת בא\nהדלקת נרות: 16:39\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -205,9 +205,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173200
-SUMMARY:צאת שבת ‎17:32‎
-DESCRIPTION:בני ברק\, פרשת בא\nצאת שבת: 17:32\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270116T173100
+SUMMARY:צאת שבת ‎17:31‎
+DESCRIPTION:בני ברק\, פרשת בא\nצאת שבת: 17:31\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -305,9 +305,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165300
-SUMMARY:כניסת שבת ‎16:53‎
-DESCRIPTION:בני ברק\, פרשת יתרו\nהדלקת נרות: 16:53\n
+DTSTART;TZID=Asia/Jerusalem:20270129T165200
+SUMMARY:כניסת שבת ‎16:52‎
+DESCRIPTION:בני ברק\, פרשת יתרו\nהדלקת נרות: 16:52\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -567,9 +567,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180900
-SUMMARY:צאת שבת ‎18:09‎
-DESCRIPTION:בני ברק\, פרשת כי תשא\nצאת שבת: 18:09\n\n
+DTSTART;TZID=Asia/Jerusalem:20270227T180800
+SUMMARY:צאת שבת ‎18:08‎
+DESCRIPTION:בני ברק\, פרשת כי תשא\nצאת שבת: 18:08\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -908,9 +908,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193400
-SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:בני ברק\, פרשת שמיני\nצאת שבת: 19:34\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270403T193300
+SUMMARY:צאת שבת ‎19:33‎
+DESCRIPTION:בני ברק\, פרשת שמיני\nצאת שבת: 19:33\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:בני ברק\, פרשת תזריע\nהדלקת נרות: 18:47
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:בני ברק\, פרשת תזריע\nהדלקת נרות: 18:46
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1085,10 +1085,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:בני ברק\, י״ד בְּנִיסָן תשפ״ז\nצאת ש
- בת: 19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ בת: 19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1481,9 +1481,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:בני ברק\, שבת פסח שני\nצאת שבת: 20:08\n\n
+DTSTART;TZID=Asia/Jerusalem:20270522T200700
+SUMMARY:צאת שבת ‎20:07‎
+DESCRIPTION:בני ברק\, שבת פסח שני\nצאת שבת: 20:07\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1533,9 +1533,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192100
-SUMMARY:כניסת שבת ‎19:21‎
-DESCRIPTION:בני ברק\, פרשת בחקתי\nהדלקת נרות: 19:21
+DTSTART;TZID=Asia/Jerusalem:20270528T192000
+SUMMARY:כניסת שבת ‎19:20‎
+DESCRIPTION:בני ברק\, פרשת בחקתי\nהדלקת נרות: 19:20
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1584,9 +1584,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192500
-SUMMARY:כניסת שבת ‎19:25‎
-DESCRIPTION:בני ברק\, פרשת במדבר\nהדלקת נרות: 19:25
+DTSTART;TZID=Asia/Jerusalem:20270604T192400
+SUMMARY:כניסת שבת ‎19:24‎
+DESCRIPTION:בני ברק\, פרשת במדבר\nהדלקת נרות: 19:24
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1749,9 +1749,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:בני ברק\, פרשת בהעלתך\nצאת שבת: 20:22\n\n
+DTSTART;TZID=Asia/Jerusalem:20270619T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:בני ברק\, פרשת בהעלתך\nצאת שבת: 20:21\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1787,10 +1787,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193200
-SUMMARY:כניסת שבת ‎19:32‎
+DTSTART;TZID=Asia/Jerusalem:20270625T193100
+SUMMARY:כניסת שבת ‎19:31‎
 DESCRIPTION:בני ברק\, פרשת שלח־לך\nהדלקת נרות: 19:
- 32\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 31\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1924,9 +1924,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:בני ברק\, פרשת חוקת\nצאת שבת: 20:22\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270710T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:בני ברק\, פרשת חוקת\nצאת שבת: 20:21\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1962,9 +1962,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:בני ברק\, פרשת בלק\nהדלקת נרות: 19:29\n\n
+DTSTART;TZID=Asia/Jerusalem:20270716T192800
+SUMMARY:כניסת שבת ‎19:28‎
+DESCRIPTION:בני ברק\, פרשת בלק\nהדלקת נרות: 19:28\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2039,8 +2039,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-tamuz-bnei-brak-20270722@maor-orhachaim.ics
 DTSTAMP:20261225T110553Z
-DTSTART;TZID=Asia/Jerusalem:20270722T200300
-SUMMARY:סוף צום י״ז בתמוז ‎20:03‎
+DTSTART;TZID=Asia/Jerusalem:20270722T200200
+SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
 DESCRIPTION:בני ברק\nהוצב לפי זמן צאת הכוכבים ה
  מחושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
@@ -2066,9 +2066,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:בני ברק\, פרשת פינחס\nצאת שבת: 20:16\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270724T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:בני ברק\, פרשת פינחס\nצאת שבת: 20:15\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2105,10 +2105,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192100
-SUMMARY:כניסת שבת ‎19:21‎
+DTSTART;TZID=Asia/Jerusalem:20270730T192000
+SUMMARY:כניסת שבת ‎19:20‎
 DESCRIPTION:בני ברק\, פרשת מטות־מסעי\nהדלקת נרו
- ת: 19:21\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2320,9 +2320,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:בני ברק\, פרשת עקב\nהדלקת נרות: 19:01\n\n
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:בני ברק\, פרשת עקב\nהדלקת נרות: 19:00\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2333,9 +2333,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270821T195100
-SUMMARY:צאת שבת ‎19:51‎
-DESCRIPTION:בני ברק\, פרשת עקב\nצאת שבת: 19:51\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270821T195000
+SUMMARY:צאת שבת ‎19:50‎
+DESCRIPTION:בני ברק\, פרשת עקב\nצאת שבת: 19:50\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -2371,9 +2371,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270827@maor-orhachaim.ics
 DTSTAMP:20261225T110753Z
-DTSTART;TZID=Asia/Jerusalem:20270827T185300
-SUMMARY:כניסת שבת ‎18:53‎
-DESCRIPTION:בני ברק\, פרשת ראה\nהדלקת נרות: 18:53\n\n
+DTSTART;TZID=Asia/Jerusalem:20270827T185200
+SUMMARY:כניסת שבת ‎18:52‎
+DESCRIPTION:בני ברק\, פרשת ראה\nהדלקת נרות: 18:52\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2458,10 +2458,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193400
-SUMMARY:צאת שבת ‎19:34‎
+DTSTART;TZID=Asia/Jerusalem:20270904T193300
+SUMMARY:צאת שבת ‎19:33‎
 DESCRIPTION:בני ברק\, שבת ראש השנה למעשר בהמה\nצ
- את שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים ה
+ את שבת: 19:33\n\nהזמנים בעיר זו אינם הזמנים ה
  רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
  ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
  קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
@@ -2552,10 +2552,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182600
-SUMMARY:כניסת שבת ‎18:26‎
+DTSTART;TZID=Asia/Jerusalem:20270917T182500
+SUMMARY:כניסת שבת ‎18:25‎
 DESCRIPTION:בני ברק\, פרשת כי־תבוא\nהדלקת נרות: 1
- 8:26\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 8:25\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2843,10 +2843,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175600
-SUMMARY:הדלקת נרות ‎17:56‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175500
+SUMMARY:הדלקת נרות ‎17:55‎
 DESCRIPTION:בני ברק\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדל
- קת נרות: 17:56\n\nהזמנים בעיר זו אינם הזמנים 
+ קת נרות: 17:55\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -2918,9 +2918,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271016T184000
-SUMMARY:צאת שבת ‎18:40‎
-DESCRIPTION:בני ברק\, שבת ערב סוכות\nצאת שבת: 18:40\
+DTSTART;TZID=Asia/Jerusalem:20271016T183900
+SUMMARY:צאת שבת ‎18:39‎
+DESCRIPTION:בני ברק\, שבת ערב סוכות\nצאת שבת: 18:39\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3295,9 +3295,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271120T171100
-SUMMARY:צאת שבת ‎17:11‎
-DESCRIPTION:בני ברק\, פרשת וירא\nצאת שבת: 17:11\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271120T171000
+SUMMARY:צאת שבת ‎17:10‎
+DESCRIPTION:בני ברק\, פרשת וירא\nצאת שבת: 17:10\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -3347,9 +3347,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170900
-SUMMARY:צאת שבת ‎17:09‎
-DESCRIPTION:בני ברק\, פרשת חיי שרה\nצאת שבת: 17:09\n\
+DTSTART;TZID=Asia/Jerusalem:20271127T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:בני ברק\, פרשת חיי שרה\nצאת שבת: 17:08\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3459,9 +3459,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161800
-SUMMARY:כניסת שבת ‎16:18‎
-DESCRIPTION:בני ברק\, פרשת ויצא\nהדלקת נרות: 16:18\n
+DTSTART;TZID=Asia/Jerusalem:20271210T161700
+SUMMARY:כניסת שבת ‎16:17‎
+DESCRIPTION:בני ברק\, פרשת ויצא\nהדלקת נרות: 16:17\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3511,9 +3511,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-bnei-brak-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T162000
-SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:בני ברק\, פרשת וישלח\nהדלקת נרות: 16:20
+DTSTART;TZID=Asia/Jerusalem:20271217T161900
+SUMMARY:כניסת שבת ‎16:19‎
+DESCRIPTION:בני ברק\, פרשת וישלח\nהדלקת נרות: 16:19
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3576,9 +3576,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-bnei-brak-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:בני ברק\, פרשת וישב\nצאת שבת: 17:15\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271225T171400
+SUMMARY:צאת שבת ‎17:14‎
+DESCRIPTION:בני ברק\, פרשת וישב\nצאת שבת: 17:14\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה

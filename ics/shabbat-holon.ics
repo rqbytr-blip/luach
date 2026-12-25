@@ -28,9 +28,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-holon-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162400
-SUMMARY:כניסת שבת ‎16:24‎
-DESCRIPTION:חולון\, פרשת ויחי\nהדלקת נרות: 16:24\n\n
+DTSTART;TZID=Asia/Jerusalem:20261225T162300
+SUMMARY:כניסת שבת ‎16:23‎
+DESCRIPTION:חולון\, פרשת ויחי\nהדלקת נרות: 16:23\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -41,9 +41,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261226T171600
-SUMMARY:צאת שבת ‎17:16‎
-DESCRIPTION:חולון\, פרשת ויחי\nצאת שבת: 17:16\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20261226T171500
+SUMMARY:צאת שבת ‎17:15‎
+DESCRIPTION:חולון\, פרשת ויחי\nצאת שבת: 17:15\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -79,9 +79,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T162900
-SUMMARY:כניסת שבת ‎16:29‎
-DESCRIPTION:חולון\, פרשת שמות\nהדלקת נרות: 16:29\n\n
+DTSTART;TZID=Asia/Jerusalem:20270101T162800
+SUMMARY:כניסת שבת ‎16:28‎
+DESCRIPTION:חולון\, פרשת שמות\nהדלקת נרות: 16:28\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -130,9 +130,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163400
-SUMMARY:כניסת שבת ‎16:34‎
-DESCRIPTION:חולון\, פרשת וארא\nהדלקת נרות: 16:34\n\n
+DTSTART;TZID=Asia/Jerusalem:20270108T163300
+SUMMARY:כניסת שבת ‎16:33‎
+DESCRIPTION:חולון\, פרשת וארא\nהדלקת נרות: 16:33\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -143,9 +143,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270109T172600
-SUMMARY:צאת שבת ‎17:26‎
-DESCRIPTION:חולון\, פרשת וארא\nצאת שבת: 17:26\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270109T172500
+SUMMARY:צאת שבת ‎17:25‎
+DESCRIPTION:חולון\, פרשת וארא\nצאת שבת: 17:25\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -192,9 +192,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T164000
-SUMMARY:כניסת שבת ‎16:40‎
-DESCRIPTION:חולון\, פרשת בא\nהדלקת נרות: 16:40\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270115T163900
+SUMMARY:כניסת שבת ‎16:39‎
+DESCRIPTION:חולון\, פרשת בא\nהדלקת נרות: 16:39\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -205,9 +205,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270116T173200
-SUMMARY:צאת שבת ‎17:32‎
-DESCRIPTION:חולון\, פרשת בא\nצאת שבת: 17:32\n\nהזמני
+DTSTART;TZID=Asia/Jerusalem:20270116T173100
+SUMMARY:צאת שבת ‎17:31‎
+DESCRIPTION:חולון\, פרשת בא\nצאת שבת: 17:31\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
  ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
@@ -305,9 +305,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165300
-SUMMARY:כניסת שבת ‎16:53‎
-DESCRIPTION:חולון\, פרשת יתרו\nהדלקת נרות: 16:53\n\n
+DTSTART;TZID=Asia/Jerusalem:20270129T165200
+SUMMARY:כניסת שבת ‎16:52‎
+DESCRIPTION:חולון\, פרשת יתרו\nהדלקת נרות: 16:52\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174500
-SUMMARY:צאת שבת ‎17:45‎
-DESCRIPTION:חולון\, פרשת יתרו\nצאת שבת: 17:45\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270130T174400
+SUMMARY:צאת שבת ‎17:44‎
+DESCRIPTION:חולון\, פרשת יתרו\nצאת שבת: 17:44\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -567,9 +567,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T180900
-SUMMARY:צאת שבת ‎18:09‎
-DESCRIPTION:חולון\, פרשת כי תשא\nצאת שבת: 18:09\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270227T180800
+SUMMARY:צאת שבת ‎18:08‎
+DESCRIPTION:חולון\, פרשת כי תשא\nצאת שבת: 18:08\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -908,9 +908,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193400
-SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:חולון\, פרשת שמיני\nצאת שבת: 19:34\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270403T193300
+SUMMARY:צאת שבת ‎19:33‎
+DESCRIPTION:חולון\, פרשת שמיני\nצאת שבת: 19:33\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:חולון\, פרשת תזריע\nהדלקת נרות: 18:47\n\
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:חולון\, פרשת תזריע\nהדלקת נרות: 18:46\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1085,10 +1085,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270422T194700
-SUMMARY:צאת החג ‎19:47‎
+DTSTART;TZID=Asia/Jerusalem:20270422T194600
+SUMMARY:צאת החג ‎19:46‎
 DESCRIPTION:חולון\, י״ד בְּנִיסָן תשפ״ז\nצאת שב
- ת: 19:47\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:46\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1244,10 +1244,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195100
-SUMMARY:צאת החג ‎19:51‎
+DTSTART;TZID=Asia/Jerusalem:20270428T195000
+SUMMARY:צאת החג ‎19:50‎
 DESCRIPTION:חולון\, כ׳ בְּנִיסָן תשפ״ז\nצאת שבת:
-  19:51\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+  19:50\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1418,9 +1418,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270515T200300
-SUMMARY:צאת שבת ‎20:03‎
-DESCRIPTION:חולון\, פרשת אמור\nצאת שבת: 20:03\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270515T200200
+SUMMARY:צאת שבת ‎20:02‎
+DESCRIPTION:חולון\, פרשת אמור\nצאת שבת: 20:02\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1480,9 +1480,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270522T200800
-SUMMARY:צאת שבת ‎20:08‎
-DESCRIPTION:חולון\, שבת פסח שני\nצאת שבת: 20:08\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270522T200700
+SUMMARY:צאת שבת ‎20:07‎
+DESCRIPTION:חולון\, שבת פסח שני\nצאת שבת: 20:07\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1596,9 +1596,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270605T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:חולון\, פרשת במדבר\nצאת שבת: 20:16\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270605T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:חולון\, פרשת במדבר\nצאת שבת: 20:15\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -1680,9 +1680,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192800
-SUMMARY:כניסת שבת ‎19:28‎
-DESCRIPTION:חולון\, שבת שבועות\nהדלקת נרות: 19:28\n\
+DTSTART;TZID=Asia/Jerusalem:20270611T192700
+SUMMARY:כניסת שבת ‎19:27‎
+DESCRIPTION:חולון\, שבת שבועות\nהדלקת נרות: 19:27\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1785,9 +1785,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193200
-SUMMARY:כניסת שבת ‎19:32‎
-DESCRIPTION:חולון\, פרשת שלח־לך\nהדלקת נרות: 19:32\
+DTSTART;TZID=Asia/Jerusalem:20270625T193100
+SUMMARY:כניסת שבת ‎19:31‎
+DESCRIPTION:חולון\, פרשת שלח־לך\nהדלקת נרות: 19:31\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1798,9 +1798,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:חולון\, פרשת שלח־לך\nצאת שבת: 20:23\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270626T202200
+SUMMARY:צאת שבת ‎20:22‎
+DESCRIPTION:חולון\, פרשת שלח־לך\nצאת שבת: 20:22\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1836,9 +1836,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193200
-SUMMARY:כניסת שבת ‎19:32‎
-DESCRIPTION:חולון\, פרשת קורח\nהדלקת נרות: 19:32\n\n
+DTSTART;TZID=Asia/Jerusalem:20270702T193100
+SUMMARY:כניסת שבת ‎19:31‎
+DESCRIPTION:חולון\, פרשת קורח\nהדלקת נרות: 19:31\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1849,9 +1849,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270703T202300
-SUMMARY:צאת שבת ‎20:23‎
-DESCRIPTION:חולון\, פרשת קורח\nצאת שבת: 20:23\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270703T202200
+SUMMARY:צאת שבת ‎20:22‎
+DESCRIPTION:חולון\, פרשת קורח\nצאת שבת: 20:22\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1909,9 +1909,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:חולון\, פרשת חוקת\nהדלקת נרות: 19:31\n\n
+DTSTART;TZID=Asia/Jerusalem:20270709T193000
+SUMMARY:כניסת שבת ‎19:30‎
+DESCRIPTION:חולון\, פרשת חוקת\nהדלקת נרות: 19:30\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1922,9 +1922,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270710T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:חולון\, פרשת חוקת\nצאת שבת: 20:22\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270710T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:חולון\, פרשת חוקת\nצאת שבת: 20:21\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -1960,9 +1960,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:חולון\, פרשת בלק\nהדלקת נרות: 19:29\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270716T192800
+SUMMARY:כניסת שבת ‎19:28‎
+DESCRIPTION:חולון\, פרשת בלק\nהדלקת נרות: 19:28\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2064,9 +2064,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270724T201600
-SUMMARY:צאת שבת ‎20:16‎
-DESCRIPTION:חולון\, פרשת פינחס\nצאת שבת: 20:16\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270724T201500
+SUMMARY:צאת שבת ‎20:15‎
+DESCRIPTION:חולון\, פרשת פינחס\nצאת שבת: 20:15\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2103,10 +2103,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192100
-SUMMARY:כניסת שבת ‎19:21‎
+DTSTART;TZID=Asia/Jerusalem:20270730T192000
+SUMMARY:כניסת שבת ‎19:20‎
 DESCRIPTION:חולון\, פרשת מטות־מסעי\nהדלקת נרות: 
- 19:21\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ 19:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
  שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
  לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
  יתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2116,9 +2116,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270731T201100
-SUMMARY:צאת שבת ‎20:11‎
-DESCRIPTION:חולון\, פרשת מטות־מסעי\nצאת שבת: 20:11\
+DTSTART;TZID=Asia/Jerusalem:20270731T201000
+SUMMARY:צאת שבת ‎20:10‎
+DESCRIPTION:חולון\, פרשת מטות־מסעי\nצאת שבת: 20:10\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2166,9 +2166,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191500
-SUMMARY:כניסת שבת ‎19:15‎
-DESCRIPTION:חולון\, פרשת דברים\nהדלקת נרות: 19:15\n\
+DTSTART;TZID=Asia/Jerusalem:20270806T191400
+SUMMARY:כניסת שבת ‎19:14‎
+DESCRIPTION:חולון\, פרשת דברים\nהדלקת נרות: 19:14\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -2179,9 +2179,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200500
-SUMMARY:צאת שבת ‎20:05‎
-DESCRIPTION:חולון\, פרשת דברים\nצאת שבת: 20:05\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270807T200400
+SUMMARY:צאת שבת ‎20:04‎
+DESCRIPTION:חולון\, פרשת דברים\nצאת שבת: 20:04\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -2318,9 +2318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:חולון\, פרשת עקב\nהדלקת נרות: 19:01\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270820T190000
+SUMMARY:כניסת שבת ‎19:00‎
+DESCRIPTION:חולון\, פרשת עקב\nהדלקת נרות: 19:00\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2331,9 +2331,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270821T195100
-SUMMARY:צאת שבת ‎19:51‎
-DESCRIPTION:חולון\, פרשת עקב\nצאת שבת: 19:51\n\nהזמנ
+DTSTART;TZID=Asia/Jerusalem:20270821T195000
+SUMMARY:צאת שבת ‎19:50‎
+DESCRIPTION:חולון\, פרשת עקב\nצאת שבת: 19:50\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
  על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
@@ -2442,10 +2442,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת ‎18:44‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184300
+SUMMARY:כניסת שבת ‎18:43‎
 DESCRIPTION:חולון\, שבת ראש השנה למעשר בהמה\nהדל
- קת נרות: 18:44\n\nהזמנים בעיר זו אינם הזמנים 
+ קת נרות: 18:43\n\nהזמנים בעיר זו אינם הזמנים 
  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -2456,10 +2456,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193400
-SUMMARY:צאת שבת ‎19:34‎
+DTSTART;TZID=Asia/Jerusalem:20270904T193300
+SUMMARY:צאת שבת ‎19:33‎
 DESCRIPTION:חולון\, שבת ראש השנה למעשר בהמה\nצאת
-  שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים הרש
+  שבת: 19:33\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -2498,9 +2498,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183500
-SUMMARY:כניסת שבת ‎18:35‎
-DESCRIPTION:חולון\, פרשת כי־תצא\nהדלקת נרות: 18:35\
+DTSTART;TZID=Asia/Jerusalem:20270910T183400
+SUMMARY:כניסת שבת ‎18:34‎
+DESCRIPTION:חולון\, פרשת כי־תצא\nהדלקת נרות: 18:34\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2549,10 +2549,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182600
-SUMMARY:כניסת שבת ‎18:26‎
+DTSTART;TZID=Asia/Jerusalem:20270917T182500
+SUMMARY:כניסת שבת ‎18:25‎
 DESCRIPTION:חולון\, פרשת כי־תבוא\nהדלקת נרות: 18:2
- 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 5\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2675,10 +2675,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271002T185700
-SUMMARY:צאת שבת ‎18:57‎
+DTSTART;TZID=Asia/Jerusalem:20271002T185600
+SUMMARY:צאת שבת ‎18:56‎
 DESCRIPTION:חולון\, שבת ערב ראש השנה\nצאת שבת: 18:5
- 7\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2763,8 +2763,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-gedalia-holon-20271004@maor-orhachaim.ics
 DTSTAMP:20261225T111020Z
-DTSTART;TZID=Asia/Jerusalem:20271004T183800
-SUMMARY:סוף צום גדליה ‎18:38‎
+DTSTART;TZID=Asia/Jerusalem:20271004T183700
+SUMMARY:סוף צום גדליה ‎18:37‎
 DESCRIPTION:חולון\nהוצב לפי זמן צאת הכוכבים המח
  ושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
@@ -2840,10 +2840,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175600
-SUMMARY:הדלקת נרות ‎17:56‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175500
+SUMMARY:הדלקת נרות ‎17:55‎
 DESCRIPTION:חולון\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדלקת
-  נרות: 17:56\n\nהזמנים בעיר זו אינם הזמנים הר
+  נרות: 17:55\n\nהזמנים בעיר זו אינם הזמנים הר
  שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
  בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
  רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
@@ -2854,10 +2854,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T184600
-SUMMARY:צאת יום הכיפורים ‎18:46‎
+DTSTART;TZID=Asia/Jerusalem:20271011T184500
+SUMMARY:צאת יום הכיפורים ‎18:45‎
 DESCRIPTION:חולון\, ט׳ בְּתִשְׁרֵי תשפ״ח\nצאת ש
- בת: 18:46\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ בת: 18:45\n\nהזמנים בעיר זו אינם הזמנים הרשמי
  ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
  ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
   וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2902,10 +2902,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271015T175000
-SUMMARY:כניסת שבת ‎17:50‎
+DTSTART;TZID=Asia/Jerusalem:20271015T174900
+SUMMARY:כניסת שבת ‎17:49‎
 DESCRIPTION:חולון\, שבת ערב סוכות\nהדלקת נרות: 17:
- 50\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 49\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2915,9 +2915,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271016T184000
-SUMMARY:צאת שבת ‎18:40‎
-DESCRIPTION:חולון\, שבת ערב סוכות\nצאת שבת: 18:40\n\n
+DTSTART;TZID=Asia/Jerusalem:20271016T183900
+SUMMARY:צאת שבת ‎18:39‎
+DESCRIPTION:חולון\, שבת ערב סוכות\nצאת שבת: 18:39\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3292,9 +3292,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271120T171100
-SUMMARY:צאת שבת ‎17:11‎
-DESCRIPTION:חולון\, פרשת וירא\nצאת שבת: 17:11\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271120T171000
+SUMMARY:צאת שבת ‎17:10‎
+DESCRIPTION:חולון\, פרשת וירא\nצאת שבת: 17:10\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -3344,9 +3344,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271127T170900
-SUMMARY:צאת שבת ‎17:09‎
-DESCRIPTION:חולון\, פרשת חיי שרה\nצאת שבת: 17:09\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271127T170800
+SUMMARY:צאת שבת ‎17:08‎
+DESCRIPTION:חולון\, פרשת חיי שרה\nצאת שבת: 17:08\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3456,9 +3456,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161800
-SUMMARY:כניסת שבת ‎16:18‎
-DESCRIPTION:חולון\, פרשת ויצא\nהדלקת נרות: 16:18\n\n
+DTSTART;TZID=Asia/Jerusalem:20271210T161700
+SUMMARY:כניסת שבת ‎16:17‎
+DESCRIPTION:חולון\, פרשת ויצא\nהדלקת נרות: 16:17\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3508,9 +3508,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-holon-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T162000
-SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:חולון\, פרשת וישלח\nהדלקת נרות: 16:20\n\
+DTSTART;TZID=Asia/Jerusalem:20271217T161900
+SUMMARY:כניסת שבת ‎16:19‎
+DESCRIPTION:חולון\, פרשת וישלח\nהדלקת נרות: 16:19\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3573,9 +3573,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-holon-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171500
-SUMMARY:צאת שבת ‎17:15‎
-DESCRIPTION:חולון\, פרשת וישב\nצאת שבת: 17:15\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20271225T171400
+SUMMARY:צאת שבת ‎17:14‎
+DESCRIPTION:חולון\, פרשת וישב\nצאת שבת: 17:14\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב

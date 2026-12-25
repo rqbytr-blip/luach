@@ -28,9 +28,9 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-ofakim-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162600
-SUMMARY:כניסת שבת ‎16:26‎
-DESCRIPTION:אופקים\, פרשת ויחי\nהדלקת נרות: 16:26\n\
+DTSTART;TZID=Asia/Jerusalem:20261225T162500
+SUMMARY:כניסת שבת ‎16:25‎
+DESCRIPTION:אופקים\, פרשת ויחי\nהדלקת נרות: 16:25\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -92,9 +92,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270102T172200
-SUMMARY:צאת שבת ‎17:22‎
-DESCRIPTION:אופקים\, פרשת שמות\nצאת שבת: 17:22\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270102T172100
+SUMMARY:צאת שבת ‎17:21‎
+DESCRIPTION:אופקים\, פרשת שמות\nצאת שבת: 17:21\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -130,9 +130,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163600
-SUMMARY:כניסת שבת ‎16:36‎
-DESCRIPTION:אופקים\, פרשת וארא\nהדלקת נרות: 16:36\n\
+DTSTART;TZID=Asia/Jerusalem:20270108T163500
+SUMMARY:כניסת שבת ‎16:35‎
+DESCRIPTION:אופקים\, פרשת וארא\nהדלקת נרות: 16:35\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -243,9 +243,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
-DTSTART;TZID=Asia/Jerusalem:20270122T164800
-SUMMARY:כניסת שבת ‎16:48‎
-DESCRIPTION:אופקים\, פרשת בשלח\nהדלקת נרות: 16:48\n\
+DTSTART;TZID=Asia/Jerusalem:20270122T164700
+SUMMARY:כניסת שבת ‎16:47‎
+DESCRIPTION:אופקים\, פרשת בשלח\nהדלקת נרות: 16:47\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -256,9 +256,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
-DTSTART;TZID=Asia/Jerusalem:20270123T174000
-SUMMARY:צאת שבת ‎17:40‎
-DESCRIPTION:אופקים\, פרשת בשלח\nצאת שבת: 17:40\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270123T173900
+SUMMARY:צאת שבת ‎17:39‎
+DESCRIPTION:אופקים\, פרשת בשלח\nצאת שבת: 17:39\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -318,9 +318,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270130T174600
-SUMMARY:צאת שבת ‎17:46‎
-DESCRIPTION:אופקים\, פרשת יתרו\nצאת שבת: 17:46\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20270130T174500
+SUMMARY:צאת שבת ‎17:45‎
+DESCRIPTION:אופקים\, פרשת יתרו\nצאת שבת: 17:45\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -554,9 +554,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270226T171800
-SUMMARY:כניסת שבת ‎17:18‎
-DESCRIPTION:אופקים\, פרשת כי תשא\nהדלקת נרות: 17:18
+DTSTART;TZID=Asia/Jerusalem:20270226T171700
+SUMMARY:כניסת שבת ‎17:17‎
+DESCRIPTION:אופקים\, פרשת כי תשא\nהדלקת נרות: 17:17
  \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -618,9 +618,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105849Z
-DTSTART;TZID=Asia/Jerusalem:20270306T181500
-SUMMARY:צאת שבת ‎18:15‎
-DESCRIPTION:אופקים\, פרשת ויקהל\nצאת שבת: 18:15\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270306T181400
+SUMMARY:צאת שבת ‎18:14‎
+DESCRIPTION:אופקים\, פרשת ויקהל\nצאת שבת: 18:14\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -692,9 +692,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270313T182000
-SUMMARY:צאת שבת ‎18:20‎
-DESCRIPTION:אופקים\, פרשת פקודי\nצאת שבת: 18:20\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270313T181900
+SUMMARY:צאת שבת ‎18:19‎
+DESCRIPTION:אופקים\, פרשת פקודי\nצאת שבת: 18:19\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -807,8 +807,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-esther-ofakim-20270322@maor-orhachaim.ics
 DTSTAMP:20261225T105941Z
-DTSTART;TZID=Asia/Jerusalem:20270322T181000
-SUMMARY:סוף תענית אסתר ‎18:10‎
+DTSTART;TZID=Asia/Jerusalem:20270322T180900
+SUMMARY:סוף תענית אסתר ‎18:09‎
 DESCRIPTION:אופקים\nהוצב לפי זמן צאת הכוכבים המ
  חושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
@@ -908,9 +908,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270403T193400
-SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:אופקים\, פרשת שמיני\nצאת שבת: 19:34\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270403T193300
+SUMMARY:צאת שבת ‎19:33‎
+DESCRIPTION:אופקים\, פרשת שמיני\nצאת שבת: 19:33\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -958,9 +958,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:אופקים\, פרשת תזריע\nהדלקת נרות: 18:47\
+DTSTART;TZID=Asia/Jerusalem:20270409T184600
+SUMMARY:כניסת שבת ‎18:46‎
+DESCRIPTION:אופקים\, פרשת תזריע\nהדלקת נרות: 18:46\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1245,10 +1245,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T195100
-SUMMARY:צאת החג ‎19:51‎
+DTSTART;TZID=Asia/Jerusalem:20270428T195000
+SUMMARY:צאת החג ‎19:50‎
 DESCRIPTION:אופקים\, כ׳ בְּנִיסָן תשפ״ז\nצאת שב
- ת: 19:51\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 19:50\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1295,9 +1295,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270501T195300
-SUMMARY:צאת שבת ‎19:53‎
-DESCRIPTION:אופקים\, פרשת אחרי מות\nצאת שבת: 19:53\n
+DTSTART;TZID=Asia/Jerusalem:20270501T195200
+SUMMARY:צאת שבת ‎19:52‎
+DESCRIPTION:אופקים\, פרשת אחרי מות\nצאת שבת: 19:52\n
  \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1357,9 +1357,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270508T195800
-SUMMARY:צאת שבת ‎19:58‎
-DESCRIPTION:אופקים\, פרשת קדשים\nצאת שבת: 19:58\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270508T195700
+SUMMARY:צאת שבת ‎19:57‎
+DESCRIPTION:אופקים\, פרשת קדשים\nצאת שבת: 19:57\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -1406,9 +1406,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270514T191100
-SUMMARY:כניסת שבת ‎19:11‎
-DESCRIPTION:אופקים\, פרשת אמור\nהדלקת נרות: 19:11\n\
+DTSTART;TZID=Asia/Jerusalem:20270514T191000
+SUMMARY:כניסת שבת ‎19:10‎
+DESCRIPTION:אופקים\, פרשת אמור\nהדלקת נרות: 19:10\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -1533,9 +1533,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192000
-SUMMARY:כניסת שבת ‎19:20‎
-DESCRIPTION:אופקים\, פרשת בחקתי\nהדלקת נרות: 19:20\
+DTSTART;TZID=Asia/Jerusalem:20270528T191900
+SUMMARY:כניסת שבת ‎19:19‎
+DESCRIPTION:אופקים\, פרשת בחקתי\nהדלקת נרות: 19:19\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1584,9 +1584,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192400
-SUMMARY:כניסת שבת ‎19:24‎
-DESCRIPTION:אופקים\, פרשת במדבר\nהדלקת נרות: 19:24\
+DTSTART;TZID=Asia/Jerusalem:20270604T192300
+SUMMARY:כניסת שבת ‎19:23‎
+DESCRIPTION:אופקים\, פרשת במדבר\nהדלקת נרות: 19:23\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1657,10 +1657,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192700
-SUMMARY:הדלקת נרות ‎19:27‎
+DTSTART;TZID=Asia/Jerusalem:20270610T192600
+SUMMARY:הדלקת נרות ‎19:26‎
 DESCRIPTION:אופקים\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת 
- נרות: 19:27\n\nהזמנים בעיר זו אינם הזמנים הרש
+ נרות: 19:26\n\nהזמנים בעיר זו אינם הזמנים הרש
  מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
  ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
  י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
@@ -1682,9 +1682,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192700
-SUMMARY:כניסת שבת ‎19:27‎
-DESCRIPTION:אופקים\, שבת שבועות\nהדלקת נרות: 19:27\
+DTSTART;TZID=Asia/Jerusalem:20270611T192600
+SUMMARY:כניסת שבת ‎19:26‎
+DESCRIPTION:אופקים\, שבת שבועות\nהדלקת נרות: 19:26\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -1749,9 +1749,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T202100
-SUMMARY:צאת שבת ‎20:21‎
-DESCRIPTION:אופקים\, פרשת בהעלתך\nצאת שבת: 20:21\n\n
+DTSTART;TZID=Asia/Jerusalem:20270619T202000
+SUMMARY:צאת שבת ‎20:20‎
+DESCRIPTION:אופקים\, פרשת בהעלתך\nצאת שבת: 20:20\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1787,10 +1787,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193100
-SUMMARY:כניסת שבת ‎19:31‎
+DTSTART;TZID=Asia/Jerusalem:20270625T193000
+SUMMARY:כניסת שבת ‎19:30‎
 DESCRIPTION:אופקים\, פרשת שלח־לך\nהדלקת נרות: 19:3
- 1\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 0\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -1800,9 +1800,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270626T202200
-SUMMARY:צאת שבת ‎20:22‎
-DESCRIPTION:אופקים\, פרשת שלח־לך\nצאת שבת: 20:22\n\n
+DTSTART;TZID=Asia/Jerusalem:20270626T202100
+SUMMARY:צאת שבת ‎20:21‎
+DESCRIPTION:אופקים\, פרשת שלח־לך\nצאת שבת: 20:21\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -1975,9 +1975,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270717T201900
-SUMMARY:צאת שבת ‎20:19‎
-DESCRIPTION:אופקים\, פרשת בלק\nצאת שבת: 20:19\n\nהזמ
+DTSTART;TZID=Asia/Jerusalem:20270717T201800
+SUMMARY:צאת שבת ‎20:18‎
+DESCRIPTION:אופקים\, פרשת בלק\nצאת שבת: 20:18\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
  , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
@@ -2039,8 +2039,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fast-end-tamuz-ofakim-20270722@maor-orhachaim.ics
 DTSTAMP:20261225T110553Z
-DTSTART;TZID=Asia/Jerusalem:20270722T200200
-SUMMARY:סוף צום י״ז בתמוז ‎20:02‎
+DTSTART;TZID=Asia/Jerusalem:20270722T200100
+SUMMARY:סוף צום י״ז בתמוז ‎20:01‎
 DESCRIPTION:אופקים\nהוצב לפי זמן צאת הכוכבים המ
  חושב. הלוח עצמו לא מפרסם שעת סיום לצום.\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
@@ -2053,9 +2053,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T192500
-SUMMARY:כניסת שבת ‎19:25‎
-DESCRIPTION:אופקים\, פרשת פינחס\nהדלקת נרות: 19:25\
+DTSTART;TZID=Asia/Jerusalem:20270723T192400
+SUMMARY:כניסת שבת ‎19:24‎
+DESCRIPTION:אופקים\, פרשת פינחס\nהדלקת נרות: 19:24\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -2181,9 +2181,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270807T200500
-SUMMARY:צאת שבת ‎20:05‎
-DESCRIPTION:אופקים\, פרשת דברים\nצאת שבת: 20:05\n\nה
+DTSTART;TZID=Asia/Jerusalem:20270807T200400
+SUMMARY:צאת שבת ‎20:04‎
+DESCRIPTION:אופקים\, פרשת דברים\nצאת שבת: 20:04\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -2444,10 +2444,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184400
-SUMMARY:כניסת שבת ‎18:44‎
+DTSTART;TZID=Asia/Jerusalem:20270903T184300
+SUMMARY:כניסת שבת ‎18:43‎
 DESCRIPTION:אופקים\, שבת ראש השנה למעשר בהמה\nהד
- לקת נרות: 18:44\n\nהזמנים בעיר זו אינם הזמנים
+ לקת נרות: 18:43\n\nהזמנים בעיר זו אינם הזמנים
   הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
  רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
  מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
@@ -2458,10 +2458,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270904T193400
-SUMMARY:צאת שבת ‎19:34‎
+DTSTART;TZID=Asia/Jerusalem:20270904T193300
+SUMMARY:צאת שבת ‎19:33‎
 DESCRIPTION:אופקים\, שבת ראש השנה למעשר בהמה\nצא
- ת שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים הר
+ ת שבת: 19:33\n\nהזמנים בעיר זו אינם הזמנים הר
  שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
  בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
  רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
@@ -2514,9 +2514,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270911T192500
-SUMMARY:צאת שבת ‎19:25‎
-DESCRIPTION:אופקים\, פרשת כי־תצא\nצאת שבת: 19:25\n\n
+DTSTART;TZID=Asia/Jerusalem:20270911T192400
+SUMMARY:צאת שבת ‎19:24‎
+DESCRIPTION:אופקים\, פרשת כי־תצא\nצאת שבת: 19:24\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2565,9 +2565,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270918T191600
-SUMMARY:צאת שבת ‎19:16‎
-DESCRIPTION:אופקים\, פרשת כי־תבוא\nצאת שבת: 19:16\n\
+DTSTART;TZID=Asia/Jerusalem:20270918T191500
+SUMMARY:צאת שבת ‎19:15‎
+DESCRIPTION:אופקים\, פרשת כי־תבוא\nצאת שבת: 19:15\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -2603,10 +2603,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270924T181700
-SUMMARY:כניסת שבת ‎18:17‎
+DTSTART;TZID=Asia/Jerusalem:20270924T181600
+SUMMARY:כניסת שבת ‎18:16‎
 DESCRIPTION:אופקים\, פרשת נצבים־וילך\nהדלקת נרו
- ת: 18:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 18:16\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2665,10 +2665,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271001T180800
-SUMMARY:כניסת שבת ‎18:08‎
+DTSTART;TZID=Asia/Jerusalem:20271001T180700
+SUMMARY:כניסת שבת ‎18:07‎
 DESCRIPTION:אופקים\, שבת ערב ראש השנה\nהדלקת נרו
- ת: 18:08\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ת: 18:07\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
  ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
   מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2678,10 +2678,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271002T185800
-SUMMARY:צאת שבת ‎18:58‎
+DTSTART;TZID=Asia/Jerusalem:20271002T185700
+SUMMARY:צאת שבת ‎18:57‎
 DESCRIPTION:אופקים\, שבת ערב ראש השנה\nצאת שבת: 18
- :58\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ :57\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -2793,9 +2793,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271009T184900
-SUMMARY:צאת שבת ‎18:49‎
-DESCRIPTION:אופקים\, פרשת האזינו\nצאת שבת: 18:49\n\n
+DTSTART;TZID=Asia/Jerusalem:20271009T184800
+SUMMARY:צאת שבת ‎18:48‎
+DESCRIPTION:אופקים\, פרשת האזינו\nצאת שבת: 18:48\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -2843,10 +2843,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175700
-SUMMARY:הדלקת נרות ‎17:57‎
+DTSTART;TZID=Asia/Jerusalem:20271010T175600
+SUMMARY:הדלקת נרות ‎17:56‎
 DESCRIPTION:אופקים\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדלק
- ת נרות: 17:57\n\nהזמנים בעיר זו אינם הזמנים ה
+ ת נרות: 17:56\n\nהזמנים בעיר זו אינם הזמנים ה
  רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
  ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
  קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
@@ -2905,10 +2905,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271015T175100
-SUMMARY:כניסת שבת ‎17:51‎
+DTSTART;TZID=Asia/Jerusalem:20271015T175000
+SUMMARY:כניסת שבת ‎17:50‎
 DESCRIPTION:אופקים\, שבת ערב סוכות\nהדלקת נרות: 1
- 7:51\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ 7:50\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
  פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
  אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
  תכנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3243,9 +3243,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T171600
-SUMMARY:צאת שבת ‎17:16‎
-DESCRIPTION:אופקים\, פרשת לך־לך\nצאת שבת: 17:16\n\nה
+DTSTART;TZID=Asia/Jerusalem:20271113T171500
+SUMMARY:צאת שבת ‎17:15‎
+DESCRIPTION:אופקים\, פרשת לך־לך\nצאת שבת: 17:15\n\nה
  זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
  ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
  ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
@@ -3282,9 +3282,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271119T162200
-SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:אופקים\, פרשת וירא\nהדלקת נרות: 16:22\n\
+DTSTART;TZID=Asia/Jerusalem:20271119T162100
+SUMMARY:כניסת שבת ‎16:21‎
+DESCRIPTION:אופקים\, פרשת וירא\nהדלקת נרות: 16:21\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3334,10 +3334,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T162000
-SUMMARY:כניסת שבת ‎16:20‎
+DTSTART;TZID=Asia/Jerusalem:20271126T161900
+SUMMARY:כניסת שבת ‎16:19‎
 DESCRIPTION:אופקים\, פרשת חיי שרה\nהדלקת נרות: 16:
- 20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 19\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3408,10 +3408,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
-DTSTART;TZID=Asia/Jerusalem:20271203T161900
-SUMMARY:כניסת שבת ‎16:19‎
+DTSTART;TZID=Asia/Jerusalem:20271203T161800
+SUMMARY:כניסת שבת ‎16:18‎
 DESCRIPTION:אופקים\, פרשת תולדות\nהדלקת נרות: 16:1
- 9\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ 8\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
  ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
  כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
  כנו הבדלים. למעשה יש להתייעץ עם רב.
@@ -3421,9 +3421,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
-DTSTART;TZID=Asia/Jerusalem:20271204T171000
-SUMMARY:צאת שבת ‎17:10‎
-DESCRIPTION:אופקים\, פרשת תולדות\nצאת שבת: 17:10\n\n
+DTSTART;TZID=Asia/Jerusalem:20271204T170900
+SUMMARY:צאת שבת ‎17:09‎
+DESCRIPTION:אופקים\, פרשת תולדות\nצאת שבת: 17:09\n\n
  הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
  מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
  ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
@@ -3459,9 +3459,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T162000
-SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:אופקים\, פרשת ויצא\nהדלקת נרות: 16:20\n\
+DTSTART;TZID=Asia/Jerusalem:20271210T161900
+SUMMARY:כניסת שבת ‎16:19‎
+DESCRIPTION:אופקים\, פרשת ויצא\nהדלקת נרות: 16:19\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3472,9 +3472,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271211T171100
-SUMMARY:צאת שבת ‎17:11‎
-DESCRIPTION:אופקים\, פרשת ויצא\nצאת שבת: 17:11\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271211T171000
+SUMMARY:צאת שבת ‎17:10‎
+DESCRIPTION:אופקים\, פרשת ויצא\nצאת שבת: 17:10\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
@@ -3511,9 +3511,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T162200
-SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:אופקים\, פרשת וישלח\nהדלקת נרות: 16:22\
+DTSTART;TZID=Asia/Jerusalem:20271217T162100
+SUMMARY:כניסת שבת ‎16:21‎
+DESCRIPTION:אופקים\, פרשת וישלח\nהדלקת נרות: 16:21\
  n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
  רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
  ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
@@ -3563,9 +3563,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-ofakim-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271224T162500
-SUMMARY:כניסת שבת ‎16:25‎
-DESCRIPTION:אופקים\, פרשת וישב\nהדלקת נרות: 16:25\n\
+DTSTART;TZID=Asia/Jerusalem:20271224T162400
+SUMMARY:כניסת שבת ‎16:24‎
+DESCRIPTION:אופקים\, פרשת וישב\nהדלקת נרות: 16:24\n\
  nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
  סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
  תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
@@ -3576,9 +3576,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:motzei-ofakim-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271225T171700
-SUMMARY:צאת שבת ‎17:17‎
-DESCRIPTION:אופקים\, פרשת וישב\nצאת שבת: 17:17\n\nהז
+DTSTART;TZID=Asia/Jerusalem:20271225T171600
+SUMMARY:צאת שבת ‎17:16‎
+DESCRIPTION:אופקים\, פרשת וישב\nצאת שבת: 17:16\n\nהז
  מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
   בלוח המאור. הם חושבו בעזרת בינה מלאכותית
  \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
