@@ -12804,7 +12804,7 @@ BEGIN:VEVENT
 UID:tallit-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
 DTSTART;TZID=Asia/Jerusalem:20270326T053600
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:36-27‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎4:36-27‎\nהלוח מפר
  סם זמן זה לכל השבוע\, מתחילת השבוע ועד סופ
@@ -12821,7 +12821,7 @@ UID:mincha-gedola-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
 DTSTART;TZID=Asia/Jerusalem:20270326T131800
 DTEND;TZID=Asia/Jerusalem:20270326T131900
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎13:19-18‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:19-18‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12837,7 +12837,7 @@ UID:mincha-ktana-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
 DTSTART;TZID=Asia/Jerusalem:20270326T162200
 DTEND;TZID=Asia/Jerusalem:20270326T162400
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎16:22-24‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎15:22-24‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12853,7 +12853,7 @@ UID:plag-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
 DTSTART;TZID=Asia/Jerusalem:20270326T175200
 DTEND;TZID=Asia/Jerusalem:20270326T175500
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎17:52-55‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎16:52-55‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12869,7 +12869,7 @@ UID:chatzot-tel-aviv-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105947Z
 DTSTART;TZID=Asia/Jerusalem:20270326T124600
 DTEND;TZID=Asia/Jerusalem:20270326T124800
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:48-46‎
 DESCRIPTION:תל אביב\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:48-46‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -42081,7 +42081,7 @@ BEGIN:VEVENT
 UID:tallit-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T060100
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:55-01‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎4:55-01‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -42097,7 +42097,7 @@ BEGIN:VEVENT
 UID:mincha-gedola-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T125500
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎12:55-55‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:55-55‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42113,7 +42113,7 @@ UID:mincha-ktana-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T153400
 DTEND;TZID=Asia/Jerusalem:20271030T153700
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎15:37-34‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎14:37-34‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42129,7 +42129,7 @@ UID:plag-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T165300
 DTEND;TZID=Asia/Jerusalem:20271030T165800
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎16:58-53‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎15:58-53‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42144,7 +42144,7 @@ BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T122400
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:24-24‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:24-24‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס

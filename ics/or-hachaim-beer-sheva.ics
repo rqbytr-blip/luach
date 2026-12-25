@@ -12804,7 +12804,7 @@ BEGIN:VEVENT
 UID:tallit-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T053500
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:35-26‎
 DESCRIPTION:באר שבע\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎4:35-26‎\nהלוח מפר
  סם זמן זה לכל השבוע\, מתחילת השבוע ועד סופ
@@ -12821,7 +12821,7 @@ UID:mincha-gedola-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T131800
 DTEND;TZID=Asia/Jerusalem:20270326T131900
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎13:19-18‎
 DESCRIPTION:באר שבע\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎12:19-18‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12837,7 +12837,7 @@ UID:mincha-ktana-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T162300
 DTEND;TZID=Asia/Jerusalem:20270326T162400
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎16:23-24‎
 DESCRIPTION:באר שבע\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎15:23-24‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12853,7 +12853,7 @@ UID:plag-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T175300
 DTEND;TZID=Asia/Jerusalem:20270326T175600
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎17:53-56‎
 DESCRIPTION:באר שבע\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎16:53-56‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -12869,7 +12869,7 @@ UID:chatzot-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T124600
 DTEND;TZID=Asia/Jerusalem:20270326T124800
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:48-46‎
 DESCRIPTION:באר שבע\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטוו
  ח שבועי כפי שפורסם בלוח: ‎11:48-46‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -42086,7 +42086,7 @@ BEGIN:VEVENT
 UID:tallit-beer-sheva-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271030T055800
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:52-58‎
 DESCRIPTION:באר שבע\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎4:52-58‎\nהלוח מפ
  רסם זמן זה לכל השבוע\, מתחילת השבוע ועד סו
@@ -42102,7 +42102,7 @@ BEGIN:VEVENT
 UID:mincha-gedola-beer-sheva-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271030T125500
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎12:55-55‎
 DESCRIPTION:באר שבע\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:55-55‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42118,7 +42118,7 @@ UID:mincha-ktana-beer-sheva-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271030T153600
 DTEND;TZID=Asia/Jerusalem:20271030T153800
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎15:38-36‎
 DESCRIPTION:באר שבע\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎14:38-36‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42134,7 +42134,7 @@ UID:plag-beer-sheva-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271030T165500
 DTEND;TZID=Asia/Jerusalem:20271030T165900
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎16:59-55‎
 DESCRIPTION:באר שבע\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎15:59-55‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס
@@ -42149,7 +42149,7 @@ BEGIN:VEVENT
 UID:chatzot-beer-sheva-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111131Z
 DTSTART;TZID=Asia/Jerusalem:20271030T122400
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:24-24‎
 DESCRIPTION:באר שבע\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטו
  וח שבועי כפי שפורסם בלוח: ‎11:24-24‎\nהלוח מ
  פרסם זמן זה לכל השבוע\, מתחילת השבוע ועד ס

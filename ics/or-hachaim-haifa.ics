@@ -12811,7 +12811,7 @@ BEGIN:VEVENT
 UID:tallit-haifa-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270326T053300
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:33-24‎
 DESCRIPTION:חיפה\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎4:33-24‎\nהלוח מפרסם 
  זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\, 
@@ -12828,7 +12828,7 @@ UID:mincha-gedola-haifa-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270326T131700
 DTEND;TZID=Asia/Jerusalem:20270326T131800
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎13:18-17‎
 DESCRIPTION:חיפה\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎12:18-17‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
@@ -12844,7 +12844,7 @@ UID:mincha-ktana-haifa-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270326T162200
 DTEND;TZID=Asia/Jerusalem:20270326T162400
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎16:22-24‎
 DESCRIPTION:חיפה\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎15:22-24‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
@@ -12860,7 +12860,7 @@ UID:plag-haifa-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270326T175300
 DTEND;TZID=Asia/Jerusalem:20270326T175600
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎17:53-56‎
 DESCRIPTION:חיפה\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎16:53-56‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
@@ -12876,7 +12876,7 @@ UID:chatzot-haifa-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270326T124500
 DTEND;TZID=Asia/Jerusalem:20270326T124700
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:47-45‎
 DESCRIPTION:חיפה\, י״ז בַּאֲדָר ב׳ תשפ״ז\nטווח ש
  בועי כפי שפורסם בלוח: ‎11:47-45‎\nהלוח מפרסם
   זמן זה לכל השבוע\, מתחילת השבוע ועד סופו\,
@@ -42076,7 +42076,7 @@ BEGIN:VEVENT
 UID:tallit-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T055900
-SUMMARY:זמן טלית ותפילין
+SUMMARY:זמן טלית ותפילין ‎5:53-59‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטווח 
  שבועי כפי שפורסם בלוח: ‎4:53-59‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
@@ -42092,7 +42092,7 @@ BEGIN:VEVENT
 UID:mincha-gedola-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T125400
-SUMMARY:מנחה גדולה
+SUMMARY:מנחה גדולה ‎12:54-54‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטווח 
  שבועי כפי שפורסם בלוח: ‎11:54-54‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
@@ -42108,7 +42108,7 @@ UID:mincha-ktana-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T153300
 DTEND;TZID=Asia/Jerusalem:20271030T153600
-SUMMARY:מנחה קטנה
+SUMMARY:מנחה קטנה ‎15:36-33‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטווח 
  שבועי כפי שפורסם בלוח: ‎14:36-33‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
@@ -42124,7 +42124,7 @@ UID:plag-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T165400
 DTEND;TZID=Asia/Jerusalem:20271030T165800
-SUMMARY:פלג המנחה
+SUMMARY:פלג המנחה ‎16:58-54‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטווח 
  שבועי כפי שפורסם בלוח: ‎15:58-54‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
@@ -42139,7 +42139,7 @@ BEGIN:VEVENT
 UID:chatzot-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T122400
-SUMMARY:חצות היום והלילה
+SUMMARY:חצות היום והלילה ‎12:24-24‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nטווח 
  שבועי כפי שפורסם בלוח: ‎11:24-24‎\nהלוח מפרס
  ם זמן זה לכל השבוע\, מתחילת השבוע ועד סופו
