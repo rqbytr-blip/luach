@@ -515,6 +515,19 @@ def special_days(key, name, d, r, sh, recs, point, stamp, u, issues, leave):
                   f"{name}\nהצום מתחיל בעלות השחר, לפי הזמן {by}.")
         point(shabbat, f"fast-end-{slug}", d, dict(r["daily"])["צאת הכוכבים"], f"סוף {title}",
               f"{name}\nהוצב לפי זמן צאת הכוכבים {by}. הלוח עצמו לא מפרסם שעת סיום לצום.")
+    if hebrew_day(r["hebrew"])[:2] == (1, 14):
+        # חמץ: אכילה עד סוף השעה הזמנית הרביעית, ביעור עד סוף החמישית. אורך השעה נלמד מהזמנים של אותו יום.
+        def m(label):
+            h, mi, sec = clock(dict(r["daily"])[label])
+            return h * 60 + mi + sec / 60
+        mga, gra, tefila = m('סו"ז ק"ש מג"א'), m('סו"ז ק"ש גר"א'), m("סוף זמן תפילה")
+        for slug, who, hour, eat in (("mga", 'מג"א', (mga - m("עלות השחר")) / 3, None), ("gra", 'גר"א', tefila - gra, tefila)):
+            eat = mga + hour if eat is None else eat
+            for part, title, t in (("eat", "סוף אכילת חמץ", eat), ("burn", "סוף ביעור חמץ", eat + hour)):
+                t = floor(t + 1e-6)
+                point(shabbat, f"chametz-{part}-{slug}", d, f"{t // 60}:{t % 60:02}", f"{title} ({who}, מחושב)",
+                      f"{name}, ערב פסח\nזמן מחושב לפי שיטת ה{who}. הוא אינו מופיע בלוח המאור, ונגזר מזמני היום {by}."
+                      "\nייתכן הפרש של דקה או שתיים, ולכן אין להמתין לרגע האחרון. לשאלה לפי איזו שיטה לנהוג יש לפנות לרב.")
     tomorrow, after = recs.get((d + timedelta(1)).isoformat()), d + timedelta(2)
     friday, chag = d.weekday() == 4, yomtov(d, recs)
     made = "\nהשעה אינה מופיעה בלוח. היא חושבה לפי השקיעה של אותו יום ולפי ההפרש הנהוג בלוח."
@@ -607,7 +620,7 @@ def build_computed(key, city, base, issues):
               f"{name}, הלילה שבין {d:%-d.%-m} ל-{d + timedelta(1):%-d.%-m}")
         if d.weekday() == 5 and r["parasha"]:
             shabbat.append(parasha_event(f"parasha-{day}", d, r, url_for(d, CITIES["jerusalem"][0])))
-        mine = dict(r, daily=[[x, text(SLUGS[x], d)] for x in ("עלות השחר", "שקיעה", "צאת הכוכבים")])
+        mine = dict(r, daily=[[x, text(SLUGS[x], d)] for x in ("עלות השחר", 'סו"ז ק"ש מג"א', 'סו"ז ק"ש גר"א', "סוף זמן תפילה", "שקיעה", "צאת הכוכבים")])
         eve = base.get((d - timedelta(1)).isoformat())
         recs = dict(base)
         if eve:
