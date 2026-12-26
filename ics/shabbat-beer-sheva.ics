@@ -952,6 +952,62 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-beer-sheva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;TZID=Asia/Jerusalem:20270421T100100
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎10:01‎
+DESCRIPTION:באר שבע\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-beer-sheva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;TZID=Asia/Jerusalem:20270421T112000
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:20‎
+DESCRIPTION:באר שבע\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-beer-sheva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102700
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:27‎
+DESCRIPTION:באר שבע\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-beer-sheva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110124Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113300
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:33‎
+DESCRIPTION:באר שבע\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beer-sheva-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110124Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185500

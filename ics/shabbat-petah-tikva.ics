@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-petah-tikva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T100100
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎10:01‎
+DESCRIPTION:פתח תקווה\, ערב פסח\nזמן מחושב לפי ש
+ יטת המג"א. הוא אינו מופיע בלוח המאור\, ונג
+ זר מזמני היום המחושב.\nייתכן הפרש של דקה א
+ ו שתיים\, ולכן אין להמתין לרגע האחרון. לשא
+ לה לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-petah-tikva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T112000
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:20‎
+DESCRIPTION:פתח תקווה\, ערב פסח\nזמן מחושב לפי ש
+ יטת המג"א. הוא אינו מופיע בלוח המאור\, ונג
+ זר מזמני היום המחושב.\nייתכן הפרש של דקה א
+ ו שתיים\, ולכן אין להמתין לרגע האחרון. לשא
+ לה לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-petah-tikva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102700
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:27‎
+DESCRIPTION:פתח תקווה\, ערב פסח\nזמן מחושב לפי ש
+ יטת הגר"א. הוא אינו מופיע בלוח המאור\, ונג
+ זר מזמני היום המחושב.\nייתכן הפרש של דקה א
+ ו שתיים\, ולכן אין להמתין לרגע האחרון. לשא
+ לה לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-petah-tikva-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113300
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:33‎
+DESCRIPTION:פתח תקווה\, ערב פסח\nזמן מחושב לפי ש
+ יטת הגר"א. הוא אינו מופיע בלוח המאור\, ונג
+ זר מזמני היום המחושב.\nייתכן הפרש של דקה א
+ ו שתיים\, ולכן אין להמתין לרגע האחרון. לשא
+ לה לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-petah-tikva-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T183400

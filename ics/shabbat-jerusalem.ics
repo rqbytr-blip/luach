@@ -957,6 +957,62 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-jerusalem-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T095700
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎9:57‎
+DESCRIPTION:ירושלים\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-jerusalem-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111700
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:17‎
+DESCRIPTION:ירושלים\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-jerusalem-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102500
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:25‎
+DESCRIPTION:ירושלים\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-jerusalem-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113200
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:32‎
+DESCRIPTION:ירושלים\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום שבלוח.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.
+URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
+ ty=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-jerusalem-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T183600

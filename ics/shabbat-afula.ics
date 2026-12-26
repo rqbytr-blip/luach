@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-afula-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T095800
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎9:58‎
+DESCRIPTION:עפולה\, ערב פסח\nזמן מחושב לפי שיטת 
+ המג"א. הוא אינו מופיע בלוח המאור\, ונגזר מ
+ זמני היום המחושב.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-afula-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111700
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:17‎
+DESCRIPTION:עפולה\, ערב פסח\nזמן מחושב לפי שיטת 
+ המג"א. הוא אינו מופיע בלוח המאור\, ונגזר מ
+ זמני היום המחושב.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-afula-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102500
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:25‎
+DESCRIPTION:עפולה\, ערב פסח\nזמן מחושב לפי שיטת 
+ הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר מ
+ זמני היום המחושב.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-afula-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113100
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:31‎
+DESCRIPTION:עפולה\, ערב פסח\nזמן מחושב לפי שיטת 
+ הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר מ
+ זמני היום המחושב.\nייתכן הפרש של דקה או שת
+ יים\, ולכן אין להמתין לרגע האחרון. לשאלה ל
+ פי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-afula-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T184100

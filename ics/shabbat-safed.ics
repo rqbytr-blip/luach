@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-safed-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T095600
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎9:56‎
+DESCRIPTION:צפת\, ערב פסח\nזמן מחושב לפי שיטת המ
+ ג"א. הוא אינו מופיע בלוח המאור\, ונגזר מזמ
+ ני היום המחושב.\nייתכן הפרש של דקה או שתיי
+ ם\, ולכן אין להמתין לרגע האחרון. לשאלה לפי
+  איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-safed-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111600
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:16‎
+DESCRIPTION:צפת\, ערב פסח\nזמן מחושב לפי שיטת המ
+ ג"א. הוא אינו מופיע בלוח המאור\, ונגזר מזמ
+ ני היום המחושב.\nייתכן הפרש של דקה או שתיי
+ ם\, ולכן אין להמתין לרגע האחרון. לשאלה לפי
+  איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-safed-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102300
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:23‎
+DESCRIPTION:צפת\, ערב פסח\nזמן מחושב לפי שיטת הג
+ ר"א. הוא אינו מופיע בלוח המאור\, ונגזר מזמ
+ ני היום המחושב.\nייתכן הפרש של דקה או שתיי
+ ם\, ולכן אין להמתין לרגע האחרון. לשאלה לפי
+  איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-safed-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113000
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:30‎
+DESCRIPTION:צפת\, ערב פסח\nזמן מחושב לפי שיטת הג
+ ר"א. הוא אינו מופיע בלוח המאור\, ונגזר מזמ
+ ני היום המחושב.\nייתכן הפרש של דקה או שתיי
+ ם\, ולכן אין להמתין לרגע האחרון. לשאלה לפי
+  איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-safed-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T184700

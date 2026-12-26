@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-hadera-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T100000
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎10:00‎
+DESCRIPTION:חדרה\, ערב פסח\nזמן מחושב לפי שיטת ה
+ מג"א. הוא אינו מופיע בלוח המאור\, ונגזר מז
+ מני היום המחושב.\nייתכן הפרש של דקה או שתי
+ ים\, ולכן אין להמתין לרגע האחרון. לשאלה לפ
+ י איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-hadera-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111900
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:19‎
+DESCRIPTION:חדרה\, ערב פסח\nזמן מחושב לפי שיטת ה
+ מג"א. הוא אינו מופיע בלוח המאור\, ונגזר מז
+ מני היום המחושב.\nייתכן הפרש של דקה או שתי
+ ים\, ולכן אין להמתין לרגע האחרון. לשאלה לפ
+ י איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-hadera-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102700
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:27‎
+DESCRIPTION:חדרה\, ערב פסח\nזמן מחושב לפי שיטת ה
+ גר"א. הוא אינו מופיע בלוח המאור\, ונגזר מז
+ מני היום המחושב.\nייתכן הפרש של דקה או שתי
+ ים\, ולכן אין להמתין לרגע האחרון. לשאלה לפ
+ י איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-hadera-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113300
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:33‎
+DESCRIPTION:חדרה\, ערב פסח\nזמן מחושב לפי שיטת ה
+ גר"א. הוא אינו מופיע בלוח המאור\, ונגזר מז
+ מני היום המחושב.\nייתכן הפרש של דקה או שתי
+ ים\, ולכן אין להמתין לרגע האחרון. לשאלה לפ
+ י איזו שיטה לנהוג יש לפנות לרב.\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-hadera-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185400

@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-beit-shemesh-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T095900
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎9:59‎
+DESCRIPTION:בית שמש\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום המחושב.\nייתכן הפרש של דקה או ש
+ תיים\, ולכן אין להמתין לרגע האחרון. לשאלה 
+ לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-beit-shemesh-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111800
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:18‎
+DESCRIPTION:בית שמש\, ערב פסח\nזמן מחושב לפי שיט
+ ת המג"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום המחושב.\nייתכן הפרש של דקה או ש
+ תיים\, ולכן אין להמתין לרגע האחרון. לשאלה 
+ לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-beit-shemesh-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102600
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:26‎
+DESCRIPTION:בית שמש\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום המחושב.\nייתכן הפרש של דקה או ש
+ תיים\, ולכן אין להמתין לרגע האחרון. לשאלה 
+ לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-beit-shemesh-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113200
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:32‎
+DESCRIPTION:בית שמש\, ערב פסח\nזמן מחושב לפי שיט
+ ת הגר"א. הוא אינו מופיע בלוח המאור\, ונגזר 
+ מזמני היום המחושב.\nייתכן הפרש של דקה או ש
+ תיים\, ולכן אין להמתין לרגע האחרון. לשאלה 
+ לפי איזו שיטה לנהוג יש לפנות לרב.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-beit-shemesh-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T183600

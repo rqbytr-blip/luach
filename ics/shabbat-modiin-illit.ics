@@ -1086,6 +1086,74 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:chametz-eat-mga-modiin-illit-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T095900
+SUMMARY:סוף אכילת חמץ (מג"א\, מחושב) ‎9:59‎
+DESCRIPTION:מודיעין עילית\, ערב פסח\nזמן מחושב ל
+ פי שיטת המג"א. הוא אינו מופיע בלוח המאור\, 
+ ונגזר מזמני היום המחושב.\nייתכן הפרש של ד
+ קה או שתיים\, ולכן אין להמתין לרגע האחרון.
+  לשאלה לפי איזו שיטה לנהוג יש לפנות לרב.\n\
+ nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-mga-modiin-illit-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T111800
+SUMMARY:סוף ביעור חמץ (מג"א\, מחושב) ‎11:18‎
+DESCRIPTION:מודיעין עילית\, ערב פסח\nזמן מחושב ל
+ פי שיטת המג"א. הוא אינו מופיע בלוח המאור\, 
+ ונגזר מזמני היום המחושב.\nייתכן הפרש של ד
+ קה או שתיים\, ולכן אין להמתין לרגע האחרון.
+  לשאלה לפי איזו שיטה לנהוג יש לפנות לרב.\n\
+ nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-eat-gra-modiin-illit-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T102600
+SUMMARY:סוף אכילת חמץ (גר"א\, מחושב) ‎10:26‎
+DESCRIPTION:מודיעין עילית\, ערב פסח\nזמן מחושב ל
+ פי שיטת הגר"א. הוא אינו מופיע בלוח המאור\, 
+ ונגזר מזמני היום המחושב.\nייתכן הפרש של ד
+ קה או שתיים\, ולכן אין להמתין לרגע האחרון.
+  לשאלה לפי איזו שיטה לנהוג יש לפנות לרב.\n\
+ nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chametz-burn-gra-modiin-illit-20270421@maor-orhachaim.ics
+DTSTAMP:20261225T110131Z
+DTSTART;TZID=Asia/Jerusalem:20270421T113200
+SUMMARY:סוף ביעור חמץ (גר"א\, מחושב) ‎11:32‎
+DESCRIPTION:מודיעין עילית\, ערב פסח\nזמן מחושב ל
+ פי שיטת הגר"א. הוא אינו מופיע בלוח המאור\, 
+ ונגזר מזמני היום המחושב.\nייתכן הפרש של ד
+ קה או שתיים\, ולכן אין להמתין לרגע האחרון.
+  לשאלה לפי איזו שיטה לנהוג יש לפנות לרב.\n\
+ nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:candles-modiin-illit-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270421T184500
