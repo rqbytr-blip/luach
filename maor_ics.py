@@ -32,15 +32,12 @@ COMPUTED = json.loads((DATA / "computed.json").read_text("utf-8")) if (DATA / "c
 WEEKDAY = json.loads((DATA / "weekday.json").read_text("utf-8")) if (DATA / "weekday.json").exists() else {"start": "2026-12-20", "cities": {}}
 DISCLAIMER = ("הזמנים בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח המאור. הם חושבו בעזרת בינה מלאכותית, "
               "על בסיס הזמנים שבלוח המקורי, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.")
-# שבתות שבהן הכיתוב במקור חריג. הכותרת נשארת כבמקור; ההערה נוספת לתיאור בלבד.
-PARASHA_NOTES = {
-    "2027-05-22": "הכיתוב במקור מחליף את שם הפרשה. לפי רצף הפרשות זו שבת פרשת בהר.",
-    "2027-06-12": "הכיתוב במקור מחליף את שם הפרשה. התאריך הוא ז׳ בסיוון, ולפי רצף הפרשות בארץ ישראל זו שבת פרשת נשא.",
-    "2027-09-04": "הכיתוב במקור מחליף את שם הפרשה. לפי רצף הפרשות זו שבת פרשת שופטים.",
-    "2027-10-02": "לפי התאריך העברי בעמוד המקור, שבת זו היא א׳ בתשרי, ראש השנה עצמו.",
-    "2027-10-16": "לפי התאריך העברי בעמוד המקור, שבת זו היא ט״ו בתשרי, חג הסוכות עצמו.",
-    "2027-10-23": "לפי התאריך העברי בעמוד המקור, שבת זו היא כ״ב בתשרי, שמיני עצרת ושמחת תורה.",
-}
+# שבתות שבהן הלוח כותב כיתוב אחר במקום שם הפרשה. ביומן מופיע השם הנכון, והכיתוב המקורי נשמר בתיאור.
+PARASHA_FIX = {"2027-05-22": "פרשת בהר", "2027-06-12": "פרשת נשא", "2027-09-04": "פרשת שופטים"}
+# כמה דקות לפני השקיעה מדליקים נרות, לפי מנהג המקום. בכל עיר שאינה כאן: 20, כמו בלוח המאור.
+CANDLES = {"jerusalem": 40, "petah-tikva": 40, "beitar-illit": 40, "beit-shemesh": 40,
+           "haifa": 30, "nahariya": 30, "safed": 30, "tiberias": 30, "afula": 30,
+           "elad": 30, "modiin-illit": 30, "netivot": 30, "ofakim": 30, "bnei-brak": 22}
 
 
 def url_for(d, code, page=BASE):
@@ -407,8 +404,51 @@ FIXED = {
     (3, 5): ("erev-shavuot", "ערב שבועות"), (3, 6): ("shavuot", "שבועות"),
     (5, 15): ("tu-beav", "ט״ו באב"), (6, 29): ("erev-rosh-hashana", "ערב ראש השנה"),
 }
+YOMTOV = {(7, 1), (7, 2), (7, 10), (7, 15), (7, 22), (1, 15), (1, 21), (3, 6)}
+CHOL_HAMOED = {(7, i) for i in range(16, 22)} | {(1, i) for i in range(16, 21)}
 FASTS = {(7, 3): ("gedalia", "צום גדליה"), (10, 10): ("tevet", "צום עשרה בטבת"), (13, 13): ("esther", "תענית אסתר"),
          (4, 17): ("tamuz", "צום י״ז בתמוז"), (5, 9): ("av", "תשעה באב")}
+
+
+def yomtov(d, recs):
+    r = recs.get(d.isoformat())
+    return bool(r) and hebrew_day(r["hebrew"])[:2] in YOMTOV
+
+
+def holy(d, recs):
+    return d.weekday() == 5 or yomtov(d, recs)
+
+
+def tefillin_day(d, recs):
+    """אין זמן טלית ותפילין בשבת, ביום טוב ובחול המועד."""
+    return not holy(d, recs) and hebrew_day(recs[d.isoformat()]["hebrew"])[:2] not in CHOL_HAMOED
+
+
+def tefillin_note(d, recs):
+    av = lambda x: x.isoformat() in recs and hebrew_day(recs[x.isoformat()]["hebrew"])[:2] == (5, 9)
+    if (av(d) and d.weekday() != 5) or (d.weekday() == 6 and av(d - timedelta(1))):
+        return "\nתשעה באב: יש נוהגים להניח תפילין רק במנחה."
+    return ""
+
+
+def tzet_title(d, recs):
+    """צאת הכוכבים קודם לצאת השבת והחג, ולכן הכותרת מבהירה שהיום עוד לא יצא."""
+    t = "צאת הכוכבים"
+    if d.weekday() == 5:
+        return t + " (לפני צאת השבת)"
+    if yomtov(d, recs) and not holy(d + timedelta(1), recs):
+        kippur = hebrew_day(recs[d.isoformat()]["hebrew"])[:2] == (7, 10)
+        return t + (" (לפני צאת יום הכיפורים)" if kippur else " (לפני צאת החג)")
+    return t
+
+
+def parasha_title(d, r):
+    h = hebrew_day(r["hebrew"])[:2]
+    if h in YOMTOV:
+        return "שבת " + FIXED[h][1].replace(" א׳", "").replace(" ב׳", "")
+    if h in CHOL_HAMOED:
+        return "שבת חול המועד " + ("פסח" if h[0] == 1 else "סוכות")
+    return PARASHA_FIX.get(d.isoformat()) or " | ".join(r["parasha"])
 
 
 def holidays(d, recs, key):
@@ -420,6 +460,8 @@ def holidays(d, recs, key):
         slug, title = FIXED[month, day]
         if key == "jerusalem" and slug == "shushan-purim":
             title = "שושן פורים (פורים בירושלים)"
+        if key == "jerusalem" and slug == "purim":
+            title = "פורים בשאר הערים (בירושלים מחר)"
         out.append((slug, title))
     if day == 30 or (day == 1 and month != 7):
         # ביום ל׳ ראש החודש הוא של החודש הבא
@@ -444,13 +486,14 @@ def holidays(d, recs, key):
 
 
 def parasha_event(uid, d, r, u):
-    extra = PARASHA_NOTES.get(d.isoformat())
-    extra = f"\n\nהערת היומן (לא מהמקור): {extra}" if extra else ""
-    return event(uid, r["fetched"], allday(d), " | ".join(r["parasha"]), f"{r['hebrew']}{extra}\n\nמקור: {u}", u)
+    title, raw = parasha_title(d, r), " | ".join(r["parasha"])
+    extra = f"\n\nהכיתוב בלוח לשבת זו: {raw}. השם בכותרת נקבע לפי התאריך העברי ורצף הפרשות." if title != raw else ""
+    return event(uid, r["fetched"], allday(d), title, f"{r['hebrew']}{extra}\n\nמקור: {u}", u)
 
 
-def special_days(key, name, d, r, sh, recs, point, stamp, u, issues):
-    """חגים, צומות, הדלקת נרות וצאת השבת או החג ליום אחד. recs הן רשומות הלוח שמהן נלקחים התאריך העברי ומבנה השבתות."""
+def special_days(key, name, d, r, sh, recs, point, stamp, u, issues, leave):
+    """חגים, צומות, הדלקת נרות וצאת השבת או החג ליום אחד. recs הן רשומות הלוח שמהן נלקחים התאריך העברי ומבנה השבתות.
+    leave(יום, תווית) מחזירה שעת יציאה מחושבת, לימים שבהם הלוח לא מפרסם אותה."""
     shabbat = []
     days_off, fast = holidays(d, recs, key)
     src = f"{name}, {r['hebrew']}\nנקבע לפי התאריך העברי שבלוח."
@@ -472,21 +515,47 @@ def special_days(key, name, d, r, sh, recs, point, stamp, u, issues):
                   f"{name}\nהצום מתחיל בעלות השחר, לפי הזמן {by}.")
         point(shabbat, f"fast-end-{slug}", d, dict(r["daily"])["צאת הכוכבים"], f"סוף {title}",
               f"{name}\nהוצב לפי זמן צאת הכוכבים {by}. הלוח עצמו לא מפרסם שעת סיום לצום.")
-    # בלוק זמני השבת/חג מסתיים ביום ההדלקה: יום שישי, או ערב חג באמצע השבוע
-    tomorrow = recs.get((d + timedelta(1)).isoformat())
-    friday = d.weekday() == 4
-    if friday or (tomorrow and tomorrow["shabbat"] != r["shabbat"]):
+    tomorrow, after = recs.get((d + timedelta(1)).isoformat()), d + timedelta(2)
+    friday, chag = d.weekday() == 4, yomtov(d, recs)
+    made = "\nהשעה אינה מופיעה בלוח. היא חושבה לפי השקיעה של אותו יום ולפי ההפרש הנהוג בלוח."
+    ember = "\nמדליקים רק אחרי השעה הזו, ומאש שדלקה מלפני החג."
+    if friday or (not holy(d, recs) and yomtov(d + timedelta(1), recs)):
         if "הדלקת נרות" not in sh:
             issues.append(f"{d} {name}: אין הדלקת נרות"); return shabbat
-        head = tomorrow["parasha"][0] if friday and tomorrow and tomorrow["parasha"] else r["hebrew"]
-        point(shabbat, "candles", d, sh["הדלקת נרות"], "כניסת שבת" if friday else "הדלקת נרות",
-              f"{name}, {head}\nהדלקת נרות: {sh['הדלקת נרות']}")
+        head = parasha_title(d + timedelta(1), tomorrow) if friday and tomorrow else r["hebrew"]
+        before, (h, m, _) = CANDLES.get(key, 20), clock(sh["הדלקת נרות"])
+        m += h * 60 - (before - 20)
+        note = f"\nלפי מנהג המקום, {before} דקות לפני השקיעה."
+        if before != 20 and key in CITIES:
+            note += f" בלוח המאור מופיע {LRM}{sh['הדלקת נרות']}{LRM}, 20 דקות לפני השקיעה."
+        title = "כניסת שבת" if friday else "הדלקת נרות"
+        if tomorrow and hebrew_day(tomorrow["hebrew"])[:2] == (7, 10):
+            title = "כניסת שבת ויום הכיפורים" if friday else "הדלקת נרות וכניסת יום הכיפורים"
+        if friday and chag:
+            title += " (מאש קיימת)"
+            note += "\nהיום יום טוב, ולכן מדליקים רק מאש שדלקה מלפני החג."
+        point(shabbat, "candles", d, f"{m // 60}:{m % 60:02}", title, f"{name}, {head}{note}")
+        go_on = yomtov(after, recs)  # אחרי היום הקדוש הזה מתחיל מיד יום טוב נוסף
         for label, slug in (("צאת שבת", "motzei"), ('צאת ר"ת', "motzei-rt")):
-            if label in sh:
+            if label in sh and (friday or not holy(after, recs)):
                 title = label if friday or slug != "motzei" else "צאת החג"
-                if title == "צאת החג" and hebrew_day(tomorrow["hebrew"])[:2] == (7, 10):
+                if slug == "motzei" and tomorrow and hebrew_day(tomorrow["hebrew"])[:2] == (7, 10):
                     title = "צאת יום הכיפורים"
-                point(shabbat, slug, d + timedelta(1), sh[label], title, f"{name}, {head}\n{label}: {sh[label]}")
+                note = ""
+                if go_on:
+                    title, note = ("צאת שבת והדלקת נרות החג", ember) if slug == "motzei" else (label + " (החג נמשך)", "")
+                point(shabbat, slug, d + timedelta(1), sh[label], title, f"{name}, {head}\n{label}: {sh[label]}{note}")
+    if chag and d.weekday() != 5 and yomtov(d + timedelta(1), recs) and d.weekday() != 4:
+        t = leave(d, "צאת שבת")
+        if t:
+            point(shabbat, "candles2", d, t, "הדלקת נרות החג (מאש קיימת)", f"{name}, {r['hebrew']}{ember}{made}")
+    if chag and holy(d - timedelta(1), recs) and not holy(d + timedelta(1), recs):
+        for label, slug, title in (("צאת שבת", "motzei2", "צאת החג"), ('צאת ר"ת', "motzei-rt2", 'צאת ר"ת')):
+            t = leave(d, label)
+            if t:
+                point(shabbat, slug, d, t, title, f"{name}, {r['hebrew']}{made}")
+            else:
+                issues.append(f"{d} {name}: אין {title}")
     return shabbat
 
 
@@ -515,6 +584,12 @@ def build_computed(key, city, base, issues):
 
         for label in ORDER:
             slug, title, extra = SLUGS[label], label, ""
+            if label == TALLIT:
+                if not tefillin_day(d, base):
+                    continue
+                extra = tefillin_note(d, base)
+            if slug == "tzet":
+                title = tzet_title(d, base)
             if label == CHATZOT:
                 title = "חצות היום"
             if slug == "netz":
@@ -522,7 +597,7 @@ def build_computed(key, city, base, issues):
                 if city["flat_sunrise"]:
                     title, extra = "הנץ החמה (מישורי)", "\nחושב לאופק פתוח, בלי ההרים שממזרח. הזריחה הנראית בעיר מאוחרת יותר."
             if slug in ("shkia", "tzet", "plag") and city["flat_sunset"]:
-                extra = "\nחושב לאופק פתוח, בלי ההרים שממערב. בפועל השמש נעלמת מאחוריהם מוקדם יותר."
+                extra += "\nחושב לאופק פתוח, בלי ההרים שממערב. בפועל השמש נעלמת מאחוריהם מוקדם יותר."
             point(evs, slug, d, text(slug, d), title, f"{name}, {r['hebrew']}{extra}")
         a = table(book, key, "chatzot", d)
         nxt = table(book, key, "chatzot", d + timedelta(1))
@@ -539,7 +614,8 @@ def build_computed(key, city, base, issues):
             recs[eve["date"]] = dict(eve, daily=[["שקיעה", text("shkia", d - timedelta(1))]])
         slugs = {"הדלקת נרות": ("candles", 0), "צאת שבת": ("motzei", 1), 'צאת ר"ת': ("motzei-rt", 1)}
         sh = {x: text(slugs[x][0], d + timedelta(slugs[x][1])) for x, _ in r["shabbat"]}
-        shabbat += special_days(key, name, d, mine, sh, recs, point, stamp, SITE, issues)
+        shabbat += special_days(key, name, d, mine, sh, recs, point, stamp, SITE, issues,
+                                lambda on, x: text(slugs[x][0], on))
     write(f"or-hachaim-{key}.ics", f"זמני היום – {name} (מחושב)", evs, True, "#2F78B7")
     write(f"shabbat-{key}.ics", f"שבת וחגים – {name} (מחושב)", shabbat, True, "#CDAA3F")
 
@@ -561,13 +637,17 @@ def build(days):
                                  f"{title} {LRM}{text}{LRM}", desc, url))
 
             for label, text in r["daily"]:
-                point(evs, SLUGS[label], d, text, label,
+                point(evs, SLUGS[label], d, text, tzet_title(d, data[key]) if label == "צאת הכוכבים" else label,
                       f"{name}, {r['hebrew']}")
             for label, (value, text, page) in days_values.get(d, {}).items():
+                if label == TALLIT and not tefillin_day(d, data[key]):
+                    continue
                 sun0 = d - timedelta((d.weekday() + 1) % 7)
                 note = (f"\nבלוח מופיע טווח לכל השבוע ({sun0:%-d.%-m} עד {sun0 + timedelta(6):%-d.%-m}): {LRM}{text}{LRM}"
                         + ("\nהדקה ליום זה היא הדקה שבלוח." if d.weekday() in (5, 6) else
                            "\nהדקה ליום זה אינה מופיעה בלוח. היא חושבה בעזרת בינה מלאכותית, בתוך הטווח שבלוח, וייתכן הפרש של דקה."))
+                if label == TALLIT:
+                    note += tefillin_note(d, data[key])
                 if utc_offset(d) != utc_offset(sun0):
                     note += "\nהטווח בלוח נקוב בשעון שלפני מעבר השעון באותו שבוע. האירוע לפי השעון שנוהג ביום זה."
                 link = url_for(page, code, TALLIT_PAGE) if label == TALLIT else url_for(page, code)
@@ -585,9 +665,21 @@ def build(days):
                     put("chatzot-layla", "חצות הלילה", (value + nxt) / 2 + 720,
                         f"{name}, הלילה שבין {d:%-d.%-m} ל-{d + timedelta(1):%-d.%-m}"
                         "\nהזמן אינו מופיע בלוח. הוא חושב כאמצע בין חצות היום של שני הימים, וייתכן הפרש של דקה.")
+            def leave(on, label):
+                """השקיעה של היום ועוד ההפרש שבין השקיעה ליציאה בשבת הקודמת."""
+                for i in range(1, 9):
+                    eve, sat = data[key].get((on - timedelta(i + 1)).isoformat()), data[key].get((on - timedelta(i)).isoformat())
+                    if eve and sat and (on - timedelta(i)).weekday() == 5 and label in dict(eve["shabbat"]):
+                        def t(x):
+                            h, m, sec = clock(dict(x["daily"])["שקיעה"])
+                            return h * 60 + m + sec / 60
+                        v = t(data[key][on.isoformat()]) + minutes(dict(eve["shabbat"])[label]) - t(sat)
+                        v = -floor(-v)
+                        return f"{v // 60}:{v % 60:02}"
+
             if d.weekday() == 5 and r["parasha"]:
                 shabbat.append(parasha_event(f"parasha-{day}", d, r, u))
-            shabbat += special_days(key, name, d, r, dict(r["shabbat"]), data[key], point, stamp, u, issues)
+            shabbat += special_days(key, name, d, r, dict(r["shabbat"]), data[key], point, stamp, u, issues, leave)
         write(f"or-hachaim-{key}.ics", f"זמני היום – {name}", evs, True, "#2F78B7")
         write(f"shabbat-{key}.ics", f"שבת וחגים – {name}", shabbat, True, "#CDAA3F")
         issues += [f"{d} {name}: חסר יום" for d in days if d.isoformat() not in data[key]]
