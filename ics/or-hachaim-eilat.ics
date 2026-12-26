@@ -216,19 +216,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:אילת\, ט״ז בְּטֵבֵת תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T064900
@@ -355,7 +342,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T170300
-SUMMARY:צאת הכוכבים ‎17:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:03‎
 DESCRIPTION:אילת\, ט״ז בְּטֵבֵת תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -1455,19 +1442,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;TZID=Asia/Jerusalem:20270102T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
-DESCRIPTION:אילת\, כ״ג בְּטֵבֵת תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T065100
@@ -1594,7 +1568,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T170800
-SUMMARY:צאת הכוכבים ‎17:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:08‎
 DESCRIPTION:אילת\, כ״ג בְּטֵבֵת תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -2694,19 +2668,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;TZID=Asia/Jerusalem:20270109T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
-DESCRIPTION:אילת\, א׳ בִּשְׁבָט תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T065100
@@ -2833,7 +2794,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T171300
-SUMMARY:צאת הכוכבים ‎17:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:13‎
 DESCRIPTION:אילת\, א׳ בִּשְׁבָט תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -3933,19 +3894,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105627Z
-DTSTART;TZID=Asia/Jerusalem:20270116T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
-DESCRIPTION:אילת\, ח׳ בִּשְׁבָט תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T065200
@@ -4072,7 +4020,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T171900
-SUMMARY:צאת הכוכבים ‎17:19‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:19‎
 DESCRIPTION:אילת\, ח׳ בִּשְׁבָט תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -5172,19 +5120,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105643Z
-DTSTART;TZID=Asia/Jerusalem:20270123T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:אילת\, ט״ו בִּשְׁבָט תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T065200
@@ -5311,7 +5246,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T172500
-SUMMARY:צאת הכוכבים ‎17:25‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:25‎
 DESCRIPTION:אילת\, ט״ו בִּשְׁבָט תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -6411,19 +6346,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105716Z
-DTSTART;TZID=Asia/Jerusalem:20270130T053000
-SUMMARY:זמן טלית ותפילין ‎5:30‎
-DESCRIPTION:אילת\, כ״ב בִּשְׁבָט תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T064900
@@ -6550,7 +6472,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T173100
-SUMMARY:צאת הכוכבים ‎17:31‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:31‎
 DESCRIPTION:אילת\, כ״ב בִּשְׁבָט תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -7650,19 +7572,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270206T052500
-SUMMARY:זמן טלית ותפילין ‎5:25‎
-DESCRIPTION:אילת\, כ״ט בִּשְׁבָט תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T064400
@@ -7789,7 +7698,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T173700
-SUMMARY:צאת הכוכבים ‎17:37‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:37‎
 DESCRIPTION:אילת\, כ״ט בִּשְׁבָט תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -8889,19 +8798,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105748Z
-DTSTART;TZID=Asia/Jerusalem:20270213T051900
-SUMMARY:זמן טלית ותפילין ‎5:19‎
-DESCRIPTION:אילת\, ו׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T063700
@@ -9028,7 +8924,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T174300
-SUMMARY:צאת הכוכבים ‎17:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:43‎
 DESCRIPTION:אילת\, ו׳ בַּאֲדָר א׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -10130,19 +10026,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105811Z
-DTSTART;TZID=Asia/Jerusalem:20270220T051100
-SUMMARY:זמן טלית ותפילין ‎5:11‎
-DESCRIPTION:אילת\, י״ג בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T063200
@@ -10270,7 +10153,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T174800
-SUMMARY:צאת הכוכבים ‎17:48‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:48‎
 DESCRIPTION:אילת\, י״ג בַּאֲדָר א׳ תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -11376,19 +11259,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105833Z
-DTSTART;TZID=Asia/Jerusalem:20270227T050300
-SUMMARY:זמן טלית ותפילין ‎5:03‎
-DESCRIPTION:אילת\, כ׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T062600
@@ -11515,7 +11385,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T175300
-SUMMARY:צאת הכוכבים ‎17:53‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:53‎
 DESCRIPTION:אילת\, כ׳ בַּאֲדָר א׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -12621,19 +12491,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105852Z
-DTSTART;TZID=Asia/Jerusalem:20270306T045500
-SUMMARY:זמן טלית ותפילין ‎4:55‎
-DESCRIPTION:אילת\, כ״ז בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T061600
@@ -12761,7 +12618,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T175800
-SUMMARY:צאת הכוכבים ‎17:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:58‎
 DESCRIPTION:אילת\, כ״ז בַּאֲדָר א׳ תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -13863,19 +13720,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105913Z
-DTSTART;TZID=Asia/Jerusalem:20270313T044600
-SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:אילת\, ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T060300
@@ -14002,7 +13846,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T180300
-SUMMARY:צאת הכוכבים ‎18:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:03‎
 DESCRIPTION:אילת\, ד׳ בַּאֲדָר ב׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -15102,19 +14946,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105933Z
-DTSTART;TZID=Asia/Jerusalem:20270320T043600
-SUMMARY:זמן טלית ותפילין ‎4:36‎
-DESCRIPTION:אילת\, י״א בַּאֲדָר ב׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T055300
@@ -15242,7 +15073,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T180800
-SUMMARY:צאת הכוכבים ‎18:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:08‎
 DESCRIPTION:אילת\, י״א בַּאֲדָר ב׳ תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -16348,19 +16179,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105954Z
-DTSTART;TZID=Asia/Jerusalem:20270327T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:אילת\, י״ח בַּאֲדָר ב׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T064600
@@ -16488,7 +16306,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T191200
-SUMMARY:צאת הכוכבים ‎19:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:12‎
 DESCRIPTION:אילת\, י״ח בַּאֲדָר ב׳ תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -17593,19 +17411,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110022Z
-DTSTART;TZID=Asia/Jerusalem:20270403T051700
-SUMMARY:זמן טלית ותפילין ‎5:17‎
-DESCRIPTION:אילת\, כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T064000
@@ -17733,7 +17538,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T191600
-SUMMARY:צאת הכוכבים ‎19:16‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:16‎
 DESCRIPTION:אילת\, כ״ה בַּאֲדָר ב׳ תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -18837,19 +18642,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110048Z
-DTSTART;TZID=Asia/Jerusalem:20270410T050800
-SUMMARY:זמן טלית ותפילין ‎5:08‎
-DESCRIPTION:אילת\, ג׳ בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T063500
@@ -18976,7 +18768,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T192100
-SUMMARY:צאת הכוכבים ‎19:21‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:21‎
 DESCRIPTION:אילת\, ג׳ בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -20076,19 +19868,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110120Z
-DTSTART;TZID=Asia/Jerusalem:20270417T045900
-SUMMARY:זמן טלית ותפילין ‎4:59‎
-DESCRIPTION:אילת\, י׳ בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T063000
@@ -20215,7 +19994,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T192500
-SUMMARY:צאת הכוכבים ‎19:25‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:25‎
 DESCRIPTION:אילת\, י׳ בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -20961,19 +20740,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270422@maor-orhachaim.ics
-DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270422T045300
-SUMMARY:זמן טלית ותפילין ‎4:53‎
-DESCRIPTION:אילת\, ט״ו בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T062500
@@ -21100,7 +20866,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T192800
-SUMMARY:צאת הכוכבים ‎19:28‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:28‎
 DESCRIPTION:אילת\, ט״ו בְּנִיסָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -21129,19 +20895,6 @@ UID:alot-eilat-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;TZID=Asia/Jerusalem:20270423T044500
 SUMMARY:עלות השחר ‎4:45‎
-DESCRIPTION:אילת\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270423T045200
-SUMMARY:זמן טלית ותפילין ‎4:52‎
 DESCRIPTION:אילת\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -21315,19 +21068,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270424T045100
-SUMMARY:זמן טלית ותפילין ‎4:51‎
-DESCRIPTION:אילת\, י״ז בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T062100
@@ -21454,7 +21194,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T193000
-SUMMARY:צאת הכוכבים ‎19:30‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:30‎
 DESCRIPTION:אילת\, י״ז בְּנִיסָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -21483,19 +21223,6 @@ UID:alot-eilat-20270425@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270425T044200
 SUMMARY:עלות השחר ‎4:42‎
-DESCRIPTION:אילת\, י״ח בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20270425@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270425T045000
-SUMMARY:זמן טלית ותפילין ‎4:50‎
 DESCRIPTION:אילת\, י״ח בְּנִיסָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -21669,19 +21396,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270426@maor-orhachaim.ics
-DTSTAMP:20261225T110143Z
-DTSTART;TZID=Asia/Jerusalem:20270426T044900
-SUMMARY:זמן טלית ותפילין ‎4:49‎
-DESCRIPTION:אילת\, י״ט בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270426@maor-orhachaim.ics
 DTSTAMP:20261225T110143Z
 DTSTART;TZID=Asia/Jerusalem:20270426T061800
@@ -21837,19 +21551,6 @@ UID:alot-eilat-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T044000
 SUMMARY:עלות השחר ‎4:40‎
-DESCRIPTION:אילת\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T044800
-SUMMARY:זמן טלית ותפילין ‎4:48‎
 DESCRIPTION:אילת\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים 
  בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
   המאור. הם חושבו בעזרת בינה מלאכותית\, על 
@@ -22023,19 +21724,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270428@maor-orhachaim.ics
-DTSTAMP:20261225T110147Z
-DTSTART;TZID=Asia/Jerusalem:20270428T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:אילת\, כ״א בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T061500
@@ -22162,7 +21850,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T193200
-SUMMARY:צאת הכוכבים ‎19:32‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:32‎
 DESCRIPTION:אילת\, כ״א בְּנִיסָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -22554,19 +22242,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110157Z
-DTSTART;TZID=Asia/Jerusalem:20270501T044300
-SUMMARY:זמן טלית ותפילין ‎4:43‎
-DESCRIPTION:אילת\, כ״ד בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T061000
@@ -22693,7 +22368,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T193400
-SUMMARY:צאת הכוכבים ‎19:34‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:34‎
 DESCRIPTION:אילת\, כ״ד בְּנִיסָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -23793,19 +23468,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110229Z
-DTSTART;TZID=Asia/Jerusalem:20270508T043700
-SUMMARY:זמן טלית ותפילין ‎4:37‎
-DESCRIPTION:אילת\, א׳ בְּאִיָיר תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T060300
@@ -23932,7 +23594,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T193900
-SUMMARY:צאת הכוכבים ‎19:39‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:39‎
 DESCRIPTION:אילת\, א׳ בְּאִיָיר תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -25032,19 +24694,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110244Z
-DTSTART;TZID=Asia/Jerusalem:20270515T043100
-SUMMARY:זמן טלית ותפילין ‎4:31‎
-DESCRIPTION:אילת\, ח׳ בְּאִיָיר תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T055800
@@ -25171,7 +24820,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T194400
-SUMMARY:צאת הכוכבים ‎19:44‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:44‎
 DESCRIPTION:אילת\, ח׳ בְּאִיָיר תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -26271,19 +25920,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110302Z
-DTSTART;TZID=Asia/Jerusalem:20270522T042700
-SUMMARY:זמן טלית ותפילין ‎4:27‎
-DESCRIPTION:אילת\, ט״ו בְּאִיָיר תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T055800
@@ -26410,7 +26046,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T194800
-SUMMARY:צאת הכוכבים ‎19:48‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:48‎
 DESCRIPTION:אילת\, ט״ו בְּאִיָיר תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -27510,19 +27146,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:אילת\, כ״ב בְּאִיָיר תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T055500
@@ -27649,7 +27272,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T195200
-SUMMARY:צאת הכוכבים ‎19:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:52‎
 DESCRIPTION:אילת\, כ״ב בְּאִיָיר תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -28749,19 +28372,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110339Z
-DTSTART;TZID=Asia/Jerusalem:20270605T042100
-SUMMARY:זמן טלית ותפילין ‎4:21‎
-DESCRIPTION:אילת\, כ״ט בְּאִיָיר תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T055500
@@ -28888,7 +28498,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T195600
-SUMMARY:צאת הכוכבים ‎19:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:56‎
 DESCRIPTION:אילת\, כ״ט בְּאִיָיר תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -29811,19 +29421,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T042100
-SUMMARY:זמן טלית ותפילין ‎4:21‎
-DESCRIPTION:אילת\, ו׳ בְּסִיוָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
 DTSTART;TZID=Asia/Jerusalem:20270611T055400
@@ -29988,19 +29585,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110357Z
-DTSTART;TZID=Asia/Jerusalem:20270612T042100
-SUMMARY:זמן טלית ותפילין ‎4:21‎
-DESCRIPTION:אילת\, ז׳ בְּסִיוָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T055400
@@ -30127,7 +29711,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T195900
-SUMMARY:צאת הכוכבים ‎19:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:59‎
 DESCRIPTION:אילת\, ז׳ בְּסִיוָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -31227,19 +30811,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T042100
-SUMMARY:זמן טלית ותפילין ‎4:21‎
-DESCRIPTION:אילת\, י״ד בְּסִיוָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T055500
@@ -31366,7 +30937,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T200100
-SUMMARY:צאת הכוכבים ‎20:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:01‎
 DESCRIPTION:אילת\, י״ד בְּסִיוָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -32466,19 +32037,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110438Z
-DTSTART;TZID=Asia/Jerusalem:20270626T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:אילת\, כ״א בְּסִיוָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T055700
@@ -32605,7 +32163,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T200300
-SUMMARY:צאת הכוכבים ‎20:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:03‎
 DESCRIPTION:אילת\, כ״א בְּסִיוָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -33705,19 +33263,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110452Z
-DTSTART;TZID=Asia/Jerusalem:20270703T042600
-SUMMARY:זמן טלית ותפילין ‎4:26‎
-DESCRIPTION:אילת\, כ״ח בְּסִיוָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T055900
@@ -33844,7 +33389,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T200300
-SUMMARY:צאת הכוכבים ‎20:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:03‎
 DESCRIPTION:אילת\, כ״ח בְּסִיוָן תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -34944,19 +34489,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T042900
-SUMMARY:זמן טלית ותפילין ‎4:29‎
-DESCRIPTION:אילת\, ה׳ בְּתַמּוּז תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T060200
@@ -35083,7 +34615,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T200200
-SUMMARY:צאת הכוכבים ‎20:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:02‎
 DESCRIPTION:אילת\, ה׳ בְּתַמּוּז תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -36184,19 +35716,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110538Z
-DTSTART;TZID=Asia/Jerusalem:20270717T043300
-SUMMARY:זמן טלית ותפילין ‎4:33‎
-DESCRIPTION:אילת\, י״ב בְּתַמּוּז תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T060500
@@ -36324,7 +35843,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T195900
-SUMMARY:צאת הכוכבים ‎19:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:59‎
 DESCRIPTION:אילת\, י״ב בְּתַמּוּז תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -37430,19 +36949,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110558Z
-DTSTART;TZID=Asia/Jerusalem:20270724T043800
-SUMMARY:זמן טלית ותפילין ‎4:38‎
-DESCRIPTION:אילת\, י״ט בְּתַמּוּז תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T060900
@@ -37570,7 +37076,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T195600
-SUMMARY:צאת הכוכבים ‎19:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:56‎
 DESCRIPTION:אילת\, י״ט בְּתַמּוּז תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -38675,19 +38181,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110631Z
-DTSTART;TZID=Asia/Jerusalem:20270731T044300
-SUMMARY:זמן טלית ותפילין ‎4:43‎
-DESCRIPTION:אילת\, כ״ו בְּתַמּוּז תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T061100
@@ -38815,7 +38308,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T195200
-SUMMARY:צאת הכוכבים ‎19:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:52‎
 DESCRIPTION:אילת\, כ״ו בְּתַמּוּז תשפ״ז\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -39918,19 +39411,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110657Z
-DTSTART;TZID=Asia/Jerusalem:20270807T044800
-SUMMARY:זמן טלית ותפילין ‎4:48‎
-DESCRIPTION:אילת\, ד׳ בְּאָב תשפ״ז\n\nהזמנים בעי
- ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
- אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
- ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
- מעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T061400
@@ -40057,7 +39537,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T194600
-SUMMARY:צאת הכוכבים ‎19:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:46‎
 DESCRIPTION:אילת\, ד׳ בְּאָב תשפ״ז\nחושב לאופק פ
  תוח\, בלי ההרים שממערב. בפועל השמש נעלמת מ
  אחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינם
@@ -40807,11 +40287,12 @@ UID:tallit-eilat-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
 DTSTART;TZID=Asia/Jerusalem:20270812T045100
 SUMMARY:זמן טלית ותפילין ‎4:51‎
-DESCRIPTION:אילת\, ט׳ בְּאָב תשפ״ז\n\nהזמנים בעי
- ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
- אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
- ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
- מעשה יש להתייעץ עם רב.
+DESCRIPTION:אילת\, ט׳ בְּאָב תשפ״ז\nתשעה באב: יש 
+ נוהגים להניח תפילין רק במנחה.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -41157,19 +40638,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T045300
-SUMMARY:זמן טלית ותפילין ‎4:53‎
-DESCRIPTION:אילת\, י״א בְּאָב תשפ״ז\n\nהזמנים בע
- יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
- מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
- יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
- למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T062000
@@ -41296,7 +40764,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T194000
-SUMMARY:צאת הכוכבים ‎19:40‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:40‎
 DESCRIPTION:אילת\, י״א בְּאָב תשפ״ז\nחושב לאופק 
  פתוח\, בלי ההרים שממערב. בפועל השמש נעלמת 
  מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינ
@@ -42396,19 +41864,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110738Z
-DTSTART;TZID=Asia/Jerusalem:20270821T045800
-SUMMARY:זמן טלית ותפילין ‎4:58‎
-DESCRIPTION:אילת\, י״ח בְּאָב תשפ״ז\n\nהזמנים בע
- יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
- מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
- יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
- למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T062900
@@ -42535,7 +41990,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T193200
-SUMMARY:צאת הכוכבים ‎19:32‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:32‎
 DESCRIPTION:אילת\, י״ח בְּאָב תשפ״ז\nחושב לאופק 
  פתוח\, בלי ההרים שממערב. בפועל השמש נעלמת 
  מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינ
@@ -43635,19 +43090,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110756Z
-DTSTART;TZID=Asia/Jerusalem:20270828T050300
-SUMMARY:זמן טלית ותפילין ‎5:03‎
-DESCRIPTION:אילת\, כ״ה בְּאָב תשפ״ז\n\nהזמנים בע
- יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
- מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
- יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
- למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T063300
@@ -43774,7 +43216,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T192400
-SUMMARY:צאת הכוכבים ‎19:24‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:24‎
 DESCRIPTION:אילת\, כ״ה בְּאָב תשפ״ז\nחושב לאופק 
  פתוח\, בלי ההרים שממערב. בפועל השמש נעלמת 
  מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינ
@@ -44874,19 +44316,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110818Z
-DTSTART;TZID=Asia/Jerusalem:20270904T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:אילת\, ב׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T063400
@@ -45013,7 +44442,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T191600
-SUMMARY:צאת הכוכבים ‎19:16‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:16‎
 DESCRIPTION:אילת\, ב׳ בֶּאֱלוּל תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -46113,19 +45542,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110858Z
-DTSTART;TZID=Asia/Jerusalem:20270911T051200
-SUMMARY:זמן טלית ותפילין ‎5:12‎
-DESCRIPTION:אילת\, ט׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T063400
@@ -46252,7 +45668,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T190700
-SUMMARY:צאת הכוכבים ‎19:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:07‎
 DESCRIPTION:אילת\, ט׳ בֶּאֱלוּל תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -47352,19 +46768,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110939Z
-DTSTART;TZID=Asia/Jerusalem:20270918T051700
-SUMMARY:זמן טלית ותפילין ‎5:17‎
-DESCRIPTION:אילת\, ט״ז בֶּאֱלוּל תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T063400
@@ -47491,7 +46894,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T185900
-SUMMARY:צאת הכוכבים ‎18:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:59‎
 DESCRIPTION:אילת\, ט״ז בֶּאֱלוּל תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -48591,19 +47994,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110954Z
-DTSTART;TZID=Asia/Jerusalem:20270925T052200
-SUMMARY:זמן טלית ותפילין ‎5:22‎
-DESCRIPTION:אילת\, כ״ג בֶּאֱלוּל תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T063700
@@ -48730,7 +48120,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T185000
-SUMMARY:צאת הכוכבים ‎18:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:50‎
 DESCRIPTION:אילת\, כ״ג בֶּאֱלוּל תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -49830,19 +49220,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111012Z
-DTSTART;TZID=Asia/Jerusalem:20271002T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:אילת\, א׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T064300
@@ -49970,7 +49347,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T184100
-SUMMARY:צאת הכוכבים ‎18:41‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:41‎
 DESCRIPTION:אילת\, א׳ בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -49999,19 +49376,6 @@ UID:alot-eilat-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T052100
 SUMMARY:עלות השחר ‎5:21‎
-DESCRIPTION:אילת\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20271003@maor-orhachaim.ics
-DTSTAMP:20261225T111019Z
-DTSTART;TZID=Asia/Jerusalem:20271003T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
 DESCRIPTION:אילת\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -50148,7 +49512,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T184000
-SUMMARY:צאת הכוכבים ‎18:40‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎18:40‎
 DESCRIPTION:אילת\, ב׳ בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -51076,19 +50440,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T053200
-SUMMARY:זמן טלית ותפילין ‎5:32‎
-DESCRIPTION:אילת\, ח׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T065400
@@ -51216,7 +50567,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T183300
-SUMMARY:צאת הכוכבים ‎18:33‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:33‎
 DESCRIPTION:אילת\, ח׳ בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -51432,19 +50783,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271011@maor-orhachaim.ics
-DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T053300
-SUMMARY:זמן טלית ותפילין ‎5:33‎
-DESCRIPTION:אילת\, י׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T065600
@@ -51572,7 +50910,8 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T183000
-SUMMARY:צאת הכוכבים ‎18:30‎
+SUMMARY:צאת הכוכבים (לפני צאת יום הכיפורים) ‎
+ 18:30‎
 DESCRIPTION:אילת\, י׳ בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -52322,19 +51661,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111055Z
-DTSTART;TZID=Asia/Jerusalem:20271016T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
-DESCRIPTION:אילת\, ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T065900
@@ -52462,7 +51788,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T182500
-SUMMARY:צאת הכוכבים ‎18:25‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:25‎
 DESCRIPTION:אילת\, ט״ו בְּתִשְׁרֵי תשפ״ח\nחושב 
  לאופק פתוח\, בלי ההרים שממערב. בפועל השמש 
  נעלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר 
@@ -52491,19 +51817,6 @@ UID:alot-eilat-20271017@maor-orhachaim.ics
 DTSTAMP:20261225T111059Z
 DTSTART;TZID=Asia/Jerusalem:20271017T053100
 SUMMARY:עלות השחר ‎5:31‎
-DESCRIPTION:אילת\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20271017@maor-orhachaim.ics
-DTSTAMP:20261225T111059Z
-DTSTART;TZID=Asia/Jerusalem:20271017T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
 DESCRIPTION:אילת\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -52678,19 +51991,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271018@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271018T053900
-SUMMARY:זמן טלית ותפילין ‎5:39‎
-DESCRIPTION:אילת\, י״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271018@maor-orhachaim.ics
 DTSTAMP:20261225T111103Z
 DTSTART;TZID=Asia/Jerusalem:20271018T070000
@@ -52847,19 +52147,6 @@ UID:alot-eilat-20271019@maor-orhachaim.ics
 DTSTAMP:20261225T111104Z
 DTSTART;TZID=Asia/Jerusalem:20271019T053300
 SUMMARY:עלות השחר ‎5:33‎
-DESCRIPTION:אילת\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20271019@maor-orhachaim.ics
-DTSTAMP:20261225T111104Z
-DTSTART;TZID=Asia/Jerusalem:20271019T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
 DESCRIPTION:אילת\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -53034,19 +52321,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271020@maor-orhachaim.ics
-DTSTAMP:20261225T111106Z
-DTSTART;TZID=Asia/Jerusalem:20271020T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
-DESCRIPTION:אילת\, י״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271020@maor-orhachaim.ics
 DTSTAMP:20261225T111106Z
 DTSTART;TZID=Asia/Jerusalem:20271020T070100
@@ -53203,19 +52477,6 @@ UID:alot-eilat-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111107Z
 DTSTART;TZID=Asia/Jerusalem:20271021T053500
 SUMMARY:עלות השחר ‎5:35‎
-DESCRIPTION:אילת\, כ׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-eilat-20271021@maor-orhachaim.ics
-DTSTAMP:20261225T111107Z
-DTSTART;TZID=Asia/Jerusalem:20271021T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
 DESCRIPTION:אילת\, כ׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -53390,19 +52651,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271022T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:אילת\, כ״א בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
 DTSTART;TZID=Asia/Jerusalem:20271022T070200
@@ -53568,19 +52816,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111115Z
-DTSTART;TZID=Asia/Jerusalem:20271023T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:אילת\, כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T070200
@@ -53708,7 +52943,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T181700
-SUMMARY:צאת הכוכבים ‎18:17‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:17‎
 DESCRIPTION:אילת\, כ״ב בְּתִשְׁרֵי תשפ״ח\nחושב 
  לאופק פתוח\, בלי ההרים שממערב. בפועל השמש 
  נעלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר 
@@ -54814,19 +54049,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111137Z
-DTSTART;TZID=Asia/Jerusalem:20271030T054900
-SUMMARY:זמן טלית ותפילין ‎5:49‎
-DESCRIPTION:אילת\, כ״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T070700
@@ -54954,7 +54176,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T181100
-SUMMARY:צאת הכוכבים ‎18:11‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:11‎
 DESCRIPTION:אילת\, כ״ט בְּתִשְׁרֵי תשפ״ח\nחושב 
  לאופק פתוח\, בלי ההרים שממערב. בפועל השמש 
  נעלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר 
@@ -56060,19 +55282,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111153Z
-DTSTART;TZID=Asia/Jerusalem:20271106T045500
-SUMMARY:זמן טלית ותפילין ‎4:55‎
-DESCRIPTION:אילת\, ו׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T061400
@@ -56200,7 +55409,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T170500
-SUMMARY:צאת הכוכבים ‎17:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:05‎
 DESCRIPTION:אילת\, ו׳ בְּחֶשְׁוָן תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -57306,19 +56515,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T050100
-SUMMARY:זמן טלית ותפילין ‎5:01‎
-DESCRIPTION:אילת\, י״ג בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T062000
@@ -57446,7 +56642,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:אילת\, י״ג בְּחֶשְׁוָן תשפ״ח\nחושב 
  לאופק פתוח\, בלי ההרים שממערב. בפועל השמש 
  נעלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר 
@@ -58552,19 +57748,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111234Z
-DTSTART;TZID=Asia/Jerusalem:20271120T050800
-SUMMARY:זמן טלית ותפילין ‎5:08‎
-DESCRIPTION:אילת\, כ׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T062600
@@ -58692,7 +57875,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T165800
-SUMMARY:צאת הכוכבים ‎16:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:58‎
 DESCRIPTION:אילת\, כ׳ בְּחֶשְׁוָן תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -59798,19 +58981,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111258Z
-DTSTART;TZID=Asia/Jerusalem:20271127T051400
-SUMMARY:זמן טלית ותפילין ‎5:14‎
-DESCRIPTION:אילת\, כ״ז בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T063000
@@ -59938,7 +59108,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:אילת\, כ״ז בְּחֶשְׁוָן תשפ״ח\nחושב 
  לאופק פתוח\, בלי ההרים שממערב. בפועל השמש 
  נעלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר 
@@ -61041,19 +60211,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111311Z
-DTSTART;TZID=Asia/Jerusalem:20271204T052000
-SUMMARY:זמן טלית ותפילין ‎5:20‎
-DESCRIPTION:אילת\, ד׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T063500
@@ -61180,7 +60337,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T165500
-SUMMARY:צאת הכוכבים ‎16:55‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:55‎
 DESCRIPTION:אילת\, ד׳ בְּכִסְלֵו תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -62280,19 +61437,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111327Z
-DTSTART;TZID=Asia/Jerusalem:20271211T052600
-SUMMARY:זמן טלית ותפילין ‎5:26‎
-DESCRIPTION:אילת\, י״א בְּכִסְלֵו תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T064000
@@ -62420,7 +61564,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:אילת\, י״א בְּכִסְלֵו תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -63526,19 +62670,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111347Z
-DTSTART;TZID=Asia/Jerusalem:20271218T053000
-SUMMARY:זמן טלית ותפילין ‎5:30‎
-DESCRIPTION:אילת\, י״ח בְּכִסְלֵו תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T064500
@@ -63666,7 +62797,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T165900
-SUMMARY:צאת הכוכבים ‎16:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:59‎
 DESCRIPTION:אילת\, י״ח בְּכִסְלֵו תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -64771,19 +63902,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-eilat-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111400Z
-DTSTART;TZID=Asia/Jerusalem:20271225T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:אילת\, כ״ה בְּכִסְלֵו תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-eilat-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T064900
@@ -64911,7 +64029,7 @@ BEGIN:VEVENT
 UID:tzet-eilat-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T170200
-SUMMARY:צאת הכוכבים ‎17:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:02‎
 DESCRIPTION:אילת\, כ״ה בְּכִסְלֵו תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -64928,6 +64046,184 @@ DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T234000
 SUMMARY:חצות הלילה ‎23:40‎
 DESCRIPTION:אילת\, הלילה שבין 25.12 ל-26.12\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T052800
+SUMMARY:עלות השחר ‎5:28‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053400
+SUMMARY:זמן טלית ותפילין ‎5:34‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T064900
+SUMMARY:הנץ החמה ‎6:49‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\nהזריחה
+  הנראית המוקדמת בעיר\, מעל ההרים שממזרח\, 
+ בהתאמה ללוחות חי. בחלק מהשכונות היא מאוח
+ רת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרש
+ מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
+ ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
+ י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
+ .
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T083400
+SUMMARY:סו"ז ק"ש מג"א ‎8:34‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T090500
+SUMMARY:סו"ז ק"ש גר"א ‎9:05‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T095700
+SUMMARY:סוף זמן תפילה ‎9:57‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T114100
+SUMMARY:חצות היום ‎11:41‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T121100
+SUMMARY:מנחה גדולה ‎12:11‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T155800
+SUMMARY:פלג המנחה ‎15:58‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב ל
+ אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
+ עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
+ ו אינם הזמנים הרשמיים שפורסמו בלוח המאור
+ . הם חושבו בעזרת בינה מלאכותית\, על בסיס ה
+ זמנים שבלוח המקורי\, וייתכנו הבדלים. למעש
+ ה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T165000
+SUMMARY:שקיעה ‎16:50‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב ל
+ אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
+ עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
+ ו אינם הזמנים הרשמיים שפורסמו בלוח המאור
+ . הם חושבו בעזרת בינה מלאכותית\, על בסיס ה
+ זמנים שבלוח המקורי\, וייתכנו הבדלים. למעש
+ ה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T170300
+SUMMARY:צאת הכוכבים ‎17:03‎
+DESCRIPTION:אילת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב ל
+ אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
+ עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
+ ו אינם הזמנים הרשמיים שפורסמו בלוח המאור
+ . הם חושבו בעזרת בינה מלאכותית\, על בסיס ה
+ זמנים שבלוח המקורי\, וייתכנו הבדלים. למעש
+ ה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-eilat-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T234100
+SUMMARY:חצות הלילה ‎23:41‎
+DESCRIPTION:אילת\, הלילה שבין 26.12 ל-27.12\n\nהזמנים 
  בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
   המאור. הם חושבו בעזרת בינה מלאכותית\, על 
  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי

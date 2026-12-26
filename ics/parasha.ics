@@ -222,9 +222,12 @@ UID:parasha-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:שבת חול המועד פסח ב׳ (חוה״מ)
-DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:שבת חול המועד פסח
+DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת חול המועד פסח ב׳ (חוה״מ). השם 
+ בכותרת נקבע לפי התאריך העברי ורצף הפרשות
+ .\n\nמקור: https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year
+ =2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -270,12 +273,11 @@ UID:parasha-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:שבת פסח שני
-DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
- א מהמקור): הכיתוב במקור מחליף את שם הפרשה.
-  לפי רצף הפרשות זו שבת פרשת בהר.\n\nמקור: http
- s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-J
- erusalem
+SUMMARY:פרשת בהר
+DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת פסח שני. השם בכותרת נקבע לפי 
+ התאריך העברי ורצף הפרשות.\n\nמקור: https://maor.o
+ rhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -309,12 +311,11 @@ UID:parasha-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:שבת שבועות
-DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- התאריך הוא ז׳ בסיוון\, ולפי רצף הפרשות בא
- רץ ישראל זו שבת פרשת נשא.\n\nמקור: https://maor.orh
- achaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:פרשת נשא
+DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת שבועות. השם בכותרת נקבע לפי הת
+ אריך העברי ורצף הפרשות.\n\nמקור: https://maor.orhac
+ haim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -459,12 +460,12 @@ UID:parasha-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-SUMMARY:שבת ראש השנה למעשר בהמה
-DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- לפי רצף הפרשות זו שבת פרשת שופטים.\n\nמקור:
-  https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_city=
- IL-Jerusalem
+SUMMARY:פרשת שופטים
+DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת ראש השנה למעשר בהמה. השם בכותר
+ ת נקבע לפי התאריך העברי ורצף הפרשות.\n\nמק
+ ור: https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_
+ city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -510,12 +511,12 @@ UID:parasha-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
-SUMMARY:שבת ערב ראש השנה
-DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן (
- לא מהמקור): לפי התאריך העברי בעמוד המקור\,
-  שבת זו היא א׳ בתשרי\, ראש השנה עצמו.\n\nמקו
- ר: https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_c
- ity=IL-Jerusalem
+SUMMARY:שבת ראש השנה
+DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלוח
+  לשבת זו: שבת ערב ראש השנה. השם בכותרת נקב
+ ע לפי התאריך העברי ורצף הפרשות.\n\nמקור: http
+ s://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-J
+ erusalem
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -538,12 +539,12 @@ UID:parasha-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
-SUMMARY:שבת ערב סוכות
-DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא ט״ו בתשרי\, חג הסוכות עצמו.\n\n
- מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
- 7&cal_city=IL-Jerusalem
+SUMMARY:שבת סוכות
+DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת ערב סוכות. השם בכותרת נקבע 
+ לפי התאריך העברי ורצף הפרשות.\n\nמקור: https:/
+ /maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Jer
+ usalem
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -553,12 +554,12 @@ UID:parasha-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
-SUMMARY:שבת סוכות ז׳ (הושענא רבה)
-DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא כ״ב בתשרי\, שמיני עצרת ושמחת 
- תורה.\n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10
- &cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:שבת שמיני עצרת ושמחת תורה
+DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת סוכות ז׳ (הושענא רבה). השם ב
+ כותרת נקבע לפי התאריך העברי ורצף הפרשות.\
+ n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=
+ 2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT

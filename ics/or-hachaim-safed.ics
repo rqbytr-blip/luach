@@ -216,19 +216,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
-DESCRIPTION:צפת\, ט״ז בְּטֵבֵת תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T063600
@@ -355,7 +342,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:צפת\, ט״ז בְּטֵבֵת תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -1455,19 +1442,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;TZID=Asia/Jerusalem:20270102T053900
-SUMMARY:זמן טלית ותפילין ‎5:39‎
-DESCRIPTION:צפת\, כ״ג בְּטֵבֵת תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T063800
@@ -1594,7 +1568,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:צפת\, כ״ג בְּטֵבֵת תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -2694,19 +2668,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;TZID=Asia/Jerusalem:20270109T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
-DESCRIPTION:צפת\, א׳ בִּשְׁבָט תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T063900
@@ -2833,7 +2794,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T170600
-SUMMARY:צאת הכוכבים ‎17:06‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:06‎
 DESCRIPTION:צפת\, א׳ בִּשְׁבָט תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -3933,19 +3894,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105627Z
-DTSTART;TZID=Asia/Jerusalem:20270116T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
-DESCRIPTION:צפת\, ח׳ בִּשְׁבָט תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T063800
@@ -4072,7 +4020,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T171300
-SUMMARY:צאת הכוכבים ‎17:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:13‎
 DESCRIPTION:צפת\, ח׳ בִּשְׁבָט תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -5172,19 +5120,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105643Z
-DTSTART;TZID=Asia/Jerusalem:20270123T053500
-SUMMARY:זמן טלית ותפילין ‎5:35‎
-DESCRIPTION:צפת\, ט״ו בִּשְׁבָט תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T063600
@@ -5311,7 +5246,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T171900
-SUMMARY:צאת הכוכבים ‎17:19‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:19‎
 DESCRIPTION:צפת\, ט״ו בִּשְׁבָט תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -6411,19 +6346,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105716Z
-DTSTART;TZID=Asia/Jerusalem:20270130T053100
-SUMMARY:זמן טלית ותפילין ‎5:31‎
-DESCRIPTION:צפת\, כ״ב בִּשְׁבָט תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T063200
@@ -6550,7 +6472,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T172600
-SUMMARY:צאת הכוכבים ‎17:26‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:26‎
 DESCRIPTION:צפת\, כ״ב בִּשְׁבָט תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -7650,19 +7572,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270206T052500
-SUMMARY:זמן טלית ותפילין ‎5:25‎
-DESCRIPTION:צפת\, כ״ט בִּשְׁבָט תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T062700
@@ -7789,7 +7698,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T173300
-SUMMARY:צאת הכוכבים ‎17:33‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:33‎
 DESCRIPTION:צפת\, כ״ט בִּשְׁבָט תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -8889,19 +8798,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105748Z
-DTSTART;TZID=Asia/Jerusalem:20270213T051800
-SUMMARY:זמן טלית ותפילין ‎5:18‎
-DESCRIPTION:צפת\, ו׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T062100
@@ -9028,7 +8924,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T173900
-SUMMARY:צאת הכוכבים ‎17:39‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:39‎
 DESCRIPTION:צפת\, ו׳ בַּאֲדָר א׳ תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -10128,19 +10024,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105811Z
-DTSTART;TZID=Asia/Jerusalem:20270220T050900
-SUMMARY:זמן טלית ותפילין ‎5:09‎
-DESCRIPTION:צפת\, י״ג בַּאֲדָר א׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T061400
@@ -10267,7 +10150,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T174600
-SUMMARY:צאת הכוכבים ‎17:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:46‎
 DESCRIPTION:צפת\, י״ג בַּאֲדָר א׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -11367,19 +11250,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105833Z
-DTSTART;TZID=Asia/Jerusalem:20270227T050000
-SUMMARY:זמן טלית ותפילין ‎5:00‎
-DESCRIPTION:צפת\, כ׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T060700
@@ -11506,7 +11376,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T175200
-SUMMARY:צאת הכוכבים ‎17:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:52‎
 DESCRIPTION:צפת\, כ׳ בַּאֲדָר א׳ תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -12606,19 +12476,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105852Z
-DTSTART;TZID=Asia/Jerusalem:20270306T045100
-SUMMARY:זמן טלית ותפילין ‎4:51‎
-DESCRIPTION:צפת\, כ״ז בַּאֲדָר א׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T055900
@@ -12745,7 +12602,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T175800
-SUMMARY:צאת הכוכבים ‎17:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:58‎
 DESCRIPTION:צפת\, כ״ז בַּאֲדָר א׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -13845,19 +13702,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105913Z
-DTSTART;TZID=Asia/Jerusalem:20270313T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
-DESCRIPTION:צפת\, ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T055100
@@ -13984,7 +13828,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T180300
-SUMMARY:צאת הכוכבים ‎18:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:03‎
 DESCRIPTION:צפת\, ד׳ בַּאֲדָר ב׳ תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -15084,19 +14928,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105933Z
-DTSTART;TZID=Asia/Jerusalem:20270320T043000
-SUMMARY:זמן טלית ותפילין ‎4:30‎
-DESCRIPTION:צפת\, י״א בַּאֲדָר ב׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T054100
@@ -15223,7 +15054,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T180900
-SUMMARY:צאת הכוכבים ‎18:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:09‎
 DESCRIPTION:צפת\, י״א בַּאֲדָר ב׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -16323,19 +16154,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105954Z
-DTSTART;TZID=Asia/Jerusalem:20270327T052000
-SUMMARY:זמן טלית ותפילין ‎5:20‎
-DESCRIPTION:צפת\, י״ח בַּאֲדָר ב׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T063300
@@ -16462,7 +16280,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T191400
-SUMMARY:צאת הכוכבים ‎19:14‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:14‎
 DESCRIPTION:צפת\, י״ח בַּאֲדָר ב׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -17562,19 +17380,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110022Z
-DTSTART;TZID=Asia/Jerusalem:20270403T050900
-SUMMARY:זמן טלית ותפילין ‎5:09‎
-DESCRIPTION:צפת\, כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T062400
@@ -17701,7 +17506,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T191900
-SUMMARY:צאת הכוכבים ‎19:19‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:19‎
 DESCRIPTION:צפת\, כ״ה בַּאֲדָר ב׳ תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -18801,19 +18606,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110048Z
-DTSTART;TZID=Asia/Jerusalem:20270410T045900
-SUMMARY:זמן טלית ותפילין ‎4:59‎
-DESCRIPTION:צפת\, ג׳ בְּנִיסָן תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T061600
@@ -18940,7 +18732,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T192500
-SUMMARY:צאת הכוכבים ‎19:25‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:25‎
 DESCRIPTION:צפת\, ג׳ בְּנִיסָן תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -20040,19 +19832,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110120Z
-DTSTART;TZID=Asia/Jerusalem:20270417T044900
-SUMMARY:זמן טלית ותפילין ‎4:49‎
-DESCRIPTION:צפת\, י׳ בְּנִיסָן תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T060800
@@ -20179,7 +19958,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T193000
-SUMMARY:צאת הכוכבים ‎19:30‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:30‎
 DESCRIPTION:צפת\, י׳ בְּנִיסָן תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -20925,19 +20704,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270422@maor-orhachaim.ics
-DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270422T044200
-SUMMARY:זמן טלית ותפילין ‎4:42‎
-DESCRIPTION:צפת\, ט״ו בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T060300
@@ -21064,7 +20830,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T193400
-SUMMARY:צאת הכוכבים ‎19:34‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:34‎
 DESCRIPTION:צפת\, ט״ו בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -21093,19 +20859,6 @@ UID:alot-safed-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;TZID=Asia/Jerusalem:20270423T043300
 SUMMARY:עלות השחר ‎4:33‎
-DESCRIPTION:צפת\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270423T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
 DESCRIPTION:צפת\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמנים 
  בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
   המאור. הם חושבו בעזרת בינה מלאכותית\, על 
@@ -21279,19 +21032,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270424T044000
-SUMMARY:זמן טלית ותפילין ‎4:40‎
-DESCRIPTION:צפת\, י״ז בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T060000
@@ -21418,7 +21158,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T193500
-SUMMARY:צאת הכוכבים ‎19:35‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:35‎
 DESCRIPTION:צפת\, י״ז בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -21447,19 +21187,6 @@ UID:alot-safed-20270425@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270425T043100
 SUMMARY:עלות השחר ‎4:31‎
-DESCRIPTION:צפת\, י״ח בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20270425@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270425T043800
-SUMMARY:זמן טלית ותפילין ‎4:38‎
 DESCRIPTION:צפת\, י״ח בְּנִיסָן תשפ״ז\n\nהזמנים 
  בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
   המאור. הם חושבו בעזרת בינה מלאכותית\, על 
@@ -21633,19 +21360,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270426@maor-orhachaim.ics
-DTSTAMP:20261225T110143Z
-DTSTART;TZID=Asia/Jerusalem:20270426T043700
-SUMMARY:זמן טלית ותפילין ‎4:37‎
-DESCRIPTION:צפת\, י״ט בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270426@maor-orhachaim.ics
 DTSTAMP:20261225T110143Z
 DTSTART;TZID=Asia/Jerusalem:20270426T055800
@@ -21801,19 +21515,6 @@ UID:alot-safed-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T042800
 SUMMARY:עלות השחר ‎4:28‎
-DESCRIPTION:צפת\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T043600
-SUMMARY:זמן טלית ותפילין ‎4:36‎
 DESCRIPTION:צפת\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים ב
  עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
  המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
@@ -21987,19 +21688,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270428@maor-orhachaim.ics
-DTSTAMP:20261225T110147Z
-DTSTART;TZID=Asia/Jerusalem:20270428T043500
-SUMMARY:זמן טלית ותפילין ‎4:35‎
-DESCRIPTION:צפת\, כ״א בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T055600
@@ -22126,7 +21814,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T193900
-SUMMARY:צאת הכוכבים ‎19:39‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:39‎
 DESCRIPTION:צפת\, כ״א בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -22518,19 +22206,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110157Z
-DTSTART;TZID=Asia/Jerusalem:20270501T043100
-SUMMARY:זמן טלית ותפילין ‎4:31‎
-DESCRIPTION:צפת\, כ״ד בְּנִיסָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T055200
@@ -22657,7 +22332,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T194100
-SUMMARY:צאת הכוכבים ‎19:41‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:41‎
 DESCRIPTION:צפת\, כ״ד בְּנִיסָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -23757,19 +23432,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110229Z
-DTSTART;TZID=Asia/Jerusalem:20270508T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:צפת\, א׳ בְּאִיָיר תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T054600
@@ -23896,7 +23558,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T194600
-SUMMARY:צאת הכוכבים ‎19:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:46‎
 DESCRIPTION:צפת\, א׳ בְּאִיָיר תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -24996,19 +24658,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110244Z
-DTSTART;TZID=Asia/Jerusalem:20270515T041700
-SUMMARY:זמן טלית ותפילין ‎4:17‎
-DESCRIPTION:צפת\, ח׳ בְּאִיָיר תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T054000
@@ -25135,7 +24784,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T195200
-SUMMARY:צאת הכוכבים ‎19:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:52‎
 DESCRIPTION:צפת\, ח׳ בְּאִיָיר תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -26235,19 +25884,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110302Z
-DTSTART;TZID=Asia/Jerusalem:20270522T041200
-SUMMARY:זמן טלית ותפילין ‎4:12‎
-DESCRIPTION:צפת\, ט״ו בְּאִיָיר תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T053600
@@ -26374,7 +26010,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T195700
-SUMMARY:צאת הכוכבים ‎19:57‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:57‎
 DESCRIPTION:צפת\, ט״ו בְּאִיָיר תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -27474,19 +27110,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T040800
-SUMMARY:זמן טלית ותפילין ‎4:08‎
-DESCRIPTION:צפת\, כ״ב בְּאִיָיר תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T053300
@@ -27613,7 +27236,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T200200
-SUMMARY:צאת הכוכבים ‎20:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:02‎
 DESCRIPTION:צפת\, כ״ב בְּאִיָיר תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -28713,19 +28336,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110339Z
-DTSTART;TZID=Asia/Jerusalem:20270605T040500
-SUMMARY:זמן טלית ותפילין ‎4:05‎
-DESCRIPTION:צפת\, כ״ט בְּאִיָיר תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T053200
@@ -28852,7 +28462,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T200600
-SUMMARY:צאת הכוכבים ‎20:06‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:06‎
 DESCRIPTION:צפת\, כ״ט בְּאִיָיר תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -29775,19 +29385,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T040400
-SUMMARY:זמן טלית ותפילין ‎4:04‎
-DESCRIPTION:צפת\, ו׳ בְּסִיוָן תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
 DTSTART;TZID=Asia/Jerusalem:20270611T053300
@@ -29952,19 +29549,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110357Z
-DTSTART;TZID=Asia/Jerusalem:20270612T040400
-SUMMARY:זמן טלית ותפילין ‎4:04‎
-DESCRIPTION:צפת\, ז׳ בְּסִיוָן תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T053200
@@ -30091,7 +29675,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T200900
-SUMMARY:צאת הכוכבים ‎20:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:09‎
 DESCRIPTION:צפת\, ז׳ בְּסִיוָן תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -31191,19 +30775,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T040400
-SUMMARY:זמן טלית ותפילין ‎4:04‎
-DESCRIPTION:צפת\, י״ד בְּסִיוָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T053300
@@ -31330,7 +30901,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T201200
-SUMMARY:צאת הכוכבים ‎20:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:12‎
 DESCRIPTION:צפת\, י״ד בְּסִיוָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -32430,19 +32001,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110438Z
-DTSTART;TZID=Asia/Jerusalem:20270626T040600
-SUMMARY:זמן טלית ותפילין ‎4:06‎
-DESCRIPTION:צפת\, כ״א בְּסִיוָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T053500
@@ -32569,7 +32127,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T201300
-SUMMARY:צאת הכוכבים ‎20:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:13‎
 DESCRIPTION:צפת\, כ״א בְּסִיוָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -33669,19 +33227,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110452Z
-DTSTART;TZID=Asia/Jerusalem:20270703T040900
-SUMMARY:זמן טלית ותפילין ‎4:09‎
-DESCRIPTION:צפת\, כ״ח בְּסִיוָן תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T053700
@@ -33808,7 +33353,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T201300
-SUMMARY:צאת הכוכבים ‎20:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:13‎
 DESCRIPTION:צפת\, כ״ח בְּסִיוָן תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -34908,19 +34453,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T041300
-SUMMARY:זמן טלית ותפילין ‎4:13‎
-DESCRIPTION:צפת\, ה׳ בְּתַמּוּז תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T053900
@@ -35047,7 +34579,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T201200
-SUMMARY:צאת הכוכבים ‎20:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:12‎
 DESCRIPTION:צפת\, ה׳ בְּתַמּוּז תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -36147,19 +35679,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110538Z
-DTSTART;TZID=Asia/Jerusalem:20270717T041800
-SUMMARY:זמן טלית ותפילין ‎4:18‎
-DESCRIPTION:צפת\, י״ב בְּתַמּוּז תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T054200
@@ -36286,7 +35805,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T200900
-SUMMARY:צאת הכוכבים ‎20:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:09‎
 DESCRIPTION:צפת\, י״ב בְּתַמּוּז תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -37386,19 +36905,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110558Z
-DTSTART;TZID=Asia/Jerusalem:20270724T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:צפת\, י״ט בְּתַמּוּז תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T054700
@@ -37525,7 +37031,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T200500
-SUMMARY:צאת הכוכבים ‎20:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:05‎
 DESCRIPTION:צפת\, י״ט בְּתַמּוּז תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -38625,19 +38131,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110631Z
-DTSTART;TZID=Asia/Jerusalem:20270731T042900
-SUMMARY:זמן טלית ותפילין ‎4:29‎
-DESCRIPTION:צפת\, כ״ו בְּתַמּוּז תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T055200
@@ -38764,7 +38257,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T200000
-SUMMARY:צאת הכוכבים ‎20:00‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:00‎
 DESCRIPTION:צפת\, כ״ו בְּתַמּוּז תשפ״ז\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -39864,19 +39357,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110657Z
-DTSTART;TZID=Asia/Jerusalem:20270807T043500
-SUMMARY:זמן טלית ותפילין ‎4:35‎
-DESCRIPTION:צפת\, ד׳ בְּאָב תשפ״ז\n\nהזמנים בעיר 
- זו אינם הזמנים הרשמיים שפורסמו בלוח המאו
- ר. הם חושבו בעזרת בינה מלאכותית\, על בסיס 
- הזמנים שבלוח המקורי\, וייתכנו הבדלים. למע
- שה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T055700
@@ -40003,7 +39483,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T195300
-SUMMARY:צאת הכוכבים ‎19:53‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:53‎
 DESCRIPTION:צפת\, ד׳ בְּאָב תשפ״ז\nחושב לאופק פת
  וח\, בלי ההרים שממערב. בפועל השמש נעלמת מא
  חוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינם 
@@ -40753,11 +40233,12 @@ UID:tallit-safed-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
 DTSTART;TZID=Asia/Jerusalem:20270812T043900
 SUMMARY:זמן טלית ותפילין ‎4:39‎
-DESCRIPTION:צפת\, ט׳ בְּאָב תשפ״ז\n\nהזמנים בעיר 
- זו אינם הזמנים הרשמיים שפורסמו בלוח המאו
- ר. הם חושבו בעזרת בינה מלאכותית\, על בסיס 
- הזמנים שבלוח המקורי\, וייתכנו הבדלים. למע
- שה יש להתייעץ עם רב.
+DESCRIPTION:צפת\, ט׳ בְּאָב תשפ״ז\nתשעה באב: יש נ
+ והגים להניח תפילין רק במנחה.\n\nהזמנים בעי
+ ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
+ אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
+ ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
+ מעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -41103,19 +40584,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
-DESCRIPTION:צפת\, י״א בְּאָב תשפ״ז\n\nהזמנים בעי
- ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
- אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
- ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
- מעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T060200
@@ -41242,7 +40710,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T194600
-SUMMARY:צאת הכוכבים ‎19:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:46‎
 DESCRIPTION:צפת\, י״א בְּאָב תשפ״ז\nחושב לאופק פ
  תוח\, בלי ההרים שממערב. בפועל השמש נעלמת מ
  אחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינם
@@ -42342,19 +41810,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110738Z
-DTSTART;TZID=Asia/Jerusalem:20270821T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:צפת\, י״ח בְּאָב תשפ״ז\n\nהזמנים בעי
- ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
- אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
- ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
- מעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T060700
@@ -42481,7 +41936,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T193800
-SUMMARY:צאת הכוכבים ‎19:38‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:38‎
 DESCRIPTION:צפת\, י״ח בְּאָב תשפ״ז\nחושב לאופק פ
  תוח\, בלי ההרים שממערב. בפועל השמש נעלמת מ
  אחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינם
@@ -43581,19 +43036,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110756Z
-DTSTART;TZID=Asia/Jerusalem:20270828T045300
-SUMMARY:זמן טלית ותפילין ‎4:53‎
-DESCRIPTION:צפת\, כ״ה בְּאָב תשפ״ז\n\nהזמנים בעי
- ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
- אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
- ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
- מעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T061100
@@ -43720,7 +43162,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T192900
-SUMMARY:צאת הכוכבים ‎19:29‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:29‎
 DESCRIPTION:צפת\, כ״ה בְּאָב תשפ״ז\nחושב לאופק פ
  תוח\, בלי ההרים שממערב. בפועל השמש נעלמת מ
  אחוריהם מוקדם יותר.\n\nהזמנים בעיר זו אינם
@@ -44820,19 +44262,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110818Z
-DTSTART;TZID=Asia/Jerusalem:20270904T045800
-SUMMARY:זמן טלית ותפילין ‎4:58‎
-DESCRIPTION:צפת\, ב׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T061500
@@ -44959,7 +44388,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T192000
-SUMMARY:צאת הכוכבים ‎19:20‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:20‎
 DESCRIPTION:צפת\, ב׳ בֶּאֱלוּל תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -46059,19 +45488,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110858Z
-DTSTART;TZID=Asia/Jerusalem:20270911T050400
-SUMMARY:זמן טלית ותפילין ‎5:04‎
-DESCRIPTION:צפת\, ט׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T061900
@@ -46198,7 +45614,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T191000
-SUMMARY:צאת הכוכבים ‎19:10‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:10‎
 DESCRIPTION:צפת\, ט׳ בֶּאֱלוּל תשפ״ז\nחושב לאופ
  ק פתוח\, בלי ההרים שממערב. בפועל השמש נעלמ
  ת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו א
@@ -47298,19 +46714,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110939Z
-DTSTART;TZID=Asia/Jerusalem:20270918T051000
-SUMMARY:זמן טלית ותפילין ‎5:10‎
-DESCRIPTION:צפת\, ט״ז בֶּאֱלוּל תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T062400
@@ -47437,7 +46840,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T190000
-SUMMARY:צאת הכוכבים ‎19:00‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:00‎
 DESCRIPTION:צפת\, ט״ז בֶּאֱלוּל תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -48537,19 +47940,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110954Z
-DTSTART;TZID=Asia/Jerusalem:20270925T051600
-SUMMARY:זמן טלית ותפילין ‎5:16‎
-DESCRIPTION:צפת\, כ״ג בֶּאֱלוּל תשפ״ז\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T062700
@@ -48676,7 +48066,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T185100
-SUMMARY:צאת הכוכבים ‎18:51‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:51‎
 DESCRIPTION:צפת\, כ״ג בֶּאֱלוּל תשפ״ז\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -49776,19 +49166,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111012Z
-DTSTART;TZID=Asia/Jerusalem:20271002T052200
-SUMMARY:זמן טלית ותפילין ‎5:22‎
-DESCRIPTION:צפת\, א׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T063200
@@ -49915,7 +49292,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T184100
-SUMMARY:צאת הכוכבים ‎18:41‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:41‎
 DESCRIPTION:צפת\, א׳ בְּתִשְׁרֵי תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -49944,19 +49321,6 @@ UID:alot-safed-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T051600
 SUMMARY:עלות השחר ‎5:16‎
-DESCRIPTION:צפת\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20271003@maor-orhachaim.ics
-DTSTAMP:20261225T111019Z
-DTSTART;TZID=Asia/Jerusalem:20271003T052300
-SUMMARY:זמן טלית ותפילין ‎5:23‎
 DESCRIPTION:צפת\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -50092,7 +49456,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T184000
-SUMMARY:צאת הכוכבים ‎18:40‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎18:40‎
 DESCRIPTION:צפת\, ב׳ בְּתִשְׁרֵי תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -51015,19 +50379,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T052800
-SUMMARY:זמן טלית ותפילין ‎5:28‎
-DESCRIPTION:צפת\, ח׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T063600
@@ -51154,7 +50505,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T183200
-SUMMARY:צאת הכוכבים ‎18:32‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:32‎
 DESCRIPTION:צפת\, ח׳ בְּתִשְׁרֵי תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -51369,19 +50720,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271011@maor-orhachaim.ics
-DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T053000
-SUMMARY:זמן טלית ותפילין ‎5:30‎
-DESCRIPTION:צפת\, י׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T063700
@@ -51508,7 +50846,8 @@ BEGIN:VEVENT
 UID:tzet-safed-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T182900
-SUMMARY:צאת הכוכבים ‎18:29‎
+SUMMARY:צאת הכוכבים (לפני צאת יום הכיפורים) ‎
+ 18:29‎
 DESCRIPTION:צפת\, י׳ בְּתִשְׁרֵי תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -52258,19 +51597,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111055Z
-DTSTART;TZID=Asia/Jerusalem:20271016T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:צפת\, ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T064100
@@ -52398,7 +51724,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T182300
-SUMMARY:צאת הכוכבים ‎18:23‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:23‎
 DESCRIPTION:צפת\, ט״ו בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -52427,19 +51753,6 @@ UID:alot-safed-20271017@maor-orhachaim.ics
 DTSTAMP:20261225T111059Z
 DTSTART;TZID=Asia/Jerusalem:20271017T052900
 SUMMARY:עלות השחר ‎5:29‎
-DESCRIPTION:צפת\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20271017@maor-orhachaim.ics
-DTSTAMP:20261225T111059Z
-DTSTART;TZID=Asia/Jerusalem:20271017T053500
-SUMMARY:זמן טלית ותפילין ‎5:35‎
 DESCRIPTION:צפת\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -52614,19 +51927,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271018@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271018T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
-DESCRIPTION:צפת\, י״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271018@maor-orhachaim.ics
 DTSTAMP:20261225T111103Z
 DTSTART;TZID=Asia/Jerusalem:20271018T064200
@@ -52783,19 +52083,6 @@ UID:alot-safed-20271019@maor-orhachaim.ics
 DTSTAMP:20261225T111104Z
 DTSTART;TZID=Asia/Jerusalem:20271019T053100
 SUMMARY:עלות השחר ‎5:31‎
-DESCRIPTION:צפת\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20271019@maor-orhachaim.ics
-DTSTAMP:20261225T111104Z
-DTSTART;TZID=Asia/Jerusalem:20271019T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
 DESCRIPTION:צפת\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -52970,19 +52257,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271020@maor-orhachaim.ics
-DTSTAMP:20261225T111106Z
-DTSTART;TZID=Asia/Jerusalem:20271020T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
-DESCRIPTION:צפת\, י״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271020@maor-orhachaim.ics
 DTSTAMP:20261225T111106Z
 DTSTART;TZID=Asia/Jerusalem:20271020T064400
@@ -53148,19 +52422,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271021@maor-orhachaim.ics
-DTSTAMP:20261225T111107Z
-DTSTART;TZID=Asia/Jerusalem:20271021T053900
-SUMMARY:זמן טלית ותפילין ‎5:39‎
-DESCRIPTION:צפת\, כ׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111107Z
 DTSTART;TZID=Asia/Jerusalem:20271021T064400
@@ -53316,19 +52577,6 @@ UID:alot-safed-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
 DTSTART;TZID=Asia/Jerusalem:20271022T053300
 SUMMARY:עלות השחר ‎5:33‎
-DESCRIPTION:צפת\, כ״א בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-safed-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271022T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
 DESCRIPTION:צפת\, כ״א בְּתִשְׁרֵי תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -53503,19 +52751,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111115Z
-DTSTART;TZID=Asia/Jerusalem:20271023T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:צפת\, כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T064600
@@ -53643,7 +52878,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T181500
-SUMMARY:צאת הכוכבים ‎18:15‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:15‎
 DESCRIPTION:צפת\, כ״ב בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -54749,19 +53984,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111137Z
-DTSTART;TZID=Asia/Jerusalem:20271030T054800
-SUMMARY:זמן טלית ותפילין ‎5:48‎
-DESCRIPTION:צפת\, כ״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T065100
@@ -54889,7 +54111,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T180700
-SUMMARY:צאת הכוכבים ‎18:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:07‎
 DESCRIPTION:צפת\, כ״ט בְּתִשְׁרֵי תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -55989,19 +55211,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111153Z
-DTSTART;TZID=Asia/Jerusalem:20271106T045500
-SUMMARY:זמן טלית ותפילין ‎4:55‎
-DESCRIPTION:צפת\, ו׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T055700
@@ -56128,7 +55337,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:צפת\, ו׳ בְּחֶשְׁוָן תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -57230,19 +56439,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T050200
-SUMMARY:זמן טלית ותפילין ‎5:02‎
-DESCRIPTION:צפת\, י״ג בְּחֶשְׁוָן תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T060400
@@ -57370,7 +56566,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:צפת\, י״ג בְּחֶשְׁוָן תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -58476,19 +57672,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111234Z
-DTSTART;TZID=Asia/Jerusalem:20271120T050900
-SUMMARY:זמן טלית ותפילין ‎5:09‎
-DESCRIPTION:צפת\, כ׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T061000
@@ -58615,7 +57798,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:צפת\, כ׳ בְּחֶשְׁוָן תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -59721,19 +58904,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111258Z
-DTSTART;TZID=Asia/Jerusalem:20271127T051600
-SUMMARY:זמן טלית ותפילין ‎5:16‎
-DESCRIPTION:צפת\, כ״ז בְּחֶשְׁוָן תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T061600
@@ -59861,7 +59031,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:צפת\, כ״ז בְּחֶשְׁוָן תשפ״ח\nחושב ל
  אופק פתוח\, בלי ההרים שממערב. בפועל השמש נ
  עלמת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר ז
@@ -60963,19 +60133,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111311Z
-DTSTART;TZID=Asia/Jerusalem:20271204T052300
-SUMMARY:זמן טלית ותפילין ‎5:23‎
-DESCRIPTION:צפת\, ד׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
- בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
-  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
- בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T062200
@@ -61102,7 +60259,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T164900
-SUMMARY:צאת הכוכבים ‎16:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:49‎
 DESCRIPTION:צפת\, ד׳ בְּכִסְלֵו תשפ״ח\nחושב לאו
  פק פתוח\, בלי ההרים שממערב. בפועל השמש נעל
  מת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו 
@@ -62202,19 +61359,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111327Z
-DTSTART;TZID=Asia/Jerusalem:20271211T052900
-SUMMARY:זמן טלית ותפילין ‎5:29‎
-DESCRIPTION:צפת\, י״א בְּכִסְלֵו תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T062700
@@ -62341,7 +61485,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:צפת\, י״א בְּכִסְלֵו תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -63441,19 +62585,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111347Z
-DTSTART;TZID=Asia/Jerusalem:20271218T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:צפת\, י״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T063200
@@ -63580,7 +62711,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:צפת\, י״ח בְּכִסְלֵו תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -64680,19 +63811,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-safed-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111400Z
-DTSTART;TZID=Asia/Jerusalem:20271225T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
-DESCRIPTION:צפת\, כ״ה בְּכִסְלֵו תשפ״ח\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-safed-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T063600
@@ -64819,7 +63937,7 @@ BEGIN:VEVENT
 UID:tzet-safed-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T165500
-SUMMARY:צאת הכוכבים ‎16:55‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:55‎
 DESCRIPTION:צפת\, כ״ה בְּכִסְלֵו תשפ״ח\nחושב לא
  ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
  למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
@@ -64836,6 +63954,183 @@ DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T233800
 SUMMARY:חצות הלילה ‎23:38‎
 DESCRIPTION:צפת\, הלילה שבין 25.12 ל-26.12\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053100
+SUMMARY:עלות השחר ‎5:31‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053800
+SUMMARY:זמן טלית ותפילין ‎5:38‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T063600
+SUMMARY:הנץ החמה ‎6:36‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\nהזריחה 
+ הנראית המוקדמת בעיר\, מעל ההרים שממזרח\, ב
+ התאמה ללוחות חי. בחלק מהשכונות היא מאוחר
+ ת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
+ נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
+ \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T083500
+SUMMARY:סו"ז ק"ש מג"א ‎8:35‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T090500
+SUMMARY:סו"ז ק"ש גר"א ‎9:05‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T095600
+SUMMARY:סוף זמן תפילה ‎9:56‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T113800
+SUMMARY:חצות היום ‎11:38‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T120900
+SUMMARY:מנחה גדולה ‎12:09‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T143700
+SUMMARY:מנחה קטנה ‎14:37‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T155200
+SUMMARY:פלג המנחה ‎15:52‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב לא
+ ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
+ למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
+  אינם הזמנים הרשמיים שפורסמו בלוח המאור. 
+ הם חושבו בעזרת בינה מלאכותית\, על בסיס הז
+ מנים שבלוח המקורי\, וייתכנו הבדלים. למעשה
+  יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T164300
+SUMMARY:שקיעה ‎16:43‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב לא
+ ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
+ למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
+  אינם הזמנים הרשמיים שפורסמו בלוח המאור. 
+ הם חושבו בעזרת בינה מלאכותית\, על בסיס הז
+ מנים שבלוח המקורי\, וייתכנו הבדלים. למעשה
+  יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T165600
+SUMMARY:צאת הכוכבים ‎16:56‎
+DESCRIPTION:צפת\, כ״ו בְּכִסְלֵו תשפ״ח\nחושב לא
+ ופק פתוח\, בלי ההרים שממערב. בפועל השמש נע
+ למת מאחוריהם מוקדם יותר.\n\nהזמנים בעיר זו
+  אינם הזמנים הרשמיים שפורסמו בלוח המאור. 
+ הם חושבו בעזרת בינה מלאכותית\, על בסיס הז
+ מנים שבלוח המקורי\, וייתכנו הבדלים. למעשה
+  יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-safed-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T233900
+SUMMARY:חצות הלילה ‎23:39‎
+DESCRIPTION:צפת\, הלילה שבין 26.12 ל-27.12\n\nהזמנים ב
  עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
  המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
  סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.

@@ -30,7 +30,8 @@ UID:candles-beer-sheva-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
 DTSTART;TZID=Asia/Jerusalem:20261225T162600
 SUMMARY:כניסת שבת ‎16:26‎
-DESCRIPTION:באר שבע\, פרשת ויחי\nהדלקת נרות: 16:26
+DESCRIPTION:באר שבע\, פרשת ויחי\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2026&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -73,7 +74,8 @@ UID:candles-beer-sheva-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105530Z
 DTSTART;TZID=Asia/Jerusalem:20270101T163100
 SUMMARY:כניסת שבת ‎16:31‎
-DESCRIPTION:באר שבע\, פרשת שמות\nהדלקת נרות: 16:31
+DESCRIPTION:באר שבע\, פרשת שמות\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -116,7 +118,8 @@ UID:candles-beer-sheva-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270108T163600
 SUMMARY:כניסת שבת ‎16:36‎
-DESCRIPTION:באר שבע\, פרשת וארא\nהדלקת נרות: 16:36
+DESCRIPTION:באר שבע\, פרשת וארא\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=1&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -171,7 +174,8 @@ UID:candles-beer-sheva-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105619Z
 DTSTART;TZID=Asia/Jerusalem:20270115T164200
 SUMMARY:כניסת שבת ‎16:42‎
-DESCRIPTION:באר שבע\, פרשת בא\nהדלקת נרות: 16:42
+DESCRIPTION:באר שבע\, פרשת בא\nלפי מנהג המקום\, 20 
+ דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -214,7 +218,8 @@ UID:candles-beer-sheva-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
 DTSTART;TZID=Asia/Jerusalem:20270122T164800
 SUMMARY:כניסת שבת ‎16:48‎
-DESCRIPTION:באר שבע\, פרשת בשלח\nהדלקת נרות: 16:48
+DESCRIPTION:באר שבע\, פרשת בשלח\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -269,7 +274,8 @@ UID:candles-beer-sheva-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105706Z
 DTSTART;TZID=Asia/Jerusalem:20270129T165500
 SUMMARY:כניסת שבת ‎16:55‎
-DESCRIPTION:באר שבע\, פרשת יתרו\nהדלקת נרות: 16:55
+DESCRIPTION:באר שבע\, פרשת יתרו\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -312,8 +318,8 @@ UID:candles-beer-sheva-20270205@maor-orhachaim.ics
 DTSTAMP:20261225T105724Z
 DTSTART;TZID=Asia/Jerusalem:20270205T170100
 SUMMARY:כניסת שבת ‎17:01‎
-DESCRIPTION:באר שבע\, פרשת משפטים\nהדלקת נרות: 17:
- 01
+DESCRIPTION:באר שבע\, פרשת משפטים\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=2&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -380,7 +386,8 @@ UID:candles-beer-sheva-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
 DTSTART;TZID=Asia/Jerusalem:20270212T170700
 SUMMARY:כניסת שבת ‎17:07‎
-DESCRIPTION:באר שבע\, פרשת תרומה\nהדלקת נרות: 17:07
+DESCRIPTION:באר שבע\, פרשת תרומה\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -423,7 +430,8 @@ UID:candles-beer-sheva-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105805Z
 DTSTART;TZID=Asia/Jerusalem:20270219T171300
 SUMMARY:כניסת שבת ‎17:13‎
-DESCRIPTION:באר שבע\, פרשת תצוה\nהדלקת נרות: 17:13
+DESCRIPTION:באר שבע\, פרשת תצוה\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -490,8 +498,8 @@ UID:candles-beer-sheva-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105830Z
 DTSTART;TZID=Asia/Jerusalem:20270226T171800
 SUMMARY:כניסת שבת ‎17:18‎
-DESCRIPTION:באר שבע\, פרשת כי תשא\nהדלקת נרות: 17:1
- 8
+DESCRIPTION:באר שבע\, פרשת כי תשא\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -534,7 +542,8 @@ UID:candles-beer-sheva-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105850Z
 DTSTART;TZID=Asia/Jerusalem:20270305T172400
 SUMMARY:כניסת שבת ‎17:24‎
-DESCRIPTION:באר שבע\, פרשת ויקהל\nהדלקת נרות: 17:24
+DESCRIPTION:באר שבע\, פרשת ויקהל\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=3&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -601,7 +610,8 @@ UID:candles-beer-sheva-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105903Z
 DTSTART;TZID=Asia/Jerusalem:20270312T172900
 SUMMARY:כניסת שבת ‎17:29‎
-DESCRIPTION:באר שבע\, פרשת פקודי\nהדלקת נרות: 17:29
+DESCRIPTION:באר שבע\, פרשת פקודי\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -644,7 +654,8 @@ UID:candles-beer-sheva-20270319@maor-orhachaim.ics
 DTSTAMP:20261225T105924Z
 DTSTART;TZID=Asia/Jerusalem:20270319T173300
 SUMMARY:כניסת שבת ‎17:33‎
-DESCRIPTION:באר שבע\, פרשת ויקרא\nהדלקת נרות: 17:33
+DESCRIPTION:באר שבע\, פרשת ויקרא\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -745,7 +756,8 @@ UID:candles-beer-sheva-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105949Z
 DTSTART;TZID=Asia/Jerusalem:20270326T183800
 SUMMARY:כניסת שבת ‎18:38‎
-DESCRIPTION:באר שבע\, פרשת צו\nהדלקת נרות: 18:38
+DESCRIPTION:באר שבע\, פרשת צו\nלפי מנהג המקום\, 20 
+ דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -788,7 +800,8 @@ UID:candles-beer-sheva-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110010Z
 DTSTART;TZID=Asia/Jerusalem:20270402T184300
 SUMMARY:כניסת שבת ‎18:43‎
-DESCRIPTION:באר שבע\, פרשת שמיני\nהדלקת נרות: 18:43
+DESCRIPTION:באר שבע\, פרשת שמיני\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=4&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -843,7 +856,8 @@ UID:candles-beer-sheva-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110045Z
 DTSTART;TZID=Asia/Jerusalem:20270409T184700
 SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:באר שבע\, פרשת תזריע\nהדלקת נרות: 18:47
+DESCRIPTION:באר שבע\, פרשת תזריע\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=4&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -886,7 +900,8 @@ UID:candles-beer-sheva-20270416@maor-orhachaim.ics
 DTSTAMP:20261225T110113Z
 DTSTART;TZID=Asia/Jerusalem:20270416T185200
 SUMMARY:כניסת שבת ‎18:52‎
-DESCRIPTION:באר שבע\, פרשת מצרע\nהדלקת נרות: 18:52
+DESCRIPTION:באר שבע\, פרשת מצרע\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -941,8 +956,8 @@ UID:candles-beer-sheva-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110124Z
 DTSTART;TZID=Asia/Jerusalem:20270421T185500
 SUMMARY:הדלקת נרות ‎18:55‎
-DESCRIPTION:באר שבע\, י״ד בְּנִיסָן תשפ״ז\nהדלק
- ת נרות: 18:55
+DESCRIPTION:באר שבע\, י״ד בְּנִיסָן תשפ״ז\nלפי מ
+ נהג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -998,8 +1013,8 @@ UID:candles-beer-sheva-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270423T185700
 SUMMARY:כניסת שבת ‎18:57‎
-DESCRIPTION:באר שבע\, שבת חול המועד פסח ב׳ (חוה״
- מ)\nהדלקת נרות: 18:57
+DESCRIPTION:באר שבע\, שבת חול המועד פסח\nלפי מנה
+ ג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1009,8 +1024,8 @@ UID:motzei-beer-sheva-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270424T194800
 SUMMARY:צאת שבת ‎19:48‎
-DESCRIPTION:באר שבע\, שבת חול המועד פסח ב׳ (חוה״
- מ)\nצאת שבת: 19:48
+DESCRIPTION:באר שבע\, שבת חול המועד פסח\nצאת שבת:
+  19:48
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1020,8 +1035,8 @@ UID:motzei-rt-beer-sheva-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
 DTSTART;TZID=Asia/Jerusalem:20270424T203800
 SUMMARY:צאת ר"ת ‎20:38‎
-DESCRIPTION:באר שבע\, שבת חול המועד פסח ב׳ (חוה״
- מ)\nצאת ר"ת: 20:38
+DESCRIPTION:באר שבע\, שבת חול המועד פסח\nצאת ר"ת: 
+ 20:38
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1031,10 +1046,12 @@ UID:parasha-beer-sheva-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:שבת חול המועד פסח ב׳ (חוה״מ)
-DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_city=IL-Be%27er%20
- Sheva
+SUMMARY:שבת חול המועד פסח
+DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת חול המועד פסח ב׳ (חוה״מ). השם 
+ בכותרת נקבע לפי התאריך העברי ורצף הפרשות
+ .\n\nמקור: https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year
+ =2027&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1092,8 +1109,8 @@ UID:candles-beer-sheva-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110141Z
 DTSTART;TZID=Asia/Jerusalem:20270427T185900
 SUMMARY:הדלקת נרות ‎18:59‎
-DESCRIPTION:באר שבע\, כ׳ בְּנִיסָן תשפ״ז\nהדלקת 
- נרות: 18:59
+DESCRIPTION:באר שבע\, כ׳ בְּנִיסָן תשפ״ז\nלפי מנ
+ הג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1137,8 +1154,8 @@ UID:candles-beer-sheva-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110148Z
 DTSTART;TZID=Asia/Jerusalem:20270430T190200
 SUMMARY:כניסת שבת ‎19:02‎
-DESCRIPTION:באר שבע\, פרשת אחרי מות\nהדלקת נרות: 
- 19:02
+DESCRIPTION:באר שבע\, פרשת אחרי מות\nלפי מנהג המ
+ קום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1193,7 +1210,8 @@ UID:candles-beer-sheva-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110216Z
 DTSTART;TZID=Asia/Jerusalem:20270507T190600
 SUMMARY:כניסת שבת ‎19:06‎
-DESCRIPTION:באר שבע\, פרשת קדשים\nהדלקת נרות: 19:06
+DESCRIPTION:באר שבע\, פרשת קדשים\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=5&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1248,7 +1266,8 @@ UID:candles-beer-sheva-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
 DTSTART;TZID=Asia/Jerusalem:20270514T191100
 SUMMARY:כניסת שבת ‎19:11‎
-DESCRIPTION:באר שבע\, פרשת אמור\nהדלקת נרות: 19:11
+DESCRIPTION:באר שבע\, פרשת אמור\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1303,8 +1322,8 @@ UID:candles-beer-sheva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110256Z
 DTSTART;TZID=Asia/Jerusalem:20270521T191600
 SUMMARY:כניסת שבת ‎19:16‎
-DESCRIPTION:באר שבע\, שבת פסח שני\nהדלקת נרות: 19:1
- 6
+DESCRIPTION:באר שבע\, פרשת בהר\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1314,7 +1333,7 @@ UID:motzei-beer-sheva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110256Z
 DTSTART;TZID=Asia/Jerusalem:20270522T200700
 SUMMARY:צאת שבת ‎20:07‎
-DESCRIPTION:באר שבע\, שבת פסח שני\nצאת שבת: 20:07
+DESCRIPTION:באר שבע\, פרשת בהר\nצאת שבת: 20:07
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1324,7 +1343,7 @@ UID:motzei-rt-beer-sheva-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110256Z
 DTSTART;TZID=Asia/Jerusalem:20270522T210100
 SUMMARY:צאת ר"ת ‎21:01‎
-DESCRIPTION:באר שבע\, שבת פסח שני\nצאת ר"ת: 21:01
+DESCRIPTION:באר שבע\, פרשת בהר\nצאת ר"ת: 21:01
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1334,12 +1353,12 @@ UID:parasha-beer-sheva-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110256Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:שבת פסח שני
-DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
- א מהמקור): הכיתוב במקור מחליף את שם הפרשה.
-  לפי רצף הפרשות זו שבת פרשת בהר.\n\nמקור: http
- s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-B
- e%27er%20Sheva
+SUMMARY:פרשת בהר
+DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת פסח שני. השם בכותרת נקבע לפי 
+ התאריך העברי ורצף הפרשות.\n\nמקור: https://maor.o
+ rhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-Be%27er%20S
+ heva
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1361,7 +1380,8 @@ UID:candles-beer-sheva-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110313Z
 DTSTART;TZID=Asia/Jerusalem:20270528T192000
 SUMMARY:כניסת שבת ‎19:20‎
-DESCRIPTION:באר שבע\, פרשת בחקתי\nהדלקת נרות: 19:20
+DESCRIPTION:באר שבע\, פרשת בחקתי\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1404,7 +1424,8 @@ UID:candles-beer-sheva-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110334Z
 DTSTART;TZID=Asia/Jerusalem:20270604T192400
 SUMMARY:כניסת שבת ‎19:24‎
-DESCRIPTION:באר שבע\, פרשת במדבר\nהדלקת נרות: 19:24
+DESCRIPTION:באר שבע\, פרשת במדבר\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=6&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1471,8 +1492,8 @@ UID:candles-beer-sheva-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110346Z
 DTSTART;TZID=Asia/Jerusalem:20270610T192700
 SUMMARY:הדלקת נרות ‎19:27‎
-DESCRIPTION:באר שבע\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת 
- נרות: 19:27
+DESCRIPTION:באר שבע\, ה׳ בְּסִיוָן תשפ״ז\nלפי מנ
+ הג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1493,8 +1514,10 @@ BEGIN:VEVENT
 UID:candles-beer-sheva-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110346Z
 DTSTART;TZID=Asia/Jerusalem:20270611T192700
-SUMMARY:כניסת שבת ‎19:27‎
-DESCRIPTION:באר שבע\, שבת שבועות\nהדלקת נרות: 19:27
+SUMMARY:כניסת שבת (מאש קיימת) ‎19:27‎
+DESCRIPTION:באר שבע\, פרשת נשא\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.\nהיום יום טוב\, ולכן מד
+ ליקים רק מאש שדלקה מלפני החג.
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1504,7 +1527,7 @@ UID:motzei-beer-sheva-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110346Z
 DTSTART;TZID=Asia/Jerusalem:20270612T201900
 SUMMARY:צאת שבת ‎20:19‎
-DESCRIPTION:באר שבע\, שבת שבועות\nצאת שבת: 20:19
+DESCRIPTION:באר שבע\, פרשת נשא\nצאת שבת: 20:19
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1514,7 +1537,7 @@ UID:motzei-rt-beer-sheva-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110346Z
 DTSTART;TZID=Asia/Jerusalem:20270612T211400
 SUMMARY:צאת ר"ת ‎21:14‎
-DESCRIPTION:באר שבע\, שבת שבועות\nצאת ר"ת: 21:14
+DESCRIPTION:באר שבע\, פרשת נשא\nצאת ר"ת: 21:14
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1524,13 +1547,11 @@ UID:parasha-beer-sheva-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110352Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:שבת שבועות
-DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- התאריך הוא ז׳ בסיוון\, ולפי רצף הפרשות בא
- רץ ישראל זו שבת פרשת נשא.\n\nמקור: https://maor.orh
- achaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Be%27er%20She
- va
+SUMMARY:פרשת נשא
+DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת שבועות. השם בכותרת נקבע לפי הת
+ אריך העברי ורצף הפרשות.\n\nמקור: https://maor.orhac
+ haim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1540,8 +1561,8 @@ UID:candles-beer-sheva-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110408Z
 DTSTART;TZID=Asia/Jerusalem:20270618T193000
 SUMMARY:כניסת שבת ‎19:30‎
-DESCRIPTION:באר שבע\, פרשת בהעלתך\nהדלקת נרות: 19:
- 30
+DESCRIPTION:באר שבע\, פרשת בהעלתך\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1584,8 +1605,8 @@ UID:candles-beer-sheva-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110428Z
 DTSTART;TZID=Asia/Jerusalem:20270625T193100
 SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:באר שבע\, פרשת שלח־לך\nהדלקת נרות: 19:
- 31
+DESCRIPTION:באר שבע\, פרשת שלח־לך\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1628,7 +1649,8 @@ UID:candles-beer-sheva-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110443Z
 DTSTART;TZID=Asia/Jerusalem:20270702T193100
 SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:באר שבע\, פרשת קורח\nהדלקת נרות: 19:31
+DESCRIPTION:באר שבע\, פרשת קורח\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=7&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1695,7 +1717,8 @@ UID:candles-beer-sheva-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110509Z
 DTSTART;TZID=Asia/Jerusalem:20270709T193100
 SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:באר שבע\, פרשת חוקת\nהדלקת נרות: 19:31
+DESCRIPTION:באר שבע\, פרשת חוקת\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=7&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1738,7 +1761,8 @@ UID:candles-beer-sheva-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110526Z
 DTSTART;TZID=Asia/Jerusalem:20270716T192800
 SUMMARY:כניסת שבת ‎19:28‎
-DESCRIPTION:באר שבע\, פרשת בלק\nהדלקת נרות: 19:28
+DESCRIPTION:באר שבע\, פרשת בלק\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1815,7 +1839,8 @@ UID:candles-beer-sheva-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
 DTSTART;TZID=Asia/Jerusalem:20270723T192500
 SUMMARY:כניסת שבת ‎19:25‎
-DESCRIPTION:באר שבע\, פרשת פינחס\nהדלקת נרות: 19:25
+DESCRIPTION:באר שבע\, פרשת פינחס\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1858,8 +1883,8 @@ UID:candles-beer-sheva-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110616Z
 DTSTART;TZID=Asia/Jerusalem:20270730T192000
 SUMMARY:כניסת שבת ‎19:20‎
-DESCRIPTION:באר שבע\, פרשת מטות־מסעי\nהדלקת נרו
- ת: 19:20
+DESCRIPTION:באר שבע\, פרשת מטות־מסעי\nלפי מנהג ה
+ מקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1916,7 +1941,8 @@ UID:candles-beer-sheva-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110647Z
 DTSTART;TZID=Asia/Jerusalem:20270806T191500
 SUMMARY:כניסת שבת ‎19:15‎
-DESCRIPTION:באר שבע\, פרשת דברים\nהדלקת נרות: 19:15
+DESCRIPTION:באר שבע\, פרשת דברים\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=8&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -1992,8 +2018,8 @@ UID:candles-beer-sheva-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
 DTSTART;TZID=Asia/Jerusalem:20270813T190800
 SUMMARY:כניסת שבת ‎19:08‎
-DESCRIPTION:באר שבע\, פרשת ואתחנן\nהדלקת נרות: 19:
- 08
+DESCRIPTION:באר שבע\, פרשת ואתחנן\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2047,7 +2073,8 @@ UID:candles-beer-sheva-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110730Z
 DTSTART;TZID=Asia/Jerusalem:20270820T190100
 SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:באר שבע\, פרשת עקב\nהדלקת נרות: 19:01
+DESCRIPTION:באר שבע\, פרשת עקב\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2089,7 +2116,8 @@ UID:candles-beer-sheva-20270827@maor-orhachaim.ics
 DTSTAMP:20261225T110752Z
 DTSTART;TZID=Asia/Jerusalem:20270827T185300
 SUMMARY:כניסת שבת ‎18:53‎
-DESCRIPTION:באר שבע\, פרשת ראה\nהדלקת נרות: 18:53
+DESCRIPTION:באר שבע\, פרשת ראה\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2155,8 +2183,8 @@ UID:candles-beer-sheva-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110811Z
 DTSTART;TZID=Asia/Jerusalem:20270903T184400
 SUMMARY:כניסת שבת ‎18:44‎
-DESCRIPTION:באר שבע\, שבת ראש השנה למעשר בהמה\nה
- דלקת נרות: 18:44
+DESCRIPTION:באר שבע\, פרשת שופטים\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2166,8 +2194,7 @@ UID:motzei-beer-sheva-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110811Z
 DTSTART;TZID=Asia/Jerusalem:20270904T193400
 SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:באר שבע\, שבת ראש השנה למעשר בהמה\nצ
- את שבת: 19:34
+DESCRIPTION:באר שבע\, פרשת שופטים\nצאת שבת: 19:34
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2177,8 +2204,7 @@ UID:motzei-rt-beer-sheva-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110811Z
 DTSTART;TZID=Asia/Jerusalem:20270904T202100
 SUMMARY:צאת ר"ת ‎20:21‎
-DESCRIPTION:באר שבע\, שבת ראש השנה למעשר בהמה\nצ
- את ר"ת: 20:21
+DESCRIPTION:באר שבע\, פרשת שופטים\nצאת ר"ת: 20:21
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=9&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2188,12 +2214,12 @@ UID:parasha-beer-sheva-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110812Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-SUMMARY:שבת ראש השנה למעשר בהמה
-DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- לפי רצף הפרשות זו שבת פרשת שופטים.\n\nמקור:
-  https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_city=
- IL-Be%27er%20Sheva
+SUMMARY:פרשת שופטים
+DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת ראש השנה למעשר בהמה. השם בכותר
+ ת נקבע לפי התאריך העברי ורצף הפרשות.\n\nמק
+ ור: https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_
+ city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2203,8 +2229,8 @@ UID:candles-beer-sheva-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110847Z
 DTSTART;TZID=Asia/Jerusalem:20270910T183500
 SUMMARY:כניסת שבת ‎18:35‎
-DESCRIPTION:באר שבע\, פרשת כי־תצא\nהדלקת נרות: 18:
- 35
+DESCRIPTION:באר שבע\, פרשת כי־תצא\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2247,8 +2273,8 @@ UID:candles-beer-sheva-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110928Z
 DTSTART;TZID=Asia/Jerusalem:20270917T182600
 SUMMARY:כניסת שבת ‎18:26‎
-DESCRIPTION:באר שבע\, פרשת כי־תבוא\nהדלקת נרות: 1
- 8:26
+DESCRIPTION:באר שבע\, פרשת כי־תבוא\nלפי מנהג המק
+ ום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2291,8 +2317,8 @@ UID:candles-beer-sheva-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110945Z
 DTSTART;TZID=Asia/Jerusalem:20270924T181700
 SUMMARY:כניסת שבת ‎18:17‎
-DESCRIPTION:באר שבע\, פרשת נצבים־וילך\nהדלקת נר
- ות: 18:17
+DESCRIPTION:באר שבע\, פרשת נצבים־וילך\nלפי מנהג 
+ המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2349,8 +2375,8 @@ UID:candles-beer-sheva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111005Z
 DTSTART;TZID=Asia/Jerusalem:20271001T180800
 SUMMARY:כניסת שבת ‎18:08‎
-DESCRIPTION:באר שבע\, שבת ערב ראש השנה\nהדלקת נר
- ות: 18:08
+DESCRIPTION:באר שבע\, שבת ראש השנה\nלפי מנהג המק
+ ום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2359,9 +2385,10 @@ BEGIN:VEVENT
 UID:motzei-beer-sheva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111005Z
 DTSTART;TZID=Asia/Jerusalem:20271002T185800
-SUMMARY:צאת שבת ‎18:58‎
-DESCRIPTION:באר שבע\, שבת ערב ראש השנה\nצאת שבת: 1
- 8:58
+SUMMARY:צאת שבת והדלקת נרות החג ‎18:58‎
+DESCRIPTION:באר שבע\, שבת ראש השנה\nצאת שבת: 18:58\n
+ מדליקים רק אחרי השעה הזו\, ומאש שדלקה מלפ
+ ני החג.
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2370,9 +2397,8 @@ BEGIN:VEVENT
 UID:motzei-rt-beer-sheva-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111005Z
 DTSTART;TZID=Asia/Jerusalem:20271002T194000
-SUMMARY:צאת ר"ת ‎19:40‎
-DESCRIPTION:באר שבע\, שבת ערב ראש השנה\nצאת ר"ת: 19
- :40
+SUMMARY:צאת ר"ת (החג נמשך) ‎19:40‎
+DESCRIPTION:באר שבע\, שבת ראש השנה\nצאת ר"ת: 19:40
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2382,12 +2408,12 @@ UID:parasha-beer-sheva-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111008Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
-SUMMARY:שבת ערב ראש השנה
-DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן (
- לא מהמקור): לפי התאריך העברי בעמוד המקור\,
-  שבת זו היא א׳ בתשרי\, ראש השנה עצמו.\n\nמקו
- ר: https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_c
- ity=IL-Be%27er%20Sheva
+SUMMARY:שבת ראש השנה
+DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלוח
+  לשבת זו: שבת ערב ראש השנה. השם בכותרת נקב
+ ע לפי התאריך העברי ורצף הפרשות.\n\nמקור: http
+ s://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-B
+ e%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2412,6 +2438,30 @@ DTEND;VALUE=DATE:20271004
 SUMMARY:ראש השנה ב׳
 DESCRIPTION:באר שבע\, ב׳ בְּתִשְׁרֵי תשפ״ח\nנקב
  ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei2-beer-sheva-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111008Z
+DTSTART;TZID=Asia/Jerusalem:20271003T185700
+SUMMARY:צאת החג ‎18:57‎
+DESCRIPTION:באר שבע\, ב׳ בְּתִשְׁרֵי תשפ״ח\nהשע
+ ה אינה מופיעה בלוח. היא חושבה לפי השקיעה 
+ של אותו יום ולפי ההפרש הנהוג בלוח.
+URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
+ ty=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt2-beer-sheva-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111008Z
+DTSTART;TZID=Asia/Jerusalem:20271003T193900
+SUMMARY:צאת ר"ת ‎19:39‎
+DESCRIPTION:באר שבע\, ב׳ בְּתִשְׁרֵי תשפ״ח\nהשע
+ ה אינה מופיעה בלוח. היא חושבה לפי השקיעה 
+ של אותו יום ולפי ההפרש הנהוג בלוח.
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2455,8 +2505,8 @@ UID:candles-beer-sheva-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111029Z
 DTSTART;TZID=Asia/Jerusalem:20271008T180000
 SUMMARY:כניסת שבת ‎18:00‎
-DESCRIPTION:באר שבע\, פרשת האזינו\nהדלקת נרות: 18:
- 00
+DESCRIPTION:באר שבע\, פרשת האזינו\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2510,9 +2560,10 @@ BEGIN:VEVENT
 UID:candles-beer-sheva-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111034Z
 DTSTART;TZID=Asia/Jerusalem:20271010T175700
-SUMMARY:הדלקת נרות ‎17:57‎
-DESCRIPTION:באר שבע\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדל
- קת נרות: 17:57
+SUMMARY:הדלקת נרות וכניסת יום הכיפורים ‎17:57
+ ‎
+DESCRIPTION:באר שבע\, ט׳ בְּתִשְׁרֵי תשפ״ח\nלפי 
+ מנהג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2568,8 +2619,8 @@ UID:candles-beer-sheva-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111050Z
 DTSTART;TZID=Asia/Jerusalem:20271015T175100
 SUMMARY:כניסת שבת ‎17:51‎
-DESCRIPTION:באר שבע\, שבת ערב סוכות\nהדלקת נרות: 
- 17:51
+DESCRIPTION:באר שבע\, שבת סוכות\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2579,7 +2630,7 @@ UID:motzei-beer-sheva-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111050Z
 DTSTART;TZID=Asia/Jerusalem:20271016T184100
 SUMMARY:צאת שבת ‎18:41‎
-DESCRIPTION:באר שבע\, שבת ערב סוכות\nצאת שבת: 18:41
+DESCRIPTION:באר שבע\, שבת סוכות\nצאת שבת: 18:41
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2589,7 +2640,7 @@ UID:motzei-rt-beer-sheva-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111050Z
 DTSTART;TZID=Asia/Jerusalem:20271016T192000
 SUMMARY:צאת ר"ת ‎19:20‎
-DESCRIPTION:באר שבע\, שבת ערב סוכות\nצאת ר"ת: 19:20
+DESCRIPTION:באר שבע\, שבת סוכות\nצאת ר"ת: 19:20
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2599,12 +2650,12 @@ UID:parasha-beer-sheva-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111053Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
-SUMMARY:שבת ערב סוכות
-DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא ט״ו בתשרי\, חג הסוכות עצמו.\n\n
- מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
- 7&cal_city=IL-Be%27er%20Sheva
+SUMMARY:שבת סוכות
+DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת ערב סוכות. השם בכותרת נקבע 
+ לפי התאריך העברי ורצף הפרשות.\n\nמקור: https:/
+ /maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Be%
+ 27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2698,8 +2749,8 @@ UID:candles-beer-sheva-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111108Z
 DTSTART;TZID=Asia/Jerusalem:20271022T174400
 SUMMARY:כניסת שבת ‎17:44‎
-DESCRIPTION:באר שבע\, שבת סוכות ז׳ (הושענא רבה)\n
- הדלקת נרות: 17:44
+DESCRIPTION:באר שבע\, שבת שמיני עצרת ושמחת תורה\
+ nלפי מנהג המקום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2709,8 +2760,8 @@ UID:motzei-beer-sheva-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111108Z
 DTSTART;TZID=Asia/Jerusalem:20271023T183400
 SUMMARY:צאת שבת ‎18:34‎
-DESCRIPTION:באר שבע\, שבת סוכות ז׳ (הושענא רבה)\n
- צאת שבת: 18:34
+DESCRIPTION:באר שבע\, שבת שמיני עצרת ושמחת תורה\
+ nצאת שבת: 18:34
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2720,8 +2771,8 @@ UID:motzei-rt-beer-sheva-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111108Z
 DTSTART;TZID=Asia/Jerusalem:20271023T191200
 SUMMARY:צאת ר"ת ‎19:12‎
-DESCRIPTION:באר שבע\, שבת סוכות ז׳ (הושענא רבה)\n
- צאת ר"ת: 19:12
+DESCRIPTION:באר שבע\, שבת שמיני עצרת ושמחת תורה\
+ nצאת ר"ת: 19:12
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2731,12 +2782,12 @@ UID:parasha-beer-sheva-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111108Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
-SUMMARY:שבת סוכות ז׳ (הושענא רבה)
-DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא כ״ב בתשרי\, שמיני עצרת ושמחת 
- תורה.\n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10
- &cal_year=2027&cal_city=IL-Be%27er%20Sheva
+SUMMARY:שבת שמיני עצרת ושמחת תורה
+DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת סוכות ז׳ (הושענא רבה). השם ב
+ כותרת נקבע לפי התאריך העברי ורצף הפרשות.\
+ n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=
+ 2027&cal_city=IL-Be%27er%20Sheva
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2758,8 +2809,8 @@ UID:candles-beer-sheva-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111125Z
 DTSTART;TZID=Asia/Jerusalem:20271029T173700
 SUMMARY:כניסת שבת ‎17:37‎
-DESCRIPTION:באר שבע\, פרשת בראשית\nהדלקת נרות: 17:
- 37
+DESCRIPTION:באר שבע\, פרשת בראשית\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=10&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2826,7 +2877,8 @@ UID:candles-beer-sheva-20271105@maor-orhachaim.ics
 DTSTAMP:20261225T111147Z
 DTSTART;TZID=Asia/Jerusalem:20271105T163100
 SUMMARY:כניסת שבת ‎16:31‎
-DESCRIPTION:באר שבע\, פרשת נח\nהדלקת נרות: 16:31
+DESCRIPTION:באר שבע\, פרשת נח\nלפי מנהג המקום\, 20 
+ דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2869,7 +2921,8 @@ UID:candles-beer-sheva-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111201Z
 DTSTART;TZID=Asia/Jerusalem:20271112T162600
 SUMMARY:כניסת שבת ‎16:26‎
-DESCRIPTION:באר שבע\, פרשת לך־לך\nהדלקת נרות: 16:26
+DESCRIPTION:באר שבע\, פרשת לך־לך\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=11&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2912,7 +2965,8 @@ UID:candles-beer-sheva-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111219Z
 DTSTART;TZID=Asia/Jerusalem:20271119T162200
 SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:באר שבע\, פרשת וירא\nהדלקת נרות: 16:22
+DESCRIPTION:באר שבע\, פרשת וירא\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=11&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -2955,8 +3009,8 @@ UID:candles-beer-sheva-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111250Z
 DTSTART;TZID=Asia/Jerusalem:20271126T162000
 SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:באר שבע\, פרשת חיי שרה\nהדלקת נרות: 16
- :20
+DESCRIPTION:באר שבע\, פרשת חיי שרה\nלפי מנהג המק
+ ום\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=11&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -3023,8 +3077,8 @@ UID:candles-beer-sheva-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111303Z
 DTSTART;TZID=Asia/Jerusalem:20271203T161900
 SUMMARY:כניסת שבת ‎16:19‎
-DESCRIPTION:באר שבע\, פרשת תולדות\nהדלקת נרות: 16:
- 19
+DESCRIPTION:באר שבע\, פרשת תולדות\nלפי מנהג המקו
+ ם\, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -3067,7 +3121,8 @@ UID:candles-beer-sheva-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111322Z
 DTSTART;TZID=Asia/Jerusalem:20271210T162000
 SUMMARY:כניסת שבת ‎16:20‎
-DESCRIPTION:באר שבע\, פרשת ויצא\nהדלקת נרות: 16:20
+DESCRIPTION:באר שבע\, פרשת ויצא\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -3110,7 +3165,8 @@ UID:candles-beer-sheva-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111337Z
 DTSTART;TZID=Asia/Jerusalem:20271217T162200
 SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:באר שבע\, פרשת וישלח\nהדלקת נרות: 16:22
+DESCRIPTION:באר שבע\, פרשת וישלח\nלפי מנהג המקום
+ \, 20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -3153,7 +3209,8 @@ UID:candles-beer-sheva-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111354Z
 DTSTART;TZID=Asia/Jerusalem:20271224T162500
 SUMMARY:כניסת שבת ‎16:25‎
-DESCRIPTION:באר שבע\, פרשת וישב\nהדלקת נרות: 16:25
+DESCRIPTION:באר שבע\, פרשת וישב\nלפי מנהג המקום\,
+  20 דקות לפני השקיעה.
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
@@ -3200,6 +3257,18 @@ SUMMARY:חנוכה א׳
 DESCRIPTION:באר שבע\, כ״ה בְּכִסְלֵו תשפ״ח\nנקב
  ע לפי התאריך העברי שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-2-beer-sheva-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:חנוכה ב׳
+DESCRIPTION:באר שבע\, כ״ו בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT

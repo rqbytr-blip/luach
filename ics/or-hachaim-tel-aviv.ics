@@ -211,7 +211,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:תל אביב\, ט״ז בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
  ity=IL-Tel%20Aviv
@@ -245,18 +245,6 @@ SUMMARY:סוף זמן תפילה ‎10:00‎
 DESCRIPTION:תל אביב\, ט״ז בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:תל אביב\, ט״ז בְּטֵבֵת תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (20.12 עד 26.12): ‎5:40-43‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=25&cal_month=12&cal_year=2026&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1255,7 +1243,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:תל אביב\, כ״ג בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -1289,18 +1277,6 @@ SUMMARY:סוף זמן תפילה ‎10:03‎
 DESCRIPTION:תל אביב\, כ״ג בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;TZID=Asia/Jerusalem:20270102T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:תל אביב\, כ״ג בְּטֵבֵת תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (27.12 עד 2.1): ‎5:43-45‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=26&cal_month=12&cal_year=2026&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2299,7 +2275,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T170700
-SUMMARY:צאת הכוכבים ‎17:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:07‎
 DESCRIPTION:תל אביב\, א׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -2333,18 +2309,6 @@ SUMMARY:סוף זמן תפילה ‎10:05‎
 DESCRIPTION:תל אביב\, א׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;TZID=Asia/Jerusalem:20270109T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:תל אביב\, א׳ בִּשְׁבָט תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (3.1 עד 9.1): ‎5:45-45‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3343,7 +3307,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105628Z
 DTSTART;TZID=Asia/Jerusalem:20270116T171300
-SUMMARY:צאת הכוכבים ‎17:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:13‎
 DESCRIPTION:תל אביב\, ח׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -3377,18 +3341,6 @@ SUMMARY:סוף זמן תפילה ‎10:06‎
 DESCRIPTION:תל אביב\, ח׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105628Z
-DTSTART;TZID=Asia/Jerusalem:20270116T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:תל אביב\, ח׳ בִּשְׁבָט תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (10.1 עד 16.1): ‎5:45-44‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=9&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4387,7 +4339,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105641Z
 DTSTART;TZID=Asia/Jerusalem:20270123T172000
-SUMMARY:צאת הכוכבים ‎17:20‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:20‎
 DESCRIPTION:תל אביב\, ט״ו בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -4421,18 +4373,6 @@ SUMMARY:סוף זמן תפילה ‎10:07‎
 DESCRIPTION:תל אביב\, ט״ו בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105641Z
-DTSTART;TZID=Asia/Jerusalem:20270123T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:תל אביב\, ט״ו בִּשְׁבָט תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (17.1 עד 23.1): ‎5:43-41‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5431,7 +5371,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105704Z
 DTSTART;TZID=Asia/Jerusalem:20270130T172600
-SUMMARY:צאת הכוכבים ‎17:26‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:26‎
 DESCRIPTION:תל אביב\, כ״ב בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -5465,18 +5405,6 @@ SUMMARY:סוף זמן תפילה ‎10:07‎
 DESCRIPTION:תל אביב\, כ״ב בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105704Z
-DTSTART;TZID=Asia/Jerusalem:20270130T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
-DESCRIPTION:תל אביב\, כ״ב בִּשְׁבָט תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (24.1 עד 30.1): ‎5:40-36‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6475,7 +6403,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105732Z
 DTSTART;TZID=Asia/Jerusalem:20270206T173300
-SUMMARY:צאת הכוכבים ‎17:33‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:33‎
 DESCRIPTION:תל אביב\, כ״ט בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -6509,18 +6437,6 @@ SUMMARY:סוף זמן תפילה ‎10:06‎
 DESCRIPTION:תל אביב\, כ״ט בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105732Z
-DTSTART;TZID=Asia/Jerusalem:20270206T053100
-SUMMARY:זמן טלית ותפילין ‎5:31‎
-DESCRIPTION:תל אביב\, כ״ט בִּשְׁבָט תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (31.1 עד 6.2): ‎5:36-31‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=30&cal_month=1&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7519,7 +7435,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
 DTSTART;TZID=Asia/Jerusalem:20270213T173900
-SUMMARY:צאת הכוכבים ‎17:39‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:39‎
 DESCRIPTION:תל אביב\, ו׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -7553,18 +7469,6 @@ SUMMARY:סוף זמן תפילה ‎10:04‎
 DESCRIPTION:תל אביב\, ו׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270213T052400
-SUMMARY:זמן טלית ותפילין ‎5:24‎
-DESCRIPTION:תל אביב\, ו׳ בַּאֲדָר א׳ תשפ״ז\nבלוח
-  מופיע טווח לכל השבוע (7.2 עד 13.2): ‎5:30-24‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8563,7 +8467,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105814Z
 DTSTART;TZID=Asia/Jerusalem:20270220T174500
-SUMMARY:צאת הכוכבים ‎17:45‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:45‎
 DESCRIPTION:תל אביב\, י״ג בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -8597,18 +8501,6 @@ SUMMARY:סוף זמן תפילה ‎10:02‎
 DESCRIPTION:תל אביב\, י״ג בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105814Z
-DTSTART;TZID=Asia/Jerusalem:20270220T051600
-SUMMARY:זמן טלית ותפילין ‎5:16‎
-DESCRIPTION:תל אביב\, י״ג בַּאֲדָר א׳ תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (14.2 עד 20.2): ‎5:23-16‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9607,7 +9499,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T175100
-SUMMARY:צאת הכוכבים ‎17:51‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:51‎
 DESCRIPTION:תל אביב\, כ׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -9641,18 +9533,6 @@ SUMMARY:סוף זמן תפילה ‎9:58‎
 DESCRIPTION:תל אביב\, כ׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105833Z
-DTSTART;TZID=Asia/Jerusalem:20270227T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:תל אביב\, כ׳ בַּאֲדָר א׳ תשפ״ז\nבלוח
-  מופיע טווח לכל השבוע (21.2 עד 27.2): ‎5:14-07‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10651,7 +10531,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105847Z
 DTSTART;TZID=Asia/Jerusalem:20270306T175700
-SUMMARY:צאת הכוכבים ‎17:57‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:57‎
 DESCRIPTION:תל אביב\, כ״ז בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -10685,18 +10565,6 @@ SUMMARY:סוף זמן תפילה ‎9:55‎
 DESCRIPTION:תל אביב\, כ״ז בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105847Z
-DTSTART;TZID=Asia/Jerusalem:20270306T045700
-SUMMARY:זמן טלית ותפילין ‎4:57‎
-DESCRIPTION:תל אביב\, כ״ז בַּאֲדָר א׳ תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (28.2 עד 6.3): ‎5:05-57‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=2&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -11695,7 +11563,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105914Z
 DTSTART;TZID=Asia/Jerusalem:20270313T180200
-SUMMARY:צאת הכוכבים ‎18:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:02‎
 DESCRIPTION:תל אביב\, ד׳ בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -11729,18 +11597,6 @@ SUMMARY:סוף זמן תפילה ‎9:51‎
 DESCRIPTION:תל אביב\, ד׳ בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105914Z
-DTSTART;TZID=Asia/Jerusalem:20270313T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:תל אביב\, ד׳ בַּאֲדָר ב׳ תשפ״ז\nבלוח
-  מופיע טווח לכל השבוע (7.3 עד 13.3): ‎4:56-47‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12739,7 +12595,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105929Z
 DTSTART;TZID=Asia/Jerusalem:20270320T180700
-SUMMARY:צאת הכוכבים ‎18:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:07‎
 DESCRIPTION:תל אביב\, י״א בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -12773,18 +12629,6 @@ SUMMARY:סוף זמן תפילה ‎9:46‎
 DESCRIPTION:תל אביב\, י״א בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105929Z
-DTSTART;TZID=Asia/Jerusalem:20270320T043800
-SUMMARY:זמן טלית ותפילין ‎4:38‎
-DESCRIPTION:תל אביב\, י״א בַּאֲדָר ב׳ תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (14.3 עד 20.3): ‎4:46-38‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13793,7 +13637,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105955Z
 DTSTART;TZID=Asia/Jerusalem:20270327T191200
-SUMMARY:צאת הכוכבים ‎19:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:12‎
 DESCRIPTION:תל אביב\, י״ח בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -13827,20 +13671,6 @@ SUMMARY:סוף זמן תפילה ‎10:42‎
 DESCRIPTION:תל אביב\, י״ח בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105955Z
-DTSTART;TZID=Asia/Jerusalem:20270327T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:תל אביב\, י״ח בַּאֲדָר ב׳ תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (21.3 עד 27.3): ‎4:36-27‎\n
- הדקה ליום זה היא הדקה שבלוח.\nהטווח בלוח נ
- קוב בשעון שלפני מעבר השעון באותו שבוע. הא
- ירוע לפי השעון שנוהג ביום זה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -14847,7 +14677,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110020Z
 DTSTART;TZID=Asia/Jerusalem:20270403T191700
-SUMMARY:צאת הכוכבים ‎19:17‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:17‎
 DESCRIPTION:תל אביב\, כ״ה בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -14881,18 +14711,6 @@ SUMMARY:סוף זמן תפילה ‎10:38‎
 DESCRIPTION:תל אביב\, כ״ה בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110020Z
-DTSTART;TZID=Asia/Jerusalem:20270403T051700
-SUMMARY:זמן טלית ותפילין ‎5:17‎
-DESCRIPTION:תל אביב\, כ״ה בַּאֲדָר ב׳ תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (28.3 עד 3.4): ‎5:26-17‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=3&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -15891,7 +15709,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
 DTSTART;TZID=Asia/Jerusalem:20270410T192300
-SUMMARY:צאת הכוכבים ‎19:23‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:23‎
 DESCRIPTION:תל אביב\, ג׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -15925,18 +15743,6 @@ SUMMARY:סוף זמן תפילה ‎10:33‎
 DESCRIPTION:תל אביב\, ג׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270410T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:תל אביב\, ג׳ בְּנִיסָן תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (4.4 עד 10.4): ‎5:16-07‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=3&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -16935,7 +16741,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110122Z
 DTSTART;TZID=Asia/Jerusalem:20270417T192800
-SUMMARY:צאת הכוכבים ‎19:28‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:28‎
 DESCRIPTION:תל אביב\, י׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -16969,18 +16775,6 @@ SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:תל אביב\, י׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110122Z
-DTSTART;TZID=Asia/Jerusalem:20270417T045700
-SUMMARY:זמן טלית ותפילין ‎4:57‎
-DESCRIPTION:תל אביב\, י׳ בְּנִיסָן תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (11.4 עד 17.4): ‎5:06-57‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=10&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -17675,7 +17469,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110134Z
 DTSTART;TZID=Asia/Jerusalem:20270422T193100
-SUMMARY:צאת הכוכבים ‎19:31‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:31‎
 DESCRIPTION:תל אביב\, ט״ו בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -17709,20 +17503,6 @@ SUMMARY:סוף זמן תפילה ‎10:27‎
 DESCRIPTION:תל אביב\, ט״ו בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270422@maor-orhachaim.ics
-DTSTAMP:20261225T110134Z
-DTSTART;TZID=Asia/Jerusalem:20270422T045100
-SUMMARY:זמן טלית ותפילין ‎4:51‎
-DESCRIPTION:תל אביב\, ט״ו בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (18.4 עד 24.4): ‎4:56-48‎\nה
- דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
- עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
- יתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -17864,20 +17644,6 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270423T045000
-SUMMARY:זמן טלית ותפילין ‎4:50‎
-DESCRIPTION:תל אביב\, ט״ז בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (18.4 עד 24.4): ‎4:56-48‎\nה
- דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
- עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
- יתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110135Z
 DTSTART;TZID=Asia/Jerusalem:20270423T123900
@@ -17979,7 +17745,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110135Z
 DTSTART;TZID=Asia/Jerusalem:20270424T193300
-SUMMARY:צאת הכוכבים ‎19:33‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:33‎
 DESCRIPTION:תל אביב\, י״ז בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -18013,18 +17779,6 @@ SUMMARY:סוף זמן תפילה ‎10:26‎
 DESCRIPTION:תל אביב\, י״ז בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270424T044800
-SUMMARY:זמן טלית ותפילין ‎4:48‎
-DESCRIPTION:תל אביב\, י״ז בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (18.4 עד 24.4): ‎4:56-48‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -18158,18 +17912,6 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20270425@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270425T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:תל אביב\, י״ח בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (25.4 עד 1.5): ‎4:47-40‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270425@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270425T123900
@@ -18297,20 +18039,6 @@ SUMMARY:סוף זמן תפילה ‎10:25‎
 DESCRIPTION:תל אביב\, י״ט בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270426@maor-orhachaim.ics
-DTSTAMP:20261225T110142Z
-DTSTART;TZID=Asia/Jerusalem:20270426T044600
-SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:תל אביב\, י״ט בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (25.4 עד 1.5): ‎4:47-40‎\nהד
- קה ליום זה אינה מופיעה בלוח. היא חושבה בע
- זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
- תכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -18452,20 +18180,6 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T044500
-SUMMARY:זמן טלית ותפילין ‎4:45‎
-DESCRIPTION:תל אביב\, כ׳ בְּנִיסָן תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (25.4 עד 1.5): ‎4:47-40‎\nהדק
- ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
- רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
- כן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T123800
@@ -18567,7 +18281,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270428T193600
-SUMMARY:צאת הכוכבים ‎19:36‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:36‎
 DESCRIPTION:תל אביב\, כ״א בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -18601,20 +18315,6 @@ SUMMARY:סוף זמן תפילה ‎10:24‎
 DESCRIPTION:תל אביב\, כ״א בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270428@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270428T044400
-SUMMARY:זמן טלית ותפילין ‎4:44‎
-DESCRIPTION:תל אביב\, כ״א בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (25.4 עד 1.5): ‎4:47-40‎\nהד
- קה ליום זה אינה מופיעה בלוח. היא חושבה בע
- זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
- תכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19023,7 +18723,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110156Z
 DTSTART;TZID=Asia/Jerusalem:20270501T193800
-SUMMARY:צאת הכוכבים ‎19:38‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:38‎
 DESCRIPTION:תל אביב\, כ״ד בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -19057,18 +18757,6 @@ SUMMARY:סוף זמן תפילה ‎10:23‎
 DESCRIPTION:תל אביב\, כ״ד בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110156Z
-DTSTART;TZID=Asia/Jerusalem:20270501T044000
-SUMMARY:זמן טלית ותפילין ‎4:40‎
-DESCRIPTION:תל אביב\, כ״ד בְּנִיסָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (25.4 עד 1.5): ‎4:47-40‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -20067,7 +19755,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
 DTSTART;TZID=Asia/Jerusalem:20270508T194300
-SUMMARY:צאת הכוכבים ‎19:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:43‎
 DESCRIPTION:תל אביב\, א׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -20101,18 +19789,6 @@ SUMMARY:סוף זמן תפילה ‎10:20‎
 DESCRIPTION:תל אביב\, א׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270508T043300
-SUMMARY:זמן טלית ותפילין ‎4:33‎
-DESCRIPTION:תל אביב\, א׳ בְּאִיָיר תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (2.5 עד 8.5): ‎4:39-33‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=1&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -21111,7 +20787,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
 DTSTART;TZID=Asia/Jerusalem:20270515T194800
-SUMMARY:צאת הכוכבים ‎19:48‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:48‎
 DESCRIPTION:תל אביב\, ח׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -21145,18 +20821,6 @@ SUMMARY:סוף זמן תפילה ‎10:18‎
 DESCRIPTION:תל אביב\, ח׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270515T042700
-SUMMARY:זמן טלית ותפילין ‎4:27‎
-DESCRIPTION:תל אביב\, ח׳ בְּאִיָיר תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (9.5 עד 15.5): ‎4:32-27‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -22155,7 +21819,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110300Z
 DTSTART;TZID=Asia/Jerusalem:20270522T195300
-SUMMARY:צאת הכוכבים ‎19:53‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:53‎
 DESCRIPTION:תל אביב\, ט״ו בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -22189,18 +21853,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:תל אביב\, ט״ו בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110300Z
-DTSTART;TZID=Asia/Jerusalem:20270522T042200
-SUMMARY:זמן טלית ותפילין ‎4:22‎
-DESCRIPTION:תל אביב\, ט״ו בְּאִיָיר תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (16.5 עד 22.5): ‎4:26-22‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=15&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -23199,7 +22851,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T195800
-SUMMARY:צאת הכוכבים ‎19:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:58‎
 DESCRIPTION:תל אביב\, כ״ב בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -23233,18 +22885,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:תל אביב\, כ״ב בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T041800
-SUMMARY:זמן טלית ותפילין ‎4:18‎
-DESCRIPTION:תל אביב\, כ״ב בְּאִיָיר תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (23.5 עד 29.5): ‎4:21-18‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -24243,7 +23883,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T200200
-SUMMARY:צאת הכוכבים ‎20:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:02‎
 DESCRIPTION:תל אביב\, כ״ט בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -24277,18 +23917,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:תל אביב\, כ״ט בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110339Z
-DTSTART;TZID=Asia/Jerusalem:20270605T041600
-SUMMARY:זמן טלית ותפילין ‎4:16‎
-DESCRIPTION:תל אביב\, כ״ט בְּאִיָיר תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (30.5 עד 5.6): ‎4:18-16‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=29&cal_month=5&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -25172,20 +24800,6 @@ URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270611T041500
-SUMMARY:זמן טלית ותפילין ‎4:15‎
-DESCRIPTION:תל אביב\, ו׳ בְּסִיוָן תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (6.6 עד 12.6): ‎4:15-15‎\nהדק
- ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
- רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
- כן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110352Z
 DTSTART;TZID=Asia/Jerusalem:20270611T124000
@@ -25287,7 +24901,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110355Z
 DTSTART;TZID=Asia/Jerusalem:20270612T200500
-SUMMARY:צאת הכוכבים ‎20:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:05‎
 DESCRIPTION:תל אביב\, ז׳ בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -25321,18 +24935,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:תל אביב\, ז׳ בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110355Z
-DTSTART;TZID=Asia/Jerusalem:20270612T041500
-SUMMARY:זמן טלית ותפילין ‎4:15‎
-DESCRIPTION:תל אביב\, ז׳ בְּסִיוָן תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (6.6 עד 12.6): ‎4:15-15‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -26331,7 +25933,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T200700
-SUMMARY:צאת הכוכבים ‎20:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:07‎
 DESCRIPTION:תל אביב\, י״ד בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -26365,18 +25967,6 @@ SUMMARY:סוף זמן תפילה ‎10:19‎
 DESCRIPTION:תל אביב\, י״ד בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T041500
-SUMMARY:זמן טלית ותפילין ‎4:15‎
-DESCRIPTION:תל אביב\, י״ד בְּסִיוָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (13.6 עד 19.6): ‎4:15-15‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -27375,7 +26965,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110432Z
 DTSTART;TZID=Asia/Jerusalem:20270626T200800
-SUMMARY:צאת הכוכבים ‎20:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:08‎
 DESCRIPTION:תל אביב\, כ״א בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -27409,18 +26999,6 @@ SUMMARY:סוף זמן תפילה ‎10:20‎
 DESCRIPTION:תל אביב\, כ״א בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110432Z
-DTSTART;TZID=Asia/Jerusalem:20270626T041700
-SUMMARY:זמן טלית ותפילין ‎4:17‎
-DESCRIPTION:תל אביב\, כ״א בְּסִיוָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (20.6 עד 26.6): ‎4:15-17‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=19&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -28419,7 +27997,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
 DTSTART;TZID=Asia/Jerusalem:20270703T200900
-SUMMARY:צאת הכוכבים ‎20:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:09‎
 DESCRIPTION:תל אביב\, כ״ח בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -28453,18 +28031,6 @@ SUMMARY:סוף זמן תפילה ‎10:22‎
 DESCRIPTION:תל אביב\, כ״ח בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270703T042000
-SUMMARY:זמן טלית ותפילין ‎4:20‎
-DESCRIPTION:תל אביב\, כ״ח בְּסִיוָן תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (27.6 עד 3.7): ‎4:17-20‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=26&cal_month=6&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -29463,7 +29029,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T200700
-SUMMARY:צאת הכוכבים ‎20:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:07‎
 DESCRIPTION:תל אביב\, ה׳ בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -29497,18 +29063,6 @@ SUMMARY:סוף זמן תפילה ‎10:24‎
 DESCRIPTION:תל אביב\, ה׳ בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:תל אביב\, ה׳ בְּתַמּוּז תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (4.7 עד 10.7): ‎4:20-23‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=3&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30507,7 +30061,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110532Z
 DTSTART;TZID=Asia/Jerusalem:20270717T200500
-SUMMARY:צאת הכוכבים ‎20:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:05‎
 DESCRIPTION:תל אביב\, י״ב בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -30541,18 +30095,6 @@ SUMMARY:סוף זמן תפילה ‎10:26‎
 DESCRIPTION:תל אביב\, י״ב בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110532Z
-DTSTART;TZID=Asia/Jerusalem:20270717T042800
-SUMMARY:זמן טלית ותפילין ‎4:28‎
-DESCRIPTION:תל אביב\, י״ב בְּתַמּוּז תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (11.7 עד 17.7): ‎4:24-28‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=10&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31551,7 +31093,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110600Z
 DTSTART;TZID=Asia/Jerusalem:20270724T200100
-SUMMARY:צאת הכוכבים ‎20:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:01‎
 DESCRIPTION:תל אביב\, י״ט בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -31585,18 +31127,6 @@ SUMMARY:סוף זמן תפילה ‎10:27‎
 DESCRIPTION:תל אביב\, י״ט בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110600Z
-DTSTART;TZID=Asia/Jerusalem:20270724T043300
-SUMMARY:זמן טלית ותפילין ‎4:33‎
-DESCRIPTION:תל אביב\, י״ט בְּתַמּוּז תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (18.7 עד 24.7): ‎4:29-33‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32595,7 +32125,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
 DTSTART;TZID=Asia/Jerusalem:20270731T195600
-SUMMARY:צאת הכוכבים ‎19:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:56‎
 DESCRIPTION:תל אביב\, כ״ו בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -32629,18 +32159,6 @@ SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:תל אביב\, כ״ו בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270731T043800
-SUMMARY:זמן טלית ותפילין ‎4:38‎
-DESCRIPTION:תל אביב\, כ״ו בְּתַמּוּז תשפ״ז\nבלו
- ח מופיע טווח לכל השבוע (25.7 עד 31.7): ‎4:34-38‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=24&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -33639,7 +33157,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110654Z
 DTSTART;TZID=Asia/Jerusalem:20270807T195000
-SUMMARY:צאת הכוכבים ‎19:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:50‎
 DESCRIPTION:תל אביב\, ד׳ בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -33673,18 +33191,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:תל אביב\, ד׳ בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110654Z
-DTSTART;TZID=Asia/Jerusalem:20270807T044400
-SUMMARY:זמן טלית ותפילין ‎4:44‎
-DESCRIPTION:תל אביב\, ד׳ בְּאָב תשפ״ז\nבלוח מופי
- ע טווח לכל השבוע (1.8 עד 7.8): ‎4:39-44‎\nהדקה לי
- ום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=31&cal_month=7&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -34424,7 +33930,8 @@ DESCRIPTION:תל אביב\, ט׳ בְּאָב תשפ״ז\nבלוח מופי
  ע טווח לכל השבוע (8.8 עד 14.8): ‎4:45-50‎\nהדקה ל
  יום זה אינה מופיעה בלוח. היא חושבה בעזרת 
  בינה מלאכותית\, בתוך הטווח שבלוח\, וייתכן 
- הפרש של דקה.
+ הפרש של דקה.\nתשעה באב: יש נוהגים להניח תפ
+ ילין רק במנחה.
 URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
  D7%9D/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
@@ -34683,7 +34190,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T194300
-SUMMARY:צאת הכוכבים ‎19:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:43‎
 DESCRIPTION:תל אביב\, י״א בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -34717,18 +34224,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, י״א בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T045000
-SUMMARY:זמן טלית ותפילין ‎4:50‎
-DESCRIPTION:תל אביב\, י״א בְּאָב תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (8.8 עד 14.8): ‎4:45-50‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -35727,7 +35222,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110736Z
 DTSTART;TZID=Asia/Jerusalem:20270821T193500
-SUMMARY:צאת הכוכבים ‎19:35‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:35‎
 DESCRIPTION:תל אביב\, י״ח בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -35761,18 +35256,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, י״ח בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110736Z
-DTSTART;TZID=Asia/Jerusalem:20270821T045500
-SUMMARY:זמן טלית ותפילין ‎4:55‎
-DESCRIPTION:תל אביב\, י״ח בְּאָב תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (15.8 עד 21.8): ‎4:50-55‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -36771,7 +36254,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110804Z
 DTSTART;TZID=Asia/Jerusalem:20270828T192700
-SUMMARY:צאת הכוכבים ‎19:27‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:27‎
 DESCRIPTION:תל אביב\, כ״ה בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -36805,18 +36288,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, כ״ה בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110804Z
-DTSTART;TZID=Asia/Jerusalem:20270828T050100
-SUMMARY:זמן טלית ותפילין ‎5:01‎
-DESCRIPTION:תל אביב\, כ״ה בְּאָב תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (22.8 עד 28.8): ‎4:56-01‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=21&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37815,7 +37286,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T191800
-SUMMARY:צאת הכוכבים ‎19:18‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:18‎
 DESCRIPTION:תל אביב\, ב׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
@@ -37849,18 +37320,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ב׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110818Z
-DTSTART;TZID=Asia/Jerusalem:20270904T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:תל אביב\, ב׳ בֶּאֱלוּל תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (29.8 עד 4.9): ‎5:02-07‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38859,7 +38318,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110856Z
 DTSTART;TZID=Asia/Jerusalem:20270911T190800
-SUMMARY:צאת הכוכבים ‎19:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:08‎
 DESCRIPTION:תל אביב\, ט׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -38893,18 +38352,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ט׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110856Z
-DTSTART;TZID=Asia/Jerusalem:20270911T051200
-SUMMARY:זמן טלית ותפילין ‎5:12‎
-DESCRIPTION:תל אביב\, ט׳ בֶּאֱלוּל תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (5.9 עד 11.9): ‎5:07-12‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=4&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39903,7 +39350,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T185900
-SUMMARY:צאת הכוכבים ‎18:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:59‎
 DESCRIPTION:תל אביב\, ט״ז בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -39937,18 +39384,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ט״ז בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110939Z
-DTSTART;TZID=Asia/Jerusalem:20270918T051800
-SUMMARY:זמן טלית ותפילין ‎5:18‎
-DESCRIPTION:תל אביב\, ט״ז בֶּאֱלוּל תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (12.9 עד 18.9): ‎5:13-18‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40947,7 +40382,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110953Z
 DTSTART;TZID=Asia/Jerusalem:20270925T184900
-SUMMARY:צאת הכוכבים ‎18:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:49‎
 DESCRIPTION:תל אביב\, כ״ג בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -40981,18 +40416,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, כ״ג בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110953Z
-DTSTART;TZID=Asia/Jerusalem:20270925T052300
-SUMMARY:זמן טלית ותפילין ‎5:23‎
-DESCRIPTION:תל אביב\, כ״ג בֶּאֱלוּל תשפ״ז\nבלוח 
- מופיע טווח לכל השבוע (19.9 עד 25.9): ‎5:18-23‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=18&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -41991,7 +41414,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111017Z
 DTSTART;TZID=Asia/Jerusalem:20271002T184000
-SUMMARY:צאת הכוכבים ‎18:40‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:40‎
 DESCRIPTION:תל אביב\, א׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -42025,18 +41448,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, א׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111017Z
-DTSTART;TZID=Asia/Jerusalem:20271002T052900
-SUMMARY:זמן טלית ותפילין ‎5:29‎
-DESCRIPTION:תל אביב\, א׳ בְּתִשְׁרֵי תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (26.9 עד 2.10): ‎5:24-29‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=25&cal_month=9&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -42133,7 +41544,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111020Z
 DTSTART;TZID=Asia/Jerusalem:20271003T183900
-SUMMARY:צאת הכוכבים ‎18:39‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎18:39‎
 DESCRIPTION:תל אביב\, ב׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -42167,18 +41578,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ב׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271003@maor-orhachaim.ics
-DTSTAMP:20261225T111020Z
-DTSTART;TZID=Asia/Jerusalem:20271003T053000
-SUMMARY:זמן טלית ותפילין ‎5:30‎
-DESCRIPTION:תל אביב\, ב׳ בְּתִשְׁרֵי תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (3.10 עד 9.10): ‎5:30-35‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43035,7 +42434,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T183100
-SUMMARY:צאת הכוכבים ‎18:31‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:31‎
 DESCRIPTION:תל אביב\, ח׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -43069,18 +42468,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ח׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T053500
-SUMMARY:זמן טלית ותפילין ‎5:35‎
-DESCRIPTION:תל אביב\, ח׳ בְּתִשְׁרֵי תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (3.10 עד 9.10): ‎5:30-35‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43319,7 +42706,8 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111040Z
 DTSTART;TZID=Asia/Jerusalem:20271011T182800
-SUMMARY:צאת הכוכבים ‎18:28‎
+SUMMARY:צאת הכוכבים (לפני צאת יום הכיפורים) ‎
+ 18:28‎
 DESCRIPTION:תל אביב\, י׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -43353,20 +42741,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, י׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271011@maor-orhachaim.ics
-DTSTAMP:20261225T111040Z
-DTSTART;TZID=Asia/Jerusalem:20271011T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
-DESCRIPTION:תל אביב\, י׳ בְּתִשְׁרֵי תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (10.10 עד 16.10): ‎5:36-41‎
- \nהדקה ליום זה אינה מופיעה בלוח. היא חושבה
-  בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, 
- וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44079,7 +43453,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111054Z
 DTSTART;TZID=Asia/Jerusalem:20271016T182200
-SUMMARY:צאת הכוכבים ‎18:22‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:22‎
 DESCRIPTION:תל אביב\, ט״ו בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -44113,18 +43487,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:תל אביב\, ט״ו בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111054Z
-DTSTART;TZID=Asia/Jerusalem:20271016T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:תל אביב\, ט״ו בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (10.10 עד 16.10): ‎5:36-41
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44258,18 +43620,6 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20271017@maor-orhachaim.ics
-DTSTAMP:20261225T111100Z
-DTSTART;TZID=Asia/Jerusalem:20271017T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:תל אביב\, ט״ז בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271017@maor-orhachaim.ics
 DTSTAMP:20261225T111100Z
 DTSTART;TZID=Asia/Jerusalem:20271017T122600
@@ -44397,20 +43747,6 @@ SUMMARY:סוף זמן תפילה ‎10:32‎
 DESCRIPTION:תל אביב\, י״ז בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271018@maor-orhachaim.ics
-DTSTAMP:20261225T111102Z
-DTSTART;TZID=Asia/Jerusalem:20271018T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:תל אביב\, י״ז בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
- בה בעזרת בינה מלאכותית\, בתוך הטווח שבלוח
- \, וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44552,20 +43888,6 @@ URL:https://maor.orhachaim.org/?cal_day=19&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20271019@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271019T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:תל אביב\, י״ח בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
- בה בעזרת בינה מלאכותית\, בתוך הטווח שבלוח
- \, וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271019@maor-orhachaim.ics
 DTSTAMP:20261225T111103Z
 DTSTART;TZID=Asia/Jerusalem:20271019T122600
@@ -44701,20 +44023,6 @@ SUMMARY:סוף זמן תפילה ‎10:32‎
 DESCRIPTION:תל אביב\, י״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271020@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271020T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:תל אביב\, י״ט בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
- בה בעזרת בינה מלאכותית\, בתוך הטווח שבלוח
- \, וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44856,20 +44164,6 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20271021@maor-orhachaim.ics
-DTSTAMP:20261225T111106Z
-DTSTART;TZID=Asia/Jerusalem:20271021T054600
-SUMMARY:זמן טלית ותפילין ‎5:46‎
-DESCRIPTION:תל אביב\, כ׳ בְּתִשְׁרֵי תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48‎
- \nהדקה ליום זה אינה מופיעה בלוח. היא חושבה
-  בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, 
- וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111106Z
 DTSTART;TZID=Asia/Jerusalem:20271021T122500
@@ -45008,20 +44302,6 @@ URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-tel-aviv-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111111Z
-DTSTART;TZID=Asia/Jerusalem:20271022T054700
-SUMMARY:זמן טלית ותפילין ‎5:47‎
-DESCRIPTION:תל אביב\, כ״א בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה אינה מופיעה בלוח. היא חוש
- בה בעזרת בינה מלאכותית\, בתוך הטווח שבלוח
- \, וייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-tel-aviv-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111111Z
 DTSTART;TZID=Asia/Jerusalem:20271022T122500
@@ -45123,7 +44403,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111114Z
 DTSTART;TZID=Asia/Jerusalem:20271023T181400
-SUMMARY:צאת הכוכבים ‎18:14‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:14‎
 DESCRIPTION:תל אביב\, כ״ב בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -45157,18 +44437,6 @@ SUMMARY:סוף זמן תפילה ‎10:32‎
 DESCRIPTION:תל אביב\, כ״ב בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111114Z
-DTSTART;TZID=Asia/Jerusalem:20271023T054800
-SUMMARY:זמן טלית ותפילין ‎5:48‎
-DESCRIPTION:תל אביב\, כ״ב בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:42-48
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46167,7 +45435,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T180700
-SUMMARY:צאת הכוכבים ‎18:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:07‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -46201,18 +45469,6 @@ SUMMARY:סוף זמן תפילה ‎10:34‎
 DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111134Z
-DTSTART;TZID=Asia/Jerusalem:20271030T055400
-SUMMARY:זמן טלית ותפילין ‎5:54‎
-DESCRIPTION:תל אביב\, כ״ט בְּתִשְׁרֵי תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (24.10 עד 30.10): ‎5:48-54
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=23&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -47211,7 +46467,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:תל אביב\, ו׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -47245,18 +46501,6 @@ SUMMARY:סוף זמן תפילה ‎9:35‎
 DESCRIPTION:תל אביב\, ו׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111153Z
-DTSTART;TZID=Asia/Jerusalem:20271106T050100
-SUMMARY:זמן טלית ותפילין ‎5:01‎
-DESCRIPTION:תל אביב\, ו׳ בְּחֶשְׁוָן תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (31.10 עד 6.11): ‎4:55-01‎\
- nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=30&cal_month=10&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -48255,7 +47499,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111208Z
 DTSTART;TZID=Asia/Jerusalem:20271113T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:תל אביב\, י״ג בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -48289,18 +47533,6 @@ SUMMARY:סוף זמן תפילה ‎9:38‎
 DESCRIPTION:תל אביב\, י״ג בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111208Z
-DTSTART;TZID=Asia/Jerusalem:20271113T050800
-SUMMARY:זמן טלית ותפילין ‎5:08‎
-DESCRIPTION:תל אביב\, י״ג בְּחֶשְׁוָן תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (7.11 עד 13.11): ‎5:02-08
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=11&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -49299,7 +48531,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111231Z
 DTSTART;TZID=Asia/Jerusalem:20271120T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:תל אביב\, כ׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -49333,18 +48565,6 @@ SUMMARY:סוף זמן תפילה ‎9:41‎
 DESCRIPTION:תל אביב\, כ׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111231Z
-DTSTART;TZID=Asia/Jerusalem:20271120T051500
-SUMMARY:זמן טלית ותפילין ‎5:15‎
-DESCRIPTION:תל אביב\, כ׳ בְּחֶשְׁוָן תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (14.11 עד 20.11): ‎5:09-15‎
- \nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=11&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -50343,7 +49563,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111255Z
 DTSTART;TZID=Asia/Jerusalem:20271127T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:תל אביב\, כ״ז בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -50377,18 +49597,6 @@ SUMMARY:סוף זמן תפילה ‎9:44‎
 DESCRIPTION:תל אביב\, כ״ז בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111255Z
-DTSTART;TZID=Asia/Jerusalem:20271127T052200
-SUMMARY:זמן טלית ותפילין ‎5:22‎
-DESCRIPTION:תל אביב\, כ״ז בְּחֶשְׁוָן תשפ״ח\nבל
- וח מופיע טווח לכל השבוע (21.11 עד 27.11): ‎5:16-22
- ‎\nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=11&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -51387,7 +50595,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111308Z
 DTSTART;TZID=Asia/Jerusalem:20271204T164900
-SUMMARY:צאת הכוכבים ‎16:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:49‎
 DESCRIPTION:תל אביב\, ד׳ בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
@@ -51421,18 +50629,6 @@ SUMMARY:סוף זמן תפילה ‎9:48‎
 DESCRIPTION:תל אביב\, ד׳ בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111308Z
-DTSTART;TZID=Asia/Jerusalem:20271204T052800
-SUMMARY:זמן טלית ותפילין ‎5:28‎
-DESCRIPTION:תל אביב\, ד׳ בְּכִסְלֵו תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (28.11 עד 4.12): ‎5:23-28‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=11&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52431,7 +51627,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:תל אביב\, י״א בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -52465,18 +51661,6 @@ SUMMARY:סוף זמן תפילה ‎9:52‎
 DESCRIPTION:תל אביב\, י״א בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111327Z
-DTSTART;TZID=Asia/Jerusalem:20271211T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:תל אביב\, י״א בְּכִסְלֵו תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (5.12 עד 11.12): ‎5:29-34‎\
- nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=4&cal_month=12&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -53475,7 +52659,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111344Z
 DTSTART;TZID=Asia/Jerusalem:20271218T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:תל אביב\, י״ח בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -53509,18 +52693,6 @@ SUMMARY:סוף זמן תפילה ‎9:56‎
 DESCRIPTION:תל אביב\, י״ח בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111344Z
-DTSTART;TZID=Asia/Jerusalem:20271218T053900
-SUMMARY:זמן טלית ותפילין ‎5:39‎
-DESCRIPTION:תל אביב\, י״ח בְּכִסְלֵו תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (12.12 עד 18.12): ‎5:35-39‎
- \nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=12&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54519,7 +53691,7 @@ BEGIN:VEVENT
 UID:tzet-tel-aviv-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111357Z
 DTSTART;TZID=Asia/Jerusalem:20271225T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:תל אביב\, כ״ה בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
@@ -54553,18 +53725,6 @@ SUMMARY:סוף זמן תפילה ‎9:59‎
 DESCRIPTION:תל אביב\, כ״ה בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-tel-aviv-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111357Z
-DTSTART;TZID=Asia/Jerusalem:20271225T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:תל אביב\, כ״ה בְּכִסְלֵו תשפ״ח\nבלו
- ח מופיע טווח לכל השבוע (19.12 עד 25.12): ‎5:40-42‎
- \nהדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=18&cal_month=12&cal_year=2027&cal_city=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54624,6 +53784,148 @@ DESCRIPTION:תל אביב\, כ״ה בְּכִסְלֵו תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (19.12 עד 25.12): ‎15:49-52
  ‎\nהדקה ליום זה היא הדקה שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T064500
+SUMMARY:הנץ החמה ‎6:45‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T164400
+SUMMARY:שקיעה ‎16:44‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053700
+SUMMARY:עלות השחר ‎5:37‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T165600
+SUMMARY:צאת הכוכבים ‎16:56‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T054300
+SUMMARY:זמן טלית ותפילין ‎5:43‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:43-45‎\n
+ הדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T114100
+SUMMARY:חצות היום ‎11:41‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\
+ nהדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T234100
+SUMMARY:חצות הלילה ‎23:41‎
+DESCRIPTION:תל אביב\, הלילה שבין 26.12 ל-27.12\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-14‎\
+ nהדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T143800
+SUMMARY:מנחה קטנה ‎14:38‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:38-42‎\
+ nהדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-tel-aviv-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T155300
+SUMMARY:פלג המנחה ‎15:53‎
+DESCRIPTION:תל אביב\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:53-57‎\
+ nהדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT

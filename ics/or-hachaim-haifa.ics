@@ -211,7 +211,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105510Z
 DTSTART;TZID=Asia/Jerusalem:20261226T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:חיפה\, ט״ז בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
  ity=IL-Haifa
@@ -245,18 +245,6 @@ SUMMARY:סוף זמן תפילה ‎9:59‎
 DESCRIPTION:חיפה\, ט״ז בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2026&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105510Z
-DTSTART;TZID=Asia/Jerusalem:20261226T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:חיפה\, ט״ז בְּטֵבֵת תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (20.12 עד 26.12): ‎5:39-42‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=25&cal_month=12&cal_year=2026&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1255,7 +1243,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:חיפה\, כ״ג בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -1289,18 +1277,6 @@ SUMMARY:סוף זמן תפילה ‎10:02‎
 DESCRIPTION:חיפה\, כ״ג בְּטֵבֵת תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=1&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;TZID=Asia/Jerusalem:20270102T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:חיפה\, כ״ג בְּטֵבֵת תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (27.12 עד 2.1): ‎5:42-44‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=26&cal_month=12&cal_year=2026&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2299,7 +2275,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T170700
-SUMMARY:צאת הכוכבים ‎17:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:07‎
 DESCRIPTION:חיפה\, א׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -2333,18 +2309,6 @@ SUMMARY:סוף זמן תפילה ‎10:04‎
 DESCRIPTION:חיפה\, א׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=1&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;TZID=Asia/Jerusalem:20270109T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:חיפה\, א׳ בִּשְׁבָט תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (3.1 עד 9.1): ‎5:44-44‎\nהדקה ל
- יום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=1&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3343,7 +3307,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105617Z
 DTSTART;TZID=Asia/Jerusalem:20270116T171300
-SUMMARY:צאת הכוכבים ‎17:13‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:13‎
 DESCRIPTION:חיפה\, ח׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -3377,18 +3341,6 @@ SUMMARY:סוף זמן תפילה ‎10:06‎
 DESCRIPTION:חיפה\, ח׳ בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105617Z
-DTSTART;TZID=Asia/Jerusalem:20270116T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:חיפה\, ח׳ בִּשְׁבָט תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (10.1 עד 16.1): ‎5:44-43‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=9&cal_month=1&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4387,7 +4339,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105640Z
 DTSTART;TZID=Asia/Jerusalem:20270123T172000
-SUMMARY:צאת הכוכבים ‎17:20‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:20‎
 DESCRIPTION:חיפה\, ט״ו בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -4421,18 +4373,6 @@ SUMMARY:סוף זמן תפילה ‎10:06‎
 DESCRIPTION:חיפה\, ט״ו בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105640Z
-DTSTART;TZID=Asia/Jerusalem:20270123T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
-DESCRIPTION:חיפה\, ט״ו בִּשְׁבָט תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (17.1 עד 23.1): ‎5:42-40‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=1&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5431,7 +5371,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105703Z
 DTSTART;TZID=Asia/Jerusalem:20270130T172600
-SUMMARY:צאת הכוכבים ‎17:26‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:26‎
 DESCRIPTION:חיפה\, כ״ב בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -5465,18 +5405,6 @@ SUMMARY:סוף זמן תפילה ‎10:06‎
 DESCRIPTION:חיפה\, כ״ב בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=1&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105703Z
-DTSTART;TZID=Asia/Jerusalem:20270130T053500
-SUMMARY:זמן טלית ותפילין ‎5:35‎
-DESCRIPTION:חיפה\, כ״ב בִּשְׁבָט תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (24.1 עד 30.1): ‎5:39-35‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=23&cal_month=1&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6475,7 +6403,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T173300
-SUMMARY:צאת הכוכבים ‎17:33‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:33‎
 DESCRIPTION:חיפה\, כ״ט בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -6509,18 +6437,6 @@ SUMMARY:סוף זמן תפילה ‎10:05‎
 DESCRIPTION:חיפה\, כ״ט בִּשְׁבָט תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=2&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270206T052900
-SUMMARY:זמן טלית ותפילין ‎5:29‎
-DESCRIPTION:חיפה\, כ״ט בִּשְׁבָט תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (31.1 עד 6.2): ‎5:34-29‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=30&cal_month=1&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7519,7 +7435,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105742Z
 DTSTART;TZID=Asia/Jerusalem:20270213T174000
-SUMMARY:צאת הכוכבים ‎17:40‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:40‎
 DESCRIPTION:חיפה\, ו׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -7553,18 +7469,6 @@ SUMMARY:סוף זמן תפילה ‎10:03‎
 DESCRIPTION:חיפה\, ו׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105742Z
-DTSTART;TZID=Asia/Jerusalem:20270213T052200
-SUMMARY:זמן טלית ותפילין ‎5:22‎
-DESCRIPTION:חיפה\, ו׳ בַּאֲדָר א׳ תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (7.2 עד 13.2): ‎5:28-22‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=2&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -8563,7 +8467,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105758Z
 DTSTART;TZID=Asia/Jerusalem:20270220T174600
-SUMMARY:צאת הכוכבים ‎17:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:46‎
 DESCRIPTION:חיפה\, י״ג בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -8597,18 +8501,6 @@ SUMMARY:סוף זמן תפילה ‎10:01‎
 DESCRIPTION:חיפה\, י״ג בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105758Z
-DTSTART;TZID=Asia/Jerusalem:20270220T051400
-SUMMARY:זמן טלית ותפילין ‎5:14‎
-DESCRIPTION:חיפה\, י״ג בַּאֲדָר א׳ תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (14.2 עד 20.2): ‎5:21-14‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=2&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9607,7 +9499,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
 DTSTART;TZID=Asia/Jerusalem:20270227T175200
-SUMMARY:צאת הכוכבים ‎17:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:52‎
 DESCRIPTION:חיפה\, כ׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -9641,18 +9533,6 @@ SUMMARY:סוף זמן תפילה ‎9:57‎
 DESCRIPTION:חיפה\, כ׳ בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=2&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270227T050500
-SUMMARY:זמן טלית ותפילין ‎5:05‎
-DESCRIPTION:חיפה\, כ׳ בַּאֲדָר א׳ תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (21.2 עד 27.2): ‎5:13-05‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=2&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10651,7 +10531,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105846Z
 DTSTART;TZID=Asia/Jerusalem:20270306T175800
-SUMMARY:צאת הכוכבים ‎17:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:58‎
 DESCRIPTION:חיפה\, כ״ז בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -10685,18 +10565,6 @@ SUMMARY:סוף זמן תפילה ‎9:54‎
 DESCRIPTION:חיפה\, כ״ז בַּאֲדָר א׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=3&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105846Z
-DTSTART;TZID=Asia/Jerusalem:20270306T045500
-SUMMARY:זמן טלית ותפילין ‎4:55‎
-DESCRIPTION:חיפה\, כ״ז בַּאֲדָר א׳ תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (28.2 עד 6.3): ‎5:03-55‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=2&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -11695,7 +11563,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T180300
-SUMMARY:צאת הכוכבים ‎18:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:03‎
 DESCRIPTION:חיפה\, ד׳ בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -11729,18 +11597,6 @@ SUMMARY:סוף זמן תפילה ‎9:49‎
 DESCRIPTION:חיפה\, ד׳ בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105913Z
-DTSTART;TZID=Asia/Jerusalem:20270313T044500
-SUMMARY:זמן טלית ותפילין ‎4:45‎
-DESCRIPTION:חיפה\, ד׳ בַּאֲדָר ב׳ תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (7.3 עד 13.3): ‎4:54-45‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=3&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -12739,7 +12595,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105928Z
 DTSTART;TZID=Asia/Jerusalem:20270320T180900
-SUMMARY:צאת הכוכבים ‎18:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:09‎
 DESCRIPTION:חיפה\, י״א בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -12773,18 +12629,6 @@ SUMMARY:סוף זמן תפילה ‎9:45‎
 DESCRIPTION:חיפה\, י״א בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270320T043500
-SUMMARY:זמן טלית ותפילין ‎4:35‎
-DESCRIPTION:חיפה\, י״א בַּאֲדָר ב׳ תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (14.3 עד 20.3): ‎4:43-35‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=3&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -13793,7 +13637,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105945Z
 DTSTART;TZID=Asia/Jerusalem:20270327T191400
-SUMMARY:צאת הכוכבים ‎19:14‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:14‎
 DESCRIPTION:חיפה\, י״ח בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -13827,20 +13671,6 @@ SUMMARY:סוף זמן תפילה ‎10:41‎
 DESCRIPTION:חיפה\, י״ח בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=3&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105945Z
-DTSTART;TZID=Asia/Jerusalem:20270327T052400
-SUMMARY:זמן טלית ותפילין ‎5:24‎
-DESCRIPTION:חיפה\, י״ח בַּאֲדָר ב׳ תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (21.3 עד 27.3): ‎4:33-24‎\nהד
- קה ליום זה היא הדקה שבלוח.\nהטווח בלוח נקו
- ב בשעון שלפני מעבר השעון באותו שבוע. האיר
- וע לפי השעון שנוהג ביום זה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=3&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -14847,7 +14677,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110018Z
 DTSTART;TZID=Asia/Jerusalem:20270403T191900
-SUMMARY:צאת הכוכבים ‎19:19‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:19‎
 DESCRIPTION:חיפה\, כ״ה בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -14881,18 +14711,6 @@ SUMMARY:סוף זמן תפילה ‎10:36‎
 DESCRIPTION:חיפה\, כ״ה בַּאֲדָר ב׳ תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=4&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110018Z
-DTSTART;TZID=Asia/Jerusalem:20270403T051400
-SUMMARY:זמן טלית ותפילין ‎5:14‎
-DESCRIPTION:חיפה\, כ״ה בַּאֲדָר ב׳ תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (28.3 עד 3.4): ‎5:23-14‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=3&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -15891,7 +15709,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
 DTSTART;TZID=Asia/Jerusalem:20270410T192500
-SUMMARY:צאת הכוכבים ‎19:25‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:25‎
 DESCRIPTION:חיפה\, ג׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -15925,18 +15743,6 @@ SUMMARY:סוף זמן תפילה ‎10:32‎
 DESCRIPTION:חיפה\, ג׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270410T050400
-SUMMARY:זמן טלית ותפילין ‎5:04‎
-DESCRIPTION:חיפה\, ג׳ בְּנִיסָן תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (4.4 עד 10.4): ‎5:12-04‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=3&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -16935,7 +16741,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110121Z
 DTSTART;TZID=Asia/Jerusalem:20270417T193000
-SUMMARY:צאת הכוכבים ‎19:30‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:30‎
 DESCRIPTION:חיפה\, י׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -16969,18 +16775,6 @@ SUMMARY:סוף זמן תפילה ‎10:28‎
 DESCRIPTION:חיפה\, י׳ בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110121Z
-DTSTART;TZID=Asia/Jerusalem:20270417T045400
-SUMMARY:זמן טלית ותפילין ‎4:54‎
-DESCRIPTION:חיפה\, י׳ בְּנִיסָן תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (11.4 עד 17.4): ‎5:02-54‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=10&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -17675,7 +17469,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T193400
-SUMMARY:צאת הכוכבים ‎19:34‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:34‎
 DESCRIPTION:חיפה\, ט״ו בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -17709,20 +17503,6 @@ SUMMARY:סוף זמן תפילה ‎10:25‎
 DESCRIPTION:חיפה\, ט״ו בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270422@maor-orhachaim.ics
-DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270422T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:חיפה\, ט״ו בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (18.4 עד 24.4): ‎4:52-45‎\nהדק
- ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
- רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
- כן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -17864,20 +17644,6 @@ URL:https://maor.orhachaim.org/?cal_day=23&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270423T044600
-SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:חיפה\, ט״ז בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (18.4 עד 24.4): ‎4:52-45‎\nהדק
- ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
- רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
- כן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270423T123800
@@ -17979,7 +17745,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110134Z
 DTSTART;TZID=Asia/Jerusalem:20270424T193500
-SUMMARY:צאת הכוכבים ‎19:35‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:35‎
 DESCRIPTION:חיפה\, י״ז בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -18013,18 +17779,6 @@ SUMMARY:סוף זמן תפילה ‎10:24‎
 DESCRIPTION:חיפה\, י״ז בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110134Z
-DTSTART;TZID=Asia/Jerusalem:20270424T044500
-SUMMARY:זמן טלית ותפילין ‎4:45‎
-DESCRIPTION:חיפה\, י״ז בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (18.4 עד 24.4): ‎4:52-45‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -18158,18 +17912,6 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20270425@maor-orhachaim.ics
-DTSTAMP:20261225T110135Z
-DTSTART;TZID=Asia/Jerusalem:20270425T044300
-SUMMARY:זמן טלית ותפילין ‎4:43‎
-DESCRIPTION:חיפה\, י״ח בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (25.4 עד 1.5): ‎4:43-36‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20270425@maor-orhachaim.ics
 DTSTAMP:20261225T110135Z
 DTSTART;TZID=Asia/Jerusalem:20270425T123800
@@ -18297,20 +18039,6 @@ SUMMARY:סוף זמן תפילה ‎10:23‎
 DESCRIPTION:חיפה\, י״ט בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270426@maor-orhachaim.ics
-DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270426T044200
-SUMMARY:זמן טלית ותפילין ‎4:42‎
-DESCRIPTION:חיפה\, י״ט בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (25.4 עד 1.5): ‎4:43-36‎\nהדקה
-  ליום זה אינה מופיעה בלוח. היא חושבה בעזר
- ת בינה מלאכותית\, בתוך הטווח שבלוח\, וייתכ
- ן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -18452,20 +18180,6 @@ URL:https://maor.orhachaim.org/?cal_day=27&cal_month=4&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110145Z
-DTSTART;TZID=Asia/Jerusalem:20270427T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
-DESCRIPTION:חיפה\, כ׳ בְּנִיסָן תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (25.4 עד 1.5): ‎4:43-36‎\nהדקה 
- ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
-  בינה מלאכותית\, בתוך הטווח שבלוח\, וייתכן
-  הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110145Z
 DTSTART;TZID=Asia/Jerusalem:20270427T123800
@@ -18567,7 +18281,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110145Z
 DTSTART;TZID=Asia/Jerusalem:20270428T193800
-SUMMARY:צאת הכוכבים ‎19:38‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:38‎
 DESCRIPTION:חיפה\, כ״א בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -18601,20 +18315,6 @@ SUMMARY:סוף זמן תפילה ‎10:22‎
 DESCRIPTION:חיפה\, כ״א בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270428@maor-orhachaim.ics
-DTSTAMP:20261225T110145Z
-DTSTART;TZID=Asia/Jerusalem:20270428T044000
-SUMMARY:זמן טלית ותפילין ‎4:40‎
-DESCRIPTION:חיפה\, כ״א בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (25.4 עד 1.5): ‎4:43-36‎\nהדקה
-  ליום זה אינה מופיעה בלוח. היא חושבה בעזר
- ת בינה מלאכותית\, בתוך הטווח שבלוח\, וייתכ
- ן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19023,7 +18723,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270501T194100
-SUMMARY:צאת הכוכבים ‎19:41‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:41‎
 DESCRIPTION:חיפה\, כ״ד בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -19057,18 +18757,6 @@ SUMMARY:סוף זמן תפילה ‎10:21‎
 DESCRIPTION:חיפה\, כ״ד בְּנִיסָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=1&cal_month=5&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110147Z
-DTSTART;TZID=Asia/Jerusalem:20270501T043600
-SUMMARY:זמן טלית ותפילין ‎4:36‎
-DESCRIPTION:חיפה\, כ״ד בְּנִיסָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (25.4 עד 1.5): ‎4:43-36‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=4&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -20067,7 +19755,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110225Z
 DTSTART;TZID=Asia/Jerusalem:20270508T194600
-SUMMARY:צאת הכוכבים ‎19:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:46‎
 DESCRIPTION:חיפה\, א׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -20101,18 +19789,6 @@ SUMMARY:סוף זמן תפילה ‎10:19‎
 DESCRIPTION:חיפה\, א׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=8&cal_month=5&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110225Z
-DTSTART;TZID=Asia/Jerusalem:20270508T042900
-SUMMARY:זמן טלית ותפילין ‎4:29‎
-DESCRIPTION:חיפה\, א׳ בְּאִיָיר תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (2.5 עד 8.5): ‎4:35-29‎\nהדקה ל
- יום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=1&cal_month=5&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -21111,7 +20787,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110240Z
 DTSTART;TZID=Asia/Jerusalem:20270515T195100
-SUMMARY:צאת הכוכבים ‎19:51‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:51‎
 DESCRIPTION:חיפה\, ח׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -21145,18 +20821,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:חיפה\, ח׳ בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=15&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110240Z
-DTSTART;TZID=Asia/Jerusalem:20270515T042200
-SUMMARY:זמן טלית ותפילין ‎4:22‎
-DESCRIPTION:חיפה\, ח׳ בְּאִיָיר תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (9.5 עד 15.5): ‎4:28-22‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=8&cal_month=5&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -22155,7 +21819,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110300Z
 DTSTART;TZID=Asia/Jerusalem:20270522T195600
-SUMMARY:צאת הכוכבים ‎19:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:56‎
 DESCRIPTION:חיפה\, ט״ו בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -22189,18 +21853,6 @@ SUMMARY:סוף זמן תפילה ‎10:15‎
 DESCRIPTION:חיפה\, ט״ו בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110300Z
-DTSTART;TZID=Asia/Jerusalem:20270522T041700
-SUMMARY:זמן טלית ותפילין ‎4:17‎
-DESCRIPTION:חיפה\, ט״ו בְּאִיָיר תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (16.5 עד 22.5): ‎4:21-17‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=15&cal_month=5&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -23199,7 +22851,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110318Z
 DTSTART;TZID=Asia/Jerusalem:20270529T200100
-SUMMARY:צאת הכוכבים ‎20:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:01‎
 DESCRIPTION:חיפה\, כ״ב בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -23233,18 +22885,6 @@ SUMMARY:סוף זמן תפילה ‎10:15‎
 DESCRIPTION:חיפה\, כ״ב בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=29&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110318Z
-DTSTART;TZID=Asia/Jerusalem:20270529T041300
-SUMMARY:זמן טלית ותפילין ‎4:13‎
-DESCRIPTION:חיפה\, כ״ב בְּאִיָיר תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (23.5 עד 29.5): ‎4:16-13‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -24243,7 +23883,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110332Z
 DTSTART;TZID=Asia/Jerusalem:20270605T200500
-SUMMARY:צאת הכוכבים ‎20:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:05‎
 DESCRIPTION:חיפה\, כ״ט בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -24277,18 +23917,6 @@ SUMMARY:סוף זמן תפילה ‎10:15‎
 DESCRIPTION:חיפה\, כ״ט בְּאִיָיר תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=5&cal_month=6&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110332Z
-DTSTART;TZID=Asia/Jerusalem:20270605T041100
-SUMMARY:זמן טלית ותפילין ‎4:11‎
-DESCRIPTION:חיפה\, כ״ט בְּאִיָיר תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (30.5 עד 5.6): ‎4:13-11‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=29&cal_month=5&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -25172,20 +24800,6 @@ URL:https://maor.orhachaim.org/?cal_day=11&cal_month=6&cal_year=2027&cal_ci
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270611T041000
-SUMMARY:זמן טלית ותפילין ‎4:10‎
-DESCRIPTION:חיפה\, ו׳ בְּסִיוָן תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (6.6 עד 12.6): ‎4:10-10‎\nהדקה 
- ליום זה אינה מופיעה בלוח. היא חושבה בעזרת
-  בינה מלאכותית\, בתוך הטווח שבלוח\, וייתכן
-  הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=6&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110352Z
 DTSTART;TZID=Asia/Jerusalem:20270611T124000
@@ -25287,7 +24901,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110352Z
 DTSTART;TZID=Asia/Jerusalem:20270612T200800
-SUMMARY:צאת הכוכבים ‎20:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:08‎
 DESCRIPTION:חיפה\, ז׳ בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -25321,18 +24935,6 @@ SUMMARY:סוף זמן תפילה ‎10:15‎
 DESCRIPTION:חיפה\, ז׳ בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110352Z
-DTSTART;TZID=Asia/Jerusalem:20270612T041000
-SUMMARY:זמן טלית ותפילין ‎4:10‎
-DESCRIPTION:חיפה\, ז׳ בְּסִיוָן תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (6.6 עד 12.6): ‎4:10-10‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=6&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -26331,7 +25933,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110406Z
 DTSTART;TZID=Asia/Jerusalem:20270619T201100
-SUMMARY:צאת הכוכבים ‎20:11‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:11‎
 DESCRIPTION:חיפה\, י״ד בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -26365,18 +25967,6 @@ SUMMARY:סוף זמן תפילה ‎10:17‎
 DESCRIPTION:חיפה\, י״ד בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=19&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110406Z
-DTSTART;TZID=Asia/Jerusalem:20270619T041000
-SUMMARY:זמן טלית ותפילין ‎4:10‎
-DESCRIPTION:חיפה\, י״ד בְּסִיוָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (13.6 עד 19.6): ‎4:09-10‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -27375,7 +26965,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110431Z
 DTSTART;TZID=Asia/Jerusalem:20270626T201200
-SUMMARY:צאת הכוכבים ‎20:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:12‎
 DESCRIPTION:חיפה\, כ״א בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -27409,18 +26999,6 @@ SUMMARY:סוף זמן תפילה ‎10:18‎
 DESCRIPTION:חיפה\, כ״א בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=26&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110431Z
-DTSTART;TZID=Asia/Jerusalem:20270626T041200
-SUMMARY:זמן טלית ותפילין ‎4:12‎
-DESCRIPTION:חיפה\, כ״א בְּסִיוָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (20.6 עד 26.6): ‎4:10-12‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=19&cal_month=6&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -28419,7 +27997,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110445Z
 DTSTART;TZID=Asia/Jerusalem:20270703T201200
-SUMMARY:צאת הכוכבים ‎20:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:12‎
 DESCRIPTION:חיפה\, כ״ח בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -28453,18 +28031,6 @@ SUMMARY:סוף זמן תפילה ‎10:20‎
 DESCRIPTION:חיפה\, כ״ח בְּסִיוָן תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=7&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110445Z
-DTSTART;TZID=Asia/Jerusalem:20270703T041500
-SUMMARY:זמן טלית ותפילין ‎4:15‎
-DESCRIPTION:חיפה\, כ״ח בְּסִיוָן תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (27.6 עד 3.7): ‎4:12-15‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=26&cal_month=6&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -29463,7 +29029,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110506Z
 DTSTART;TZID=Asia/Jerusalem:20270710T201100
-SUMMARY:צאת הכוכבים ‎20:11‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:11‎
 DESCRIPTION:חיפה\, ה׳ בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -29497,18 +29063,6 @@ SUMMARY:סוף זמן תפילה ‎10:22‎
 DESCRIPTION:חיפה\, ה׳ בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=10&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110506Z
-DTSTART;TZID=Asia/Jerusalem:20270710T041800
-SUMMARY:זמן טלית ותפילין ‎4:18‎
-DESCRIPTION:חיפה\, ה׳ בְּתַמּוּז תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (4.7 עד 10.7): ‎4:15-18‎\nהדקה
-  ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=3&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -30507,7 +30061,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110530Z
 DTSTART;TZID=Asia/Jerusalem:20270717T200800
-SUMMARY:צאת הכוכבים ‎20:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:08‎
 DESCRIPTION:חיפה\, י״ב בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -30541,18 +30095,6 @@ SUMMARY:סוף זמן תפילה ‎10:24‎
 DESCRIPTION:חיפה\, י״ב בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=17&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110530Z
-DTSTART;TZID=Asia/Jerusalem:20270717T042300
-SUMMARY:זמן טלית ותפילין ‎4:23‎
-DESCRIPTION:חיפה\, י״ב בְּתַמּוּז תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (11.7 עד 17.7): ‎4:19-23‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=10&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -31551,7 +31093,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110548Z
 DTSTART;TZID=Asia/Jerusalem:20270724T200400
-SUMMARY:צאת הכוכבים ‎20:04‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:04‎
 DESCRIPTION:חיפה\, י״ט בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -31585,18 +31127,6 @@ SUMMARY:סוף זמן תפילה ‎10:25‎
 DESCRIPTION:חיפה\, י״ט בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110548Z
-DTSTART;TZID=Asia/Jerusalem:20270724T042800
-SUMMARY:זמן טלית ותפילין ‎4:28‎
-DESCRIPTION:חיפה\, י״ט בְּתַמּוּז תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (18.7 עד 24.7): ‎4:24-28‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=17&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32595,7 +32125,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110621Z
 DTSTART;TZID=Asia/Jerusalem:20270731T195900
-SUMMARY:צאת הכוכבים ‎19:59‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:59‎
 DESCRIPTION:חיפה\, כ״ו בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -32629,18 +32159,6 @@ SUMMARY:סוף זמן תפילה ‎10:27‎
 DESCRIPTION:חיפה\, כ״ו בְּתַמּוּז תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=31&cal_month=7&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110621Z
-DTSTART;TZID=Asia/Jerusalem:20270731T043400
-SUMMARY:זמן טלית ותפילין ‎4:34‎
-DESCRIPTION:חיפה\, כ״ו בְּתַמּוּז תשפ״ז\nבלוח מ
- ופיע טווח לכל השבוע (25.7 עד 31.7): ‎4:29-34‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=24&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -33639,7 +33157,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110649Z
 DTSTART;TZID=Asia/Jerusalem:20270807T195300
-SUMMARY:צאת הכוכבים ‎19:53‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:53‎
 DESCRIPTION:חיפה\, ד׳ בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -33673,18 +33191,6 @@ SUMMARY:סוף זמן תפילה ‎10:28‎
 DESCRIPTION:חיפה\, ד׳ בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=7&cal_month=8&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110649Z
-DTSTART;TZID=Asia/Jerusalem:20270807T044000
-SUMMARY:זמן טלית ותפילין ‎4:40‎
-DESCRIPTION:חיפה\, ד׳ בְּאָב תשפ״ז\nבלוח מופיע ט
- ווח לכל השבוע (1.8 עד 7.8): ‎4:35-40‎\nהדקה ליום 
- זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=31&cal_month=7&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -34424,7 +33930,8 @@ DESCRIPTION:חיפה\, ט׳ בְּאָב תשפ״ז\nבלוח מופיע ט
  ווח לכל השבוע (8.8 עד 14.8): ‎4:41-46‎\nהדקה ליום
   זה אינה מופיעה בלוח. היא חושבה בעזרת בינ
  ה מלאכותית\, בתוך הטווח שבלוח\, וייתכן הפר
- ש של דקה.
+ ש של דקה.\nתשעה באב: יש נוהגים להניח תפילי
+ ן רק במנחה.
 URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
  D7%9D/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
@@ -34683,7 +34190,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110707Z
 DTSTART;TZID=Asia/Jerusalem:20270814T194500
-SUMMARY:צאת הכוכבים ‎19:45‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:45‎
 DESCRIPTION:חיפה\, י״א בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -34717,18 +34224,6 @@ SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:חיפה\, י״א בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=14&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110707Z
-DTSTART;TZID=Asia/Jerusalem:20270814T044600
-SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:חיפה\, י״א בְּאָב תשפ״ז\nבלוח מופיע 
- טווח לכל השבוע (8.8 עד 14.8): ‎4:41-46‎\nהדקה ליו
- ם זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=7&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -35727,7 +35222,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110732Z
 DTSTART;TZID=Asia/Jerusalem:20270821T193700
-SUMMARY:צאת הכוכבים ‎19:37‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:37‎
 DESCRIPTION:חיפה\, י״ח בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -35761,18 +35256,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, י״ח בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=21&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110732Z
-DTSTART;TZID=Asia/Jerusalem:20270821T045100
-SUMMARY:זמן טלית ותפילין ‎4:51‎
-DESCRIPTION:חיפה\, י״ח בְּאָב תשפ״ז\nבלוח מופיע 
- טווח לכל השבוע (15.8 עד 21.8): ‎4:46-51‎\nהדקה לי
- ום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=14&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -36771,7 +36254,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110751Z
 DTSTART;TZID=Asia/Jerusalem:20270828T192900
-SUMMARY:צאת הכוכבים ‎19:29‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:29‎
 DESCRIPTION:חיפה\, כ״ה בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -36805,18 +36288,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, כ״ה בְּאָב תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=28&cal_month=8&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110751Z
-DTSTART;TZID=Asia/Jerusalem:20270828T045700
-SUMMARY:זמן טלית ותפילין ‎4:57‎
-DESCRIPTION:חיפה\, כ״ה בְּאָב תשפ״ז\nבלוח מופיע 
- טווח לכל השבוע (22.8 עד 28.8): ‎4:52-57‎\nהדקה לי
- ום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=21&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37815,7 +37286,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110814Z
 DTSTART;TZID=Asia/Jerusalem:20270904T192000
-SUMMARY:צאת הכוכבים ‎19:20‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:20‎
 DESCRIPTION:חיפה\, ב׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Haifa
@@ -37849,18 +37320,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ב׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110814Z
-DTSTART;TZID=Asia/Jerusalem:20270904T050300
-SUMMARY:זמן טלית ותפילין ‎5:03‎
-DESCRIPTION:חיפה\, ב׳ בֶּאֱלוּל תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (29.8 עד 4.9): ‎4:58-03‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=28&cal_month=8&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38859,7 +38318,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110850Z
 DTSTART;TZID=Asia/Jerusalem:20270911T191000
-SUMMARY:צאת הכוכבים ‎19:10‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:10‎
 DESCRIPTION:חיפה\, ט׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -38893,18 +38352,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ט׳ בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110850Z
-DTSTART;TZID=Asia/Jerusalem:20270911T050900
-SUMMARY:זמן טלית ותפילין ‎5:09‎
-DESCRIPTION:חיפה\, ט׳ בֶּאֱלוּל תשפ״ז\nבלוח מופ
- יע טווח לכל השבוע (5.9 עד 11.9): ‎5:04-09‎\nהדקה 
- ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=4&cal_month=9&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39903,7 +39350,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110927Z
 DTSTART;TZID=Asia/Jerusalem:20270918T190000
-SUMMARY:צאת הכוכבים ‎19:00‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:00‎
 DESCRIPTION:חיפה\, ט״ז בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -39937,18 +39384,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ט״ז בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110927Z
-DTSTART;TZID=Asia/Jerusalem:20270918T051500
-SUMMARY:זמן טלית ותפילין ‎5:15‎
-DESCRIPTION:חיפה\, ט״ז בֶּאֱלוּל תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (12.9 עד 18.9): ‎5:10-15‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=9&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40947,7 +40382,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
 DTSTART;TZID=Asia/Jerusalem:20270925T185100
-SUMMARY:צאת הכוכבים ‎18:51‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:51‎
 DESCRIPTION:חיפה\, כ״ג בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -40981,18 +40416,6 @@ SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:חיפה\, כ״ג בֶּאֱלוּל תשפ״ז
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=9&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270925T052100
-SUMMARY:זמן טלית ותפילין ‎5:21‎
-DESCRIPTION:חיפה\, כ״ג בֶּאֱלוּל תשפ״ז\nבלוח מו
- פיע טווח לכל השבוע (19.9 עד 25.9): ‎5:16-21‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=18&cal_month=9&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -41991,7 +41414,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111004Z
 DTSTART;TZID=Asia/Jerusalem:20271002T184100
-SUMMARY:צאת הכוכבים ‎18:41‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:41‎
 DESCRIPTION:חיפה\, א׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -42025,18 +41448,6 @@ SUMMARY:סוף זמן תפילה ‎10:29‎
 DESCRIPTION:חיפה\, א׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111004Z
-DTSTART;TZID=Asia/Jerusalem:20271002T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:חיפה\, א׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (26.9 עד 2.10): ‎5:21-27‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=25&cal_month=9&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -42133,7 +41544,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111006Z
 DTSTART;TZID=Asia/Jerusalem:20271003T184000
-SUMMARY:צאת הכוכבים ‎18:40‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎18:40‎
 DESCRIPTION:חיפה\, ב׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -42167,18 +41578,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ב׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=3&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271003@maor-orhachaim.ics
-DTSTAMP:20261225T111006Z
-DTSTART;TZID=Asia/Jerusalem:20271003T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:חיפה\, ב׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (3.10 עד 9.10): ‎5:27-33‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43035,7 +42434,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111032Z
 DTSTART;TZID=Asia/Jerusalem:20271009T183200
-SUMMARY:צאת הכוכבים ‎18:32‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:32‎
 DESCRIPTION:חיפה\, ח׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -43069,18 +42468,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ח׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=9&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111032Z
-DTSTART;TZID=Asia/Jerusalem:20271009T053300
-SUMMARY:זמן טלית ותפילין ‎5:33‎
-DESCRIPTION:חיפה\, ח׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (3.10 עד 9.10): ‎5:27-33‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -43319,7 +42706,8 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111037Z
 DTSTART;TZID=Asia/Jerusalem:20271011T182900
-SUMMARY:צאת הכוכבים ‎18:29‎
+SUMMARY:צאת הכוכבים (לפני צאת יום הכיפורים) ‎
+ 18:29‎
 DESCRIPTION:חיפה\, י׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -43353,20 +42741,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, י׳ בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271011@maor-orhachaim.ics
-DTSTAMP:20261225T111037Z
-DTSTART;TZID=Asia/Jerusalem:20271011T053400
-SUMMARY:זמן טלית ותפילין ‎5:34‎
-DESCRIPTION:חיפה\, י׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (10.10 עד 16.10): ‎5:34-39‎\nה
- דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
- עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
- יתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44079,7 +43453,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111052Z
 DTSTART;TZID=Asia/Jerusalem:20271016T182300
-SUMMARY:צאת הכוכבים ‎18:23‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:23‎
 DESCRIPTION:חיפה\, ט״ו בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -44113,18 +43487,6 @@ SUMMARY:סוף זמן תפילה ‎10:30‎
 DESCRIPTION:חיפה\, ט״ו בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111052Z
-DTSTART;TZID=Asia/Jerusalem:20271016T053900
-SUMMARY:זמן טלית ותפילין ‎5:39‎
-DESCRIPTION:חיפה\, ט״ו בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (10.10 עד 16.10): ‎5:34-39‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44258,18 +43620,6 @@ URL:https://maor.orhachaim.org/?cal_day=17&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20271017@maor-orhachaim.ics
-DTSTAMP:20261225T111053Z
-DTSTART;TZID=Asia/Jerusalem:20271017T054000
-SUMMARY:זמן טלית ותפילין ‎5:40‎
-DESCRIPTION:חיפה\, ט״ז בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20271017@maor-orhachaim.ics
 DTSTAMP:20261225T111053Z
 DTSTART;TZID=Asia/Jerusalem:20271017T122500
@@ -44397,20 +43747,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:חיפה\, י״ז בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271018@maor-orhachaim.ics
-DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271018T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:חיפה\, י״ז בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
- בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
- ייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44552,20 +43888,6 @@ URL:https://maor.orhachaim.org/?cal_day=19&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20271019@maor-orhachaim.ics
-DTSTAMP:20261225T111101Z
-DTSTART;TZID=Asia/Jerusalem:20271019T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:חיפה\, י״ח בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
- בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
- ייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20271019@maor-orhachaim.ics
 DTSTAMP:20261225T111101Z
 DTSTART;TZID=Asia/Jerusalem:20271019T122500
@@ -44701,20 +44023,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:חיפה\, י״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271020@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271020T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:חיפה\, י״ט בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
- בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
- ייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -44856,20 +44164,6 @@ URL:https://maor.orhachaim.org/?cal_day=21&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20271021@maor-orhachaim.ics
-DTSTAMP:20261225T111104Z
-DTSTART;TZID=Asia/Jerusalem:20271021T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:חיפה\, כ׳ בְּתִשְׁרֵי תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\nה
- דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
- עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
- יתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111104Z
 DTSTART;TZID=Asia/Jerusalem:20271021T122500
@@ -45008,20 +44302,6 @@ URL:https://maor.orhachaim.org/?cal_day=22&cal_month=10&cal_year=2027&cal_c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-haifa-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111105Z
-DTSTART;TZID=Asia/Jerusalem:20271022T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:חיפה\, כ״א בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
- בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
- ייתכן הפרש של דקה.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chatzot-haifa-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111105Z
 DTSTART;TZID=Asia/Jerusalem:20271022T122500
@@ -45123,7 +44403,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111107Z
 DTSTART;TZID=Asia/Jerusalem:20271023T181500
-SUMMARY:צאת הכוכבים ‎18:15‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:15‎
 DESCRIPTION:חיפה\, כ״ב בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -45157,18 +44437,6 @@ SUMMARY:סוף זמן תפילה ‎10:31‎
 DESCRIPTION:חיפה\, כ״ב בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111107Z
-DTSTART;TZID=Asia/Jerusalem:20271023T054600
-SUMMARY:זמן טלית ותפילין ‎5:46‎
-DESCRIPTION:חיפה\, כ״ב בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (17.10 עד 23.10): ‎5:40-46‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46167,7 +45435,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111134Z
 DTSTART;TZID=Asia/Jerusalem:20271030T180700
-SUMMARY:צאת הכוכבים ‎18:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:07‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -46201,18 +45469,6 @@ SUMMARY:סוף זמן תפילה ‎10:33‎
 DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=30&cal_month=10&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111134Z
-DTSTART;TZID=Asia/Jerusalem:20271030T055200
-SUMMARY:זמן טלית ותפילין ‎5:52‎
-DESCRIPTION:חיפה\, כ״ט בְּתִשְׁרֵי תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (24.10 עד 30.10): ‎5:47-52‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=23&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -47211,7 +46467,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111148Z
 DTSTART;TZID=Asia/Jerusalem:20271106T170100
-SUMMARY:צאת הכוכבים ‎17:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:01‎
 DESCRIPTION:חיפה\, ו׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -47245,18 +46501,6 @@ SUMMARY:סוף זמן תפילה ‎9:35‎
 DESCRIPTION:חיפה\, ו׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=6&cal_month=11&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111148Z
-DTSTART;TZID=Asia/Jerusalem:20271106T045900
-SUMMARY:זמן טלית ותפילין ‎4:59‎
-DESCRIPTION:חיפה\, ו׳ בְּחֶשְׁוָן תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (31.10 עד 6.11): ‎4:53-59‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=30&cal_month=10&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -48255,7 +47499,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111205Z
 DTSTART;TZID=Asia/Jerusalem:20271113T165600
-SUMMARY:צאת הכוכבים ‎16:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:56‎
 DESCRIPTION:חיפה\, י״ג בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -48289,18 +47533,6 @@ SUMMARY:סוף זמן תפילה ‎9:37‎
 DESCRIPTION:חיפה\, י״ג בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=13&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111205Z
-DTSTART;TZID=Asia/Jerusalem:20271113T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:חיפה\, י״ג בְּחֶשְׁוָן תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (7.11 עד 13.11): ‎5:00-07‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=6&cal_month=11&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -49299,7 +48531,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111228Z
 DTSTART;TZID=Asia/Jerusalem:20271120T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:חיפה\, כ׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -49333,18 +48565,6 @@ SUMMARY:סוף זמן תפילה ‎9:40‎
 DESCRIPTION:חיפה\, כ׳ בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=20&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111228Z
-DTSTART;TZID=Asia/Jerusalem:20271120T051400
-SUMMARY:זמן טלית ותפילין ‎5:14‎
-DESCRIPTION:חיפה\, כ׳ בְּחֶשְׁוָן תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (14.11 עד 20.11): ‎5:08-14‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=13&cal_month=11&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -50343,7 +49563,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111251Z
 DTSTART;TZID=Asia/Jerusalem:20271127T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:חיפה\, כ״ז בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -50377,18 +49597,6 @@ SUMMARY:סוף זמן תפילה ‎9:44‎
 DESCRIPTION:חיפה\, כ״ז בְּחֶשְׁוָן תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=27&cal_month=11&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111251Z
-DTSTART;TZID=Asia/Jerusalem:20271127T052100
-SUMMARY:זמן טלית ותפילין ‎5:21‎
-DESCRIPTION:חיפה\, כ״ז בְּחֶשְׁוָן תשפ״ח\nבלוח 
- מופיע טווח לכל השבוע (21.11 עד 27.11): ‎5:15-21‎\n
- הדקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=20&cal_month=11&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -51387,7 +50595,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111308Z
 DTSTART;TZID=Asia/Jerusalem:20271204T164900
-SUMMARY:צאת הכוכבים ‎16:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:49‎
 DESCRIPTION:חיפה\, ד׳ בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Haifa
@@ -51421,18 +50629,6 @@ SUMMARY:סוף זמן תפילה ‎9:47‎
 DESCRIPTION:חיפה\, ד׳ בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=12&cal_year=2027&cal_ci
  ty=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111308Z
-DTSTART;TZID=Asia/Jerusalem:20271204T052700
-SUMMARY:זמן טלית ותפילין ‎5:27‎
-DESCRIPTION:חיפה\, ד׳ בְּכִסְלֵו תשפ״ח\nבלוח מו
- פיע טווח לכל השבוע (28.11 עד 4.12): ‎5:22-27‎\nהדק
- ה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=27&cal_month=11&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -52431,7 +51627,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111322Z
 DTSTART;TZID=Asia/Jerusalem:20271211T165000
-SUMMARY:צאת הכוכבים ‎16:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:50‎
 DESCRIPTION:חיפה\, י״א בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -52465,18 +51661,6 @@ SUMMARY:סוף זמן תפילה ‎9:51‎
 DESCRIPTION:חיפה\, י״א בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=11&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111322Z
-DTSTART;TZID=Asia/Jerusalem:20271211T053300
-SUMMARY:זמן טלית ותפילין ‎5:33‎
-DESCRIPTION:חיפה\, י״א בְּכִסְלֵו תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (5.12 עד 11.12): ‎5:28-33‎\nהד
- קה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=4&cal_month=12&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -53475,7 +52659,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111344Z
 DTSTART;TZID=Asia/Jerusalem:20271218T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:חיפה\, י״ח בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -53509,18 +52693,6 @@ SUMMARY:סוף זמן תפילה ‎9:55‎
 DESCRIPTION:חיפה\, י״ח בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111344Z
-DTSTART;TZID=Asia/Jerusalem:20271218T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
-DESCRIPTION:חיפה\, י״ח בְּכִסְלֵו תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (12.12 עד 18.12): ‎5:34-38‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=11&cal_month=12&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54519,7 +53691,7 @@ BEGIN:VEVENT
 UID:tzet-haifa-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111356Z
 DTSTART;TZID=Asia/Jerusalem:20271225T165500
-SUMMARY:צאת הכוכבים ‎16:55‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:55‎
 DESCRIPTION:חיפה\, כ״ה בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
@@ -54553,18 +53725,6 @@ SUMMARY:סוף זמן תפילה ‎9:58‎
 DESCRIPTION:חיפה\, כ״ה בְּכִסְלֵו תשפ״ח
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-haifa-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111356Z
-DTSTART;TZID=Asia/Jerusalem:20271225T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:חיפה\, כ״ה בְּכִסְלֵו תשפ״ח\nבלוח מ
- ופיע טווח לכל השבוע (19.12 עד 25.12): ‎5:39-42‎\nה
- דקה ליום זה היא הדקה שבלוח.
-URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
- D7%9D/?cal_day=18&cal_month=12&cal_year=2027&cal_city=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -54624,6 +53784,148 @@ DESCRIPTION:חיפה\, כ״ה בְּכִסְלֵו תשפ״ח\nבלוח מ
  ופיע טווח לכל השבוע (19.12 עד 25.12): ‎15:49-52‎\nה
  דקה ליום זה היא הדקה שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=18&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T064200
+SUMMARY:הנץ החמה ‎6:42‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T164400
+SUMMARY:שקיעה ‎16:44‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053600
+SUMMARY:עלות השחר ‎5:36‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T165600
+SUMMARY:צאת הכוכבים ‎16:56‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T083800
+SUMMARY:סו"ז ק"ש מג"א ‎8:38‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T090800
+SUMMARY:סו"ז ק"ש גר"א ‎9:08‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T095900
+SUMMARY:סוף זמן תפילה ‎9:59‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T054200
+SUMMARY:זמן טלית ותפילין ‎5:42‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:42-44‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T114000
+SUMMARY:חצות היום ‎11:40‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:40-43‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T234000
+SUMMARY:חצות הלילה ‎23:40‎
+DESCRIPTION:חיפה\, הלילה שבין 26.12 ל-27.12\nהזמן אינ
+ ו מופיע בלוח. הוא חושב כאמצע בין חצות היו
+ ם של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T121100
+SUMMARY:מנחה גדולה ‎12:11‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:11-14‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T143800
+SUMMARY:מנחה קטנה ‎14:38‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:38-41‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Haifa
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-haifa-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T155300
+SUMMARY:פלג המנחה ‎15:53‎
+DESCRIPTION:חיפה\, כ״ו בְּכִסְלֵו תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:53-57‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Haifa
 TRANSP:TRANSPARENT
 END:VEVENT

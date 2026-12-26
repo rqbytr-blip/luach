@@ -210,19 +210,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20261226@maor-orhachaim.ics
-DTSTAMP:20261225T105511Z
-DTSTART;TZID=Asia/Jerusalem:20261226T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:נהריה\, ט״ז בְּטֵבֵת תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T065200
@@ -345,7 +332,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20261226@maor-orhachaim.ics
 DTSTAMP:20261225T105511Z
 DTSTART;TZID=Asia/Jerusalem:20261226T165200
-SUMMARY:צאת הכוכבים ‎16:52‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:52‎
 DESCRIPTION:נהריה\, ט״ז בְּטֵבֵת תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -1407,19 +1394,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270102@maor-orhachaim.ics
-DTSTAMP:20261225T105543Z
-DTSTART;TZID=Asia/Jerusalem:20270102T054700
-SUMMARY:זמן טלית ותפילין ‎5:47‎
-DESCRIPTION:נהריה\, כ״ג בְּטֵבֵת תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T065400
@@ -1542,7 +1516,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270102@maor-orhachaim.ics
 DTSTAMP:20261225T105543Z
 DTSTART;TZID=Asia/Jerusalem:20270102T165700
-SUMMARY:צאת הכוכבים ‎16:57‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:57‎
 DESCRIPTION:נהריה\, כ״ג בְּטֵבֵת תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -2604,19 +2578,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270109@maor-orhachaim.ics
-DTSTAMP:20261225T105603Z
-DTSTART;TZID=Asia/Jerusalem:20270109T054700
-SUMMARY:זמן טלית ותפילין ‎5:47‎
-DESCRIPTION:נהריה\, א׳ בִּשְׁבָט תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T065400
@@ -2739,7 +2700,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270109@maor-orhachaim.ics
 DTSTAMP:20261225T105603Z
 DTSTART;TZID=Asia/Jerusalem:20270109T170300
-SUMMARY:צאת הכוכבים ‎17:03‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:03‎
 DESCRIPTION:נהריה\, א׳ בִּשְׁבָט תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -3801,19 +3762,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270116@maor-orhachaim.ics
-DTSTAMP:20261225T105627Z
-DTSTART;TZID=Asia/Jerusalem:20270116T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:נהריה\, ח׳ בִּשְׁבָט תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T065300
@@ -3936,7 +3884,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270116@maor-orhachaim.ics
 DTSTAMP:20261225T105627Z
 DTSTART;TZID=Asia/Jerusalem:20270116T170900
-SUMMARY:צאת הכוכבים ‎17:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:09‎
 DESCRIPTION:נהריה\, ח׳ בִּשְׁבָט תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -5002,19 +4950,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270123@maor-orhachaim.ics
-DTSTAMP:20261225T105643Z
-DTSTART;TZID=Asia/Jerusalem:20270123T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
-DESCRIPTION:נהריה\, ט״ו בִּשְׁבָט תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T065000
@@ -5138,7 +5073,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270123@maor-orhachaim.ics
 DTSTAMP:20261225T105643Z
 DTSTART;TZID=Asia/Jerusalem:20270123T171600
-SUMMARY:צאת הכוכבים ‎17:16‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:16‎
 DESCRIPTION:נהריה\, ט״ו בִּשְׁבָט תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -6205,19 +6140,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270130@maor-orhachaim.ics
-DTSTAMP:20261225T105716Z
-DTSTART;TZID=Asia/Jerusalem:20270130T053800
-SUMMARY:זמן טלית ותפילין ‎5:38‎
-DESCRIPTION:נהריה\, כ״ב בִּשְׁבָט תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T064800
@@ -6341,7 +6263,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270130@maor-orhachaim.ics
 DTSTAMP:20261225T105716Z
 DTSTART;TZID=Asia/Jerusalem:20270130T172300
-SUMMARY:צאת הכוכבים ‎17:23‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:23‎
 DESCRIPTION:נהריה\, כ״ב בִּשְׁבָט תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -7409,19 +7331,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270206@maor-orhachaim.ics
-DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270206T053200
-SUMMARY:זמן טלית ותפילין ‎5:32‎
-DESCRIPTION:נהריה\, כ״ט בִּשְׁבָט תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T064300
@@ -7545,7 +7454,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270206@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
 DTSTART;TZID=Asia/Jerusalem:20270206T173000
-SUMMARY:צאת הכוכבים ‎17:30‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:30‎
 DESCRIPTION:נהריה\, כ״ט בִּשְׁבָט תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -8612,19 +8521,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270213@maor-orhachaim.ics
-DTSTAMP:20261225T105748Z
-DTSTART;TZID=Asia/Jerusalem:20270213T052400
-SUMMARY:זמן טלית ותפילין ‎5:24‎
-DESCRIPTION:נהריה\, ו׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T063700
@@ -8748,7 +8644,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270213@maor-orhachaim.ics
 DTSTAMP:20261225T105748Z
 DTSTART;TZID=Asia/Jerusalem:20270213T173600
-SUMMARY:צאת הכוכבים ‎17:36‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:36‎
 DESCRIPTION:נהריה\, ו׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -9816,19 +9712,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270220@maor-orhachaim.ics
-DTSTAMP:20261225T105811Z
-DTSTART;TZID=Asia/Jerusalem:20270220T051600
-SUMMARY:זמן טלית ותפילין ‎5:16‎
-DESCRIPTION:נהריה\, י״ג בַּאֲדָר א׳ תשפ״ז\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T062900
@@ -9952,7 +9835,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270220@maor-orhachaim.ics
 DTSTAMP:20261225T105811Z
 DTSTART;TZID=Asia/Jerusalem:20270220T174300
-SUMMARY:צאת הכוכבים ‎17:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:43‎
 DESCRIPTION:נהריה\, י״ג בַּאֲדָר א׳ תשפ״ז\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -11020,19 +10903,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270227@maor-orhachaim.ics
-DTSTAMP:20261225T105833Z
-DTSTART;TZID=Asia/Jerusalem:20270227T050700
-SUMMARY:זמן טלית ותפילין ‎5:07‎
-DESCRIPTION:נהריה\, כ׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T062300
@@ -11156,7 +11026,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270227@maor-orhachaim.ics
 DTSTAMP:20261225T105833Z
 DTSTART;TZID=Asia/Jerusalem:20270227T174900
-SUMMARY:צאת הכוכבים ‎17:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:49‎
 DESCRIPTION:נהריה\, כ׳ בַּאֲדָר א׳ תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -12224,19 +12094,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270306@maor-orhachaim.ics
-DTSTAMP:20261225T105852Z
-DTSTART;TZID=Asia/Jerusalem:20270306T045700
-SUMMARY:זמן טלית ותפילין ‎4:57‎
-DESCRIPTION:נהריה\, כ״ז בַּאֲדָר א׳ תשפ״ז\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T061400
@@ -12360,7 +12217,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270306@maor-orhachaim.ics
 DTSTAMP:20261225T105852Z
 DTSTART;TZID=Asia/Jerusalem:20270306T175500
-SUMMARY:צאת הכוכבים ‎17:55‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:55‎
 DESCRIPTION:נהריה\, כ״ז בַּאֲדָר א׳ תשפ״ז\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -13428,19 +13285,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270313@maor-orhachaim.ics
-DTSTAMP:20261225T105913Z
-DTSTART;TZID=Asia/Jerusalem:20270313T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:נהריה\, ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T060500
@@ -13564,7 +13408,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270313@maor-orhachaim.ics
 DTSTAMP:20261225T105913Z
 DTSTART;TZID=Asia/Jerusalem:20270313T180000
-SUMMARY:צאת הכוכבים ‎18:00‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:00‎
 DESCRIPTION:נהריה\, ד׳ בַּאֲדָר ב׳ תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -14632,19 +14476,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270320@maor-orhachaim.ics
-DTSTAMP:20261225T105933Z
-DTSTART;TZID=Asia/Jerusalem:20270320T043700
-SUMMARY:זמן טלית ותפילין ‎4:37‎
-DESCRIPTION:נהריה\, י״א בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T055600
@@ -14768,7 +14599,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270320@maor-orhachaim.ics
 DTSTAMP:20261225T105933Z
 DTSTART;TZID=Asia/Jerusalem:20270320T180600
-SUMMARY:צאת הכוכבים ‎18:06‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:06‎
 DESCRIPTION:נהריה\, י״א בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -15836,19 +15667,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270327@maor-orhachaim.ics
-DTSTAMP:20261225T105954Z
-DTSTART;TZID=Asia/Jerusalem:20270327T052600
-SUMMARY:זמן טלית ותפילין ‎5:26‎
-DESCRIPTION:נהריה\, י״ח בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T064600
@@ -15972,7 +15790,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270327@maor-orhachaim.ics
 DTSTAMP:20261225T105954Z
 DTSTART;TZID=Asia/Jerusalem:20270327T191100
-SUMMARY:צאת הכוכבים ‎19:11‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:11‎
 DESCRIPTION:נהריה\, י״ח בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -17040,19 +16858,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270403@maor-orhachaim.ics
-DTSTAMP:20261225T110022Z
-DTSTART;TZID=Asia/Jerusalem:20270403T051600
-SUMMARY:זמן טלית ותפילין ‎5:16‎
-DESCRIPTION:נהריה\, כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T063700
@@ -17176,7 +16981,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270403@maor-orhachaim.ics
 DTSTAMP:20261225T110022Z
 DTSTART;TZID=Asia/Jerusalem:20270403T191600
-SUMMARY:צאת הכוכבים ‎19:16‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:16‎
 DESCRIPTION:נהריה\, כ״ה בַּאֲדָר ב׳ תשפ״ז\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -18242,19 +18047,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270410@maor-orhachaim.ics
-DTSTAMP:20261225T110048Z
-DTSTART;TZID=Asia/Jerusalem:20270410T050500
-SUMMARY:זמן טלית ותפילין ‎5:05‎
-DESCRIPTION:נהריה\, ג׳ בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T062800
@@ -18377,7 +18169,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270410@maor-orhachaim.ics
 DTSTAMP:20261225T110048Z
 DTSTART;TZID=Asia/Jerusalem:20270410T192200
-SUMMARY:צאת הכוכבים ‎19:22‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:22‎
 DESCRIPTION:נהריה\, ג׳ בְּנִיסָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -19439,19 +19231,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270417@maor-orhachaim.ics
-DTSTAMP:20261225T110120Z
-DTSTART;TZID=Asia/Jerusalem:20270417T045600
-SUMMARY:זמן טלית ותפילין ‎4:56‎
-DESCRIPTION:נהריה\, י׳ בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T061800
@@ -19574,7 +19353,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270417@maor-orhachaim.ics
 DTSTAMP:20261225T110120Z
 DTSTART;TZID=Asia/Jerusalem:20270417T192700
-SUMMARY:צאת הכוכבים ‎19:27‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:27‎
 DESCRIPTION:נהריה\, י׳ בְּנִיסָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -20298,19 +20077,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270422@maor-orhachaim.ics
-DTSTAMP:20261225T110133Z
-DTSTART;TZID=Asia/Jerusalem:20270422T044900
-SUMMARY:זמן טלית ותפילין ‎4:49‎
-DESCRIPTION:נהריה\, ט״ו בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T061300
@@ -20434,7 +20200,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270422@maor-orhachaim.ics
 DTSTAMP:20261225T110133Z
 DTSTART;TZID=Asia/Jerusalem:20270422T193100
-SUMMARY:צאת הכוכבים ‎19:31‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:31‎
 DESCRIPTION:נהריה\, ט״ו בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -20461,19 +20227,6 @@ UID:alot-nahariya-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;TZID=Asia/Jerusalem:20270423T044000
 SUMMARY:עלות השחר ‎4:40‎
-DESCRIPTION:נהריה\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20270423@maor-orhachaim.ics
-DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270423T044800
-SUMMARY:זמן טלית ותפילין ‎4:48‎
 DESCRIPTION:נהריה\, ט״ז בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -20642,19 +20395,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270424@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270424T044600
-SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:נהריה\, י״ז בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T061100
@@ -20778,7 +20518,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270424T193200
-SUMMARY:צאת הכוכבים ‎19:32‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:32‎
 DESCRIPTION:נהריה\, י״ז בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -20805,19 +20545,6 @@ UID:alot-nahariya-20270425@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;TZID=Asia/Jerusalem:20270425T043700
 SUMMARY:עלות השחר ‎4:37‎
-DESCRIPTION:נהריה\, י״ח בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20270425@maor-orhachaim.ics
-DTSTAMP:20261225T110137Z
-DTSTART;TZID=Asia/Jerusalem:20270425T044500
-SUMMARY:זמן טלית ותפילין ‎4:45‎
 DESCRIPTION:נהריה\, י״ח בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -20986,19 +20713,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270426@maor-orhachaim.ics
-DTSTAMP:20261225T110143Z
-DTSTART;TZID=Asia/Jerusalem:20270426T044400
-SUMMARY:זמן טלית ותפילין ‎4:44‎
-DESCRIPTION:נהריה\, י״ט בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270426@maor-orhachaim.ics
 DTSTAMP:20261225T110143Z
 DTSTART;TZID=Asia/Jerusalem:20270426T060800
@@ -21149,19 +20863,6 @@ UID:alot-nahariya-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
 DTSTART;TZID=Asia/Jerusalem:20270427T043500
 SUMMARY:עלות השחר ‎4:35‎
-DESCRIPTION:נהריה\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20270427@maor-orhachaim.ics
-DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T044300
-SUMMARY:זמן טלית ותפילין ‎4:43‎
 DESCRIPTION:נהריה\, כ׳ בְּנִיסָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -21329,19 +21030,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270428@maor-orhachaim.ics
-DTSTAMP:20261225T110147Z
-DTSTART;TZID=Asia/Jerusalem:20270428T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
-DESCRIPTION:נהריה\, כ״א בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T060600
@@ -21465,7 +21153,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270428@maor-orhachaim.ics
 DTSTAMP:20261225T110147Z
 DTSTART;TZID=Asia/Jerusalem:20270428T193600
-SUMMARY:צאת הכוכבים ‎19:36‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎19:36‎
 DESCRIPTION:נהריה\, כ״א בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -21845,19 +21533,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270501@maor-orhachaim.ics
-DTSTAMP:20261225T110157Z
-DTSTART;TZID=Asia/Jerusalem:20270501T043800
-SUMMARY:זמן טלית ותפילין ‎4:38‎
-DESCRIPTION:נהריה\, כ״ד בְּנִיסָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T060400
@@ -21981,7 +21656,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270501@maor-orhachaim.ics
 DTSTAMP:20261225T110157Z
 DTSTART;TZID=Asia/Jerusalem:20270501T193800
-SUMMARY:צאת הכוכבים ‎19:38‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:38‎
 DESCRIPTION:נהריה\, כ״ד בְּנִיסָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -23048,19 +22723,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270508@maor-orhachaim.ics
-DTSTAMP:20261225T110229Z
-DTSTART;TZID=Asia/Jerusalem:20270508T043000
-SUMMARY:זמן טלית ותפילין ‎4:30‎
-DESCRIPTION:נהריה\, א׳ בְּאִיָיר תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T055700
@@ -23183,7 +22845,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270508@maor-orhachaim.ics
 DTSTAMP:20261225T110229Z
 DTSTART;TZID=Asia/Jerusalem:20270508T194300
-SUMMARY:צאת הכוכבים ‎19:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:43‎
 DESCRIPTION:נהריה\, א׳ בְּאִיָיר תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -24245,19 +23907,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270515@maor-orhachaim.ics
-DTSTAMP:20261225T110244Z
-DTSTART;TZID=Asia/Jerusalem:20270515T042400
-SUMMARY:זמן טלית ותפילין ‎4:24‎
-DESCRIPTION:נהריה\, ח׳ בְּאִיָיר תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T055100
@@ -24380,7 +24029,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270515@maor-orhachaim.ics
 DTSTAMP:20261225T110244Z
 DTSTART;TZID=Asia/Jerusalem:20270515T194900
-SUMMARY:צאת הכוכבים ‎19:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:49‎
 DESCRIPTION:נהריה\, ח׳ בְּאִיָיר תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -25446,19 +25095,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270522@maor-orhachaim.ics
-DTSTAMP:20261225T110302Z
-DTSTART;TZID=Asia/Jerusalem:20270522T041900
-SUMMARY:זמן טלית ותפילין ‎4:19‎
-DESCRIPTION:נהריה\, ט״ו בְּאִיָיר תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T054700
@@ -25582,7 +25218,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;TZID=Asia/Jerusalem:20270522T195400
-SUMMARY:צאת הכוכבים ‎19:54‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:54‎
 DESCRIPTION:נהריה\, ט״ו בְּאִיָיר תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -26649,19 +26285,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270529@maor-orhachaim.ics
-DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270529T041500
-SUMMARY:זמן טלית ותפילין ‎4:15‎
-DESCRIPTION:נהריה\, כ״ב בְּאִיָיר תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T054400
@@ -26785,7 +26408,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270529@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
 DTSTART;TZID=Asia/Jerusalem:20270529T195800
-SUMMARY:צאת הכוכבים ‎19:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:58‎
 DESCRIPTION:נהריה\, כ״ב בְּאִיָיר תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -27853,19 +27476,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270605@maor-orhachaim.ics
-DTSTAMP:20261225T110339Z
-DTSTART;TZID=Asia/Jerusalem:20270605T041200
-SUMMARY:זמן טלית ותפילין ‎4:12‎
-DESCRIPTION:נהריה\, כ״ט בְּאִיָיר תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T054200
@@ -27989,7 +27599,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270605@maor-orhachaim.ics
 DTSTAMP:20261225T110339Z
 DTSTART;TZID=Asia/Jerusalem:20270605T200200
-SUMMARY:צאת הכוכבים ‎20:02‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:02‎
 DESCRIPTION:נהריה\, כ״ט בְּאִיָיר תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -28880,19 +28490,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270611@maor-orhachaim.ics
-DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T041100
-SUMMARY:זמן טלית ותפילין ‎4:11‎
-DESCRIPTION:נהריה\, ו׳ בְּסִיוָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
 DTSTART;TZID=Asia/Jerusalem:20270611T054100
@@ -29051,19 +28648,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270612@maor-orhachaim.ics
-DTSTAMP:20261225T110357Z
-DTSTART;TZID=Asia/Jerusalem:20270612T041100
-SUMMARY:זמן טלית ותפילין ‎4:11‎
-DESCRIPTION:נהריה\, ז׳ בְּסִיוָן תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T054100
@@ -29186,7 +28770,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;TZID=Asia/Jerusalem:20270612T200600
-SUMMARY:צאת הכוכבים ‎20:06‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:06‎
 DESCRIPTION:נהריה\, ז׳ בְּסִיוָן תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -30251,19 +29835,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270619@maor-orhachaim.ics
-DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270619T041200
-SUMMARY:זמן טלית ותפילין ‎4:12‎
-DESCRIPTION:נהריה\, י״ד בְּסִיוָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T054200
@@ -30387,7 +29958,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270619@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
 DTSTART;TZID=Asia/Jerusalem:20270619T200800
-SUMMARY:צאת הכוכבים ‎20:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:08‎
 DESCRIPTION:נהריה\, י״ד בְּסִיוָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -31454,19 +31025,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270626@maor-orhachaim.ics
-DTSTAMP:20261225T110438Z
-DTSTART;TZID=Asia/Jerusalem:20270626T041300
-SUMMARY:זמן טלית ותפילין ‎4:13‎
-DESCRIPTION:נהריה\, כ״א בְּסִיוָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T054300
@@ -31590,7 +31148,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270626@maor-orhachaim.ics
 DTSTAMP:20261225T110438Z
 DTSTART;TZID=Asia/Jerusalem:20270626T200900
-SUMMARY:צאת הכוכבים ‎20:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:09‎
 DESCRIPTION:נהריה\, כ״א בְּסִיוָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -32658,19 +32216,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270703@maor-orhachaim.ics
-DTSTAMP:20261225T110452Z
-DTSTART;TZID=Asia/Jerusalem:20270703T041600
-SUMMARY:זמן טלית ותפילין ‎4:16‎
-DESCRIPTION:נהריה\, כ״ח בְּסִיוָן תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T054600
@@ -32794,7 +32339,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270703@maor-orhachaim.ics
 DTSTAMP:20261225T110452Z
 DTSTART;TZID=Asia/Jerusalem:20270703T200900
-SUMMARY:צאת הכוכבים ‎20:09‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:09‎
 DESCRIPTION:נהריה\, כ״ח בְּסִיוָן תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -33861,19 +33406,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270710@maor-orhachaim.ics
-DTSTAMP:20261225T110513Z
-DTSTART;TZID=Asia/Jerusalem:20270710T042000
-SUMMARY:זמן טלית ותפילין ‎4:20‎
-DESCRIPTION:נהריה\, ה׳ בְּתַמּוּז תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T054900
@@ -33997,7 +33529,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270710@maor-orhachaim.ics
 DTSTAMP:20261225T110513Z
 DTSTART;TZID=Asia/Jerusalem:20270710T200800
-SUMMARY:צאת הכוכבים ‎20:08‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:08‎
 DESCRIPTION:נהריה\, ה׳ בְּתַמּוּז תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -35065,19 +34597,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270717@maor-orhachaim.ics
-DTSTAMP:20261225T110538Z
-DTSTART;TZID=Asia/Jerusalem:20270717T042500
-SUMMARY:זמן טלית ותפילין ‎4:25‎
-DESCRIPTION:נהריה\, י״ב בְּתַמּוּז תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T055400
@@ -35201,7 +34720,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270717@maor-orhachaim.ics
 DTSTAMP:20261225T110538Z
 DTSTART;TZID=Asia/Jerusalem:20270717T200500
-SUMMARY:צאת הכוכבים ‎20:05‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:05‎
 DESCRIPTION:נהריה\, י״ב בְּתַמּוּז תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -36269,19 +35788,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270724@maor-orhachaim.ics
-DTSTAMP:20261225T110558Z
-DTSTART;TZID=Asia/Jerusalem:20270724T043000
-SUMMARY:זמן טלית ותפילין ‎4:30‎
-DESCRIPTION:נהריה\, י״ט בְּתַמּוּז תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T055800
@@ -36405,7 +35911,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270724@maor-orhachaim.ics
 DTSTAMP:20261225T110558Z
 DTSTART;TZID=Asia/Jerusalem:20270724T200100
-SUMMARY:צאת הכוכבים ‎20:01‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎20:01‎
 DESCRIPTION:נהריה\, י״ט בְּתַמּוּז תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -37473,19 +36979,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270731@maor-orhachaim.ics
-DTSTAMP:20261225T110631Z
-DTSTART;TZID=Asia/Jerusalem:20270731T043600
-SUMMARY:זמן טלית ותפילין ‎4:36‎
-DESCRIPTION:נהריה\, כ״ו בְּתַמּוּז תשפ״ז\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T060300
@@ -37609,7 +37102,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270731@maor-orhachaim.ics
 DTSTAMP:20261225T110631Z
 DTSTART;TZID=Asia/Jerusalem:20270731T195600
-SUMMARY:צאת הכוכבים ‎19:56‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:56‎
 DESCRIPTION:נהריה\, כ״ו בְּתַמּוּז תשפ״ז\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -38674,19 +38167,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270807@maor-orhachaim.ics
-DTSTAMP:20261225T110657Z
-DTSTART;TZID=Asia/Jerusalem:20270807T044100
-SUMMARY:זמן טלית ותפילין ‎4:41‎
-DESCRIPTION:נהריה\, ד׳ בְּאָב תשפ״ז\n\nהזמנים בע
- יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
- מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
- יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
- למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T060800
@@ -38809,7 +38289,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270807@maor-orhachaim.ics
 DTSTAMP:20261225T110657Z
 DTSTART;TZID=Asia/Jerusalem:20270807T195000
-SUMMARY:צאת הכוכבים ‎19:50‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:50‎
 DESCRIPTION:נהריה\, ד׳ בְּאָב תשפ״ז\n\nהזמנים בע
  יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
  מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
@@ -39533,11 +39013,12 @@ UID:tallit-nahariya-20270812@maor-orhachaim.ics
 DTSTAMP:20261225T110712Z
 DTSTART;TZID=Asia/Jerusalem:20270812T044600
 SUMMARY:זמן טלית ותפילין ‎4:46‎
-DESCRIPTION:נהריה\, ט׳ בְּאָב תשפ״ז\n\nהזמנים בע
- יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
- מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
- יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
- למעשה יש להתייעץ עם רב.
+DESCRIPTION:נהריה\, ט׳ בְּאָב תשפ״ז\nתשעה באב: י
+ ש נוהגים להניח תפילין רק במנחה.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -39871,19 +39352,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270814@maor-orhachaim.ics
-DTSTAMP:20261225T110716Z
-DTSTART;TZID=Asia/Jerusalem:20270814T044700
-SUMMARY:זמן טלית ותפילין ‎4:47‎
-DESCRIPTION:נהריה\, י״א בְּאָב תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T061200
@@ -40006,7 +39474,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270814@maor-orhachaim.ics
 DTSTAMP:20261225T110716Z
 DTSTART;TZID=Asia/Jerusalem:20270814T194300
-SUMMARY:צאת הכוכבים ‎19:43‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:43‎
 DESCRIPTION:נהריה\, י״א בְּאָב תשפ״ז\n\nהזמנים ב
  עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
  המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
@@ -41068,19 +40536,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270821@maor-orhachaim.ics
-DTSTAMP:20261225T110738Z
-DTSTART;TZID=Asia/Jerusalem:20270821T045300
-SUMMARY:זמן טלית ותפילין ‎4:53‎
-DESCRIPTION:נהריה\, י״ח בְּאָב תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T061700
@@ -41203,7 +40658,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270821@maor-orhachaim.ics
 DTSTAMP:20261225T110738Z
 DTSTART;TZID=Asia/Jerusalem:20270821T193500
-SUMMARY:צאת הכוכבים ‎19:35‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:35‎
 DESCRIPTION:נהריה\, י״ח בְּאָב תשפ״ז\n\nהזמנים ב
  עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
  המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
@@ -42265,19 +41720,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270828@maor-orhachaim.ics
-DTSTAMP:20261225T110756Z
-DTSTART;TZID=Asia/Jerusalem:20270828T045900
-SUMMARY:זמן טלית ותפילין ‎4:59‎
-DESCRIPTION:נהריה\, כ״ה בְּאָב תשפ״ז\n\nהזמנים ב
- עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
- המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
- סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
-  למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T062200
@@ -42400,7 +41842,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270828@maor-orhachaim.ics
 DTSTAMP:20261225T110756Z
 DTSTART;TZID=Asia/Jerusalem:20270828T192600
-SUMMARY:צאת הכוכבים ‎19:26‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:26‎
 DESCRIPTION:נהריה\, כ״ה בְּאָב תשפ״ז\n\nהזמנים ב
  עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
  המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
@@ -43462,19 +42904,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270904@maor-orhachaim.ics
-DTSTAMP:20261225T110818Z
-DTSTART;TZID=Asia/Jerusalem:20270904T050500
-SUMMARY:זמן טלית ותפילין ‎5:05‎
-DESCRIPTION:נהריה\, ב׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T062700
@@ -43597,7 +43026,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;TZID=Asia/Jerusalem:20270904T191700
-SUMMARY:צאת הכוכבים ‎19:17‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:17‎
 DESCRIPTION:נהריה\, ב׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -44659,19 +44088,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270911@maor-orhachaim.ics
-DTSTAMP:20261225T110858Z
-DTSTART;TZID=Asia/Jerusalem:20270911T051100
-SUMMARY:זמן טלית ותפילין ‎5:11‎
-DESCRIPTION:נהריה\, ט׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים
-  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
- ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
-  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
- ם. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T063200
@@ -44794,7 +44210,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270911@maor-orhachaim.ics
 DTSTAMP:20261225T110858Z
 DTSTART;TZID=Asia/Jerusalem:20270911T190700
-SUMMARY:צאת הכוכבים ‎19:07‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎19:07‎
 DESCRIPTION:נהריה\, ט׳ בֶּאֱלוּל תשפ״ז\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
@@ -45861,19 +45277,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270918@maor-orhachaim.ics
-DTSTAMP:20261225T110939Z
-DTSTART;TZID=Asia/Jerusalem:20270918T051700
-SUMMARY:זמן טלית ותפילין ‎5:17‎
-DESCRIPTION:נהריה\, ט״ז בֶּאֱלוּל תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T063600
@@ -45997,7 +45400,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270918@maor-orhachaim.ics
 DTSTAMP:20261225T110939Z
 DTSTART;TZID=Asia/Jerusalem:20270918T185700
-SUMMARY:צאת הכוכבים ‎18:57‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:57‎
 DESCRIPTION:נהריה\, ט״ז בֶּאֱלוּל תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -47064,19 +46467,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20270925@maor-orhachaim.ics
-DTSTAMP:20261225T110954Z
-DTSTART;TZID=Asia/Jerusalem:20270925T052300
-SUMMARY:זמן טלית ותפילין ‎5:23‎
-DESCRIPTION:נהריה\, כ״ג בֶּאֱלוּל תשפ״ז\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T064100
@@ -47200,7 +46590,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20270925@maor-orhachaim.ics
 DTSTAMP:20261225T110954Z
 DTSTART;TZID=Asia/Jerusalem:20270925T184800
-SUMMARY:צאת הכוכבים ‎18:48‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:48‎
 DESCRIPTION:נהריה\, כ״ג בֶּאֱלוּל תשפ״ז\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -48268,19 +47658,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271002@maor-orhachaim.ics
-DTSTAMP:20261225T111012Z
-DTSTART;TZID=Asia/Jerusalem:20271002T052900
-SUMMARY:זמן טלית ותפילין ‎5:29‎
-DESCRIPTION:נהריה\, א׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T064600
@@ -48404,7 +47781,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;TZID=Asia/Jerusalem:20271002T183800
-SUMMARY:צאת הכוכבים ‎18:38‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:38‎
 DESCRIPTION:נהריה\, א׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -48431,19 +47808,6 @@ UID:alot-nahariya-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T052300
 SUMMARY:עלות השחר ‎5:23‎
-DESCRIPTION:נהריה\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20271003@maor-orhachaim.ics
-DTSTAMP:20261225T111019Z
-DTSTART;TZID=Asia/Jerusalem:20271003T052900
-SUMMARY:זמן טלית ותפילין ‎5:29‎
 DESCRIPTION:נהריה\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -48576,7 +47940,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271003@maor-orhachaim.ics
 DTSTAMP:20261225T111019Z
 DTSTART;TZID=Asia/Jerusalem:20271003T183700
-SUMMARY:צאת הכוכבים ‎18:37‎
+SUMMARY:צאת הכוכבים (לפני צאת החג) ‎18:37‎
 DESCRIPTION:נהריה\, ב׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -49472,19 +48836,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271009@maor-orhachaim.ics
-DTSTAMP:20261225T111036Z
-DTSTART;TZID=Asia/Jerusalem:20271009T053500
-SUMMARY:זמן טלית ותפילין ‎5:35‎
-DESCRIPTION:נהריה\, ח׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T065200
@@ -49608,7 +48959,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271009@maor-orhachaim.ics
 DTSTAMP:20261225T111036Z
 DTSTART;TZID=Asia/Jerusalem:20271009T182900
-SUMMARY:צאת הכוכבים ‎18:29‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:29‎
 DESCRIPTION:נהריה\, ח׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -49816,19 +49167,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271011@maor-orhachaim.ics
-DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271011T053700
-SUMMARY:זמן טלית ותפילין ‎5:37‎
-DESCRIPTION:נהריה\, י׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T065300
@@ -49952,7 +49290,8 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271011@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
 DTSTART;TZID=Asia/Jerusalem:20271011T182600
-SUMMARY:צאת הכוכבים ‎18:26‎
+SUMMARY:צאת הכוכבים (לפני צאת יום הכיפורים) ‎
+ 18:26‎
 DESCRIPTION:נהריה\, י׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -50676,19 +50015,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271016@maor-orhachaim.ics
-DTSTAMP:20261225T111055Z
-DTSTART;TZID=Asia/Jerusalem:20271016T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:נהריה\, ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T065600
@@ -50812,7 +50138,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;TZID=Asia/Jerusalem:20271016T182000
-SUMMARY:צאת הכוכבים ‎18:20‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:20‎
 DESCRIPTION:נהריה\, ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -50839,19 +50165,6 @@ UID:alot-nahariya-20271017@maor-orhachaim.ics
 DTSTAMP:20261225T111059Z
 DTSTART;TZID=Asia/Jerusalem:20271017T053500
 SUMMARY:עלות השחר ‎5:35‎
-DESCRIPTION:נהריה\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20271017@maor-orhachaim.ics
-DTSTAMP:20261225T111059Z
-DTSTART;TZID=Asia/Jerusalem:20271017T054200
-SUMMARY:זמן טלית ותפילין ‎5:42‎
 DESCRIPTION:נהריה\, ט״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -51020,19 +50333,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271018@maor-orhachaim.ics
-DTSTAMP:20261225T111103Z
-DTSTART;TZID=Asia/Jerusalem:20271018T054300
-SUMMARY:זמן טלית ותפילין ‎5:43‎
-DESCRIPTION:נהריה\, י״ז בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271018@maor-orhachaim.ics
 DTSTAMP:20261225T111103Z
 DTSTART;TZID=Asia/Jerusalem:20271018T065700
@@ -51183,19 +50483,6 @@ UID:alot-nahariya-20271019@maor-orhachaim.ics
 DTSTAMP:20261225T111104Z
 DTSTART;TZID=Asia/Jerusalem:20271019T053700
 SUMMARY:עלות השחר ‎5:37‎
-DESCRIPTION:נהריה\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20271019@maor-orhachaim.ics
-DTSTAMP:20261225T111104Z
-DTSTART;TZID=Asia/Jerusalem:20271019T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
 DESCRIPTION:נהריה\, י״ח בְּתִשְׁרֵי תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -51364,19 +50651,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271020@maor-orhachaim.ics
-DTSTAMP:20261225T111106Z
-DTSTART;TZID=Asia/Jerusalem:20271020T054500
-SUMMARY:זמן טלית ותפילין ‎5:45‎
-DESCRIPTION:נהריה\, י״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271020@maor-orhachaim.ics
 DTSTAMP:20261225T111106Z
 DTSTART;TZID=Asia/Jerusalem:20271020T065900
@@ -51527,19 +50801,6 @@ UID:alot-nahariya-20271021@maor-orhachaim.ics
 DTSTAMP:20261225T111107Z
 DTSTART;TZID=Asia/Jerusalem:20271021T053900
 SUMMARY:עלות השחר ‎5:39‎
-DESCRIPTION:נהריה\, כ׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:tallit-nahariya-20271021@maor-orhachaim.ics
-DTSTAMP:20261225T111107Z
-DTSTART;TZID=Asia/Jerusalem:20271021T054600
-SUMMARY:זמן טלית ותפילין ‎5:46‎
 DESCRIPTION:נהריה\, כ׳ בְּתִשְׁרֵי תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -51708,19 +50969,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271022@maor-orhachaim.ics
-DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271022T054700
-SUMMARY:זמן טלית ותפילין ‎5:47‎
-DESCRIPTION:נהריה\, כ״א בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
 DTSTART;TZID=Asia/Jerusalem:20271022T070000
@@ -51880,19 +51128,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271023@maor-orhachaim.ics
-DTSTAMP:20261225T111115Z
-DTSTART;TZID=Asia/Jerusalem:20271023T054800
-SUMMARY:זמן טלית ותפילין ‎5:48‎
-DESCRIPTION:נהריה\, כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T070100
@@ -52016,7 +51251,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;TZID=Asia/Jerusalem:20271023T181200
-SUMMARY:צאת הכוכבים ‎18:12‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:12‎
 DESCRIPTION:נהריה\, כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -53084,19 +52319,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271030@maor-orhachaim.ics
-DTSTAMP:20261225T111137Z
-DTSTART;TZID=Asia/Jerusalem:20271030T055500
-SUMMARY:זמן טלית ותפילין ‎5:55‎
-DESCRIPTION:נהריה\, כ״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T070700
@@ -53220,7 +52442,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271030@maor-orhachaim.ics
 DTSTAMP:20261225T111137Z
 DTSTART;TZID=Asia/Jerusalem:20271030T180400
-SUMMARY:צאת הכוכבים ‎18:04‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎18:04‎
 DESCRIPTION:נהריה\, כ״ט בְּתִשְׁרֵי תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -54288,19 +53510,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271106@maor-orhachaim.ics
-DTSTAMP:20261225T111153Z
-DTSTART;TZID=Asia/Jerusalem:20271106T050200
-SUMMARY:זמן טלית ותפילין ‎5:02‎
-DESCRIPTION:נהריה\, ו׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T061300
@@ -54424,7 +53633,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271106@maor-orhachaim.ics
 DTSTAMP:20261225T111153Z
 DTSTART;TZID=Asia/Jerusalem:20271106T165800
-SUMMARY:צאת הכוכבים ‎16:58‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:58‎
 DESCRIPTION:נהריה\, ו׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -55492,19 +54701,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271113@maor-orhachaim.ics
-DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271113T050900
-SUMMARY:זמן טלית ותפילין ‎5:09‎
-DESCRIPTION:נהריה\, י״ג בְּחֶשְׁוָן תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T061900
@@ -55628,7 +54824,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271113@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
 DTSTART;TZID=Asia/Jerusalem:20271113T165300
-SUMMARY:צאת הכוכבים ‎16:53‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:53‎
 DESCRIPTION:נהריה\, י״ג בְּחֶשְׁוָן תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -56696,19 +55892,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271120@maor-orhachaim.ics
-DTSTAMP:20261225T111234Z
-DTSTART;TZID=Asia/Jerusalem:20271120T051700
-SUMMARY:זמן טלית ותפילין ‎5:17‎
-DESCRIPTION:נהריה\, כ׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T062500
@@ -56832,7 +56015,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271120@maor-orhachaim.ics
 DTSTAMP:20261225T111234Z
 DTSTART;TZID=Asia/Jerusalem:20271120T164900
-SUMMARY:צאת הכוכבים ‎16:49‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:49‎
 DESCRIPTION:נהריה\, כ׳ בְּחֶשְׁוָן תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -57900,19 +57083,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271127@maor-orhachaim.ics
-DTSTAMP:20261225T111258Z
-DTSTART;TZID=Asia/Jerusalem:20271127T052400
-SUMMARY:זמן טלית ותפילין ‎5:24‎
-DESCRIPTION:נהריה\, כ״ז בְּחֶשְׁוָן תשפ״ח\n\nהזמ
- נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
- בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
- , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
- דלים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T063200
@@ -58036,7 +57206,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271127@maor-orhachaim.ics
 DTSTAMP:20261225T111258Z
 DTSTART;TZID=Asia/Jerusalem:20271127T164600
-SUMMARY:צאת הכוכבים ‎16:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:46‎
 DESCRIPTION:נהריה\, כ״ז בְּחֶשְׁוָן תשפ״ח\n\nהזמ
  נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
  בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
@@ -59104,19 +58274,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271204@maor-orhachaim.ics
-DTSTAMP:20261225T111311Z
-DTSTART;TZID=Asia/Jerusalem:20271204T053000
-SUMMARY:זמן טלית ותפילין ‎5:30‎
-DESCRIPTION:נהריה\, ד׳ בְּכִסְלֵו תשפ״ח\n\nהזמני
- ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
- וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
- ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
- ים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T063800
@@ -59240,7 +58397,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271204@maor-orhachaim.ics
 DTSTAMP:20261225T111311Z
 DTSTART;TZID=Asia/Jerusalem:20271204T164500
-SUMMARY:צאת הכוכבים ‎16:45‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:45‎
 DESCRIPTION:נהריה\, ד׳ בְּכִסְלֵו תשפ״ח\n\nהזמני
  ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
  וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
@@ -60308,19 +59465,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271211@maor-orhachaim.ics
-DTSTAMP:20261225T111327Z
-DTSTART;TZID=Asia/Jerusalem:20271211T053600
-SUMMARY:זמן טלית ותפילין ‎5:36‎
-DESCRIPTION:נהריה\, י״א בְּכִסְלֵו תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T064300
@@ -60444,7 +59588,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271211@maor-orhachaim.ics
 DTSTAMP:20261225T111327Z
 DTSTART;TZID=Asia/Jerusalem:20271211T164600
-SUMMARY:צאת הכוכבים ‎16:46‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:46‎
 DESCRIPTION:נהריה\, י״א בְּכִסְלֵו תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -61512,19 +60656,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271218@maor-orhachaim.ics
-DTSTAMP:20261225T111347Z
-DTSTART;TZID=Asia/Jerusalem:20271218T054100
-SUMMARY:זמן טלית ותפילין ‎5:41‎
-DESCRIPTION:נהריה\, י״ח בְּכִסְלֵו תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T064800
@@ -61648,7 +60779,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271218@maor-orhachaim.ics
 DTSTAMP:20261225T111347Z
 DTSTART;TZID=Asia/Jerusalem:20271218T164800
-SUMMARY:צאת הכוכבים ‎16:48‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:48‎
 DESCRIPTION:נהריה\, י״ח בְּכִסְלֵו תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -62716,19 +61847,6 @@ URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:tallit-nahariya-20271225@maor-orhachaim.ics
-DTSTAMP:20261225T111400Z
-DTSTART;TZID=Asia/Jerusalem:20271225T054400
-SUMMARY:זמן טלית ותפילין ‎5:44‎
-DESCRIPTION:נהריה\, כ״ה בְּכִסְלֵו תשפ״ח\n\nהזמנ
- ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
- לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
- על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
- לים. למעשה יש להתייעץ עם רב.
-URL:https://rqbytr-blip.github.io/luach/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:netz-nahariya-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T065100
@@ -62852,7 +61970,7 @@ BEGIN:VEVENT
 UID:tzet-nahariya-20271225@maor-orhachaim.ics
 DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T165100
-SUMMARY:צאת הכוכבים ‎16:51‎
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:51‎
 DESCRIPTION:נהריה\, כ״ה בְּכִסְלֵו תשפ״ח\n\nהזמנ
  ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
  לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
@@ -62867,6 +61985,178 @@ DTSTAMP:20261225T111400Z
 DTSTART;TZID=Asia/Jerusalem:20271225T234000
 SUMMARY:חצות הלילה ‎23:40‎
 DESCRIPTION:נהריה\, הלילה שבין 25.12 ל-26.12\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T053900
+SUMMARY:עלות השחר ‎5:39‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T054500
+SUMMARY:זמן טלית ותפילין ‎5:45‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T065200
+SUMMARY:הנץ החמה ‎6:52‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\nהזריח
+ ה הנראית המוקדמת בעיר\, מעל ההרים שממזרח\,
+  בהתאמה ללוחות חי. בחלק מהשכונות היא מאוח
+ רת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרש
+ מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
+ ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
+ י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
+ .
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T095900
+SUMMARY:סוף זמן תפילה ‎9:59‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T114000
+SUMMARY:חצות היום ‎11:40‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T121000
+SUMMARY:מנחה גדולה ‎12:10‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T143600
+SUMMARY:מנחה קטנה ‎14:36‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T154900
+SUMMARY:פלג המנחה ‎15:49‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T164000
+SUMMARY:שקיעה ‎16:40‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T165200
+SUMMARY:צאת הכוכבים ‎16:52‎
+DESCRIPTION:נהריה\, כ״ו בְּכִסְלֵו תשפ״ח\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-nahariya-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;TZID=Asia/Jerusalem:20271226T234000
+SUMMARY:חצות הלילה ‎23:40‎
+DESCRIPTION:נהריה\, הלילה שבין 26.12 ל-27.12\n\nהזמנים
   בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
  ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
   בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי

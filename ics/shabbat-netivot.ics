@@ -28,13 +28,14 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:candles-netivot-20261225@maor-orhachaim.ics
 DTSTAMP:20261225T105504Z
-DTSTART;TZID=Asia/Jerusalem:20261225T162500
-SUMMARY:כניסת שבת ‎16:25‎
-DESCRIPTION:נתיבות\, פרשת ויחי\nהדלקת נרות: 16:25\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20261225T161500
+SUMMARY:כניסת שבת ‎16:15‎
+DESCRIPTION:נתיבות\, פרשת ויחי\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -79,13 +80,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270101@maor-orhachaim.ics
 DTSTAMP:20261225T105529Z
-DTSTART;TZID=Asia/Jerusalem:20270101T163000
-SUMMARY:כניסת שבת ‎16:30‎
-DESCRIPTION:נתיבות\, פרשת שמות\nהדלקת נרות: 16:30\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270101T162000
+SUMMARY:כניסת שבת ‎16:20‎
+DESCRIPTION:נתיבות\, פרשת שמות\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -130,13 +132,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270108@maor-orhachaim.ics
 DTSTAMP:20261225T105602Z
-DTSTART;TZID=Asia/Jerusalem:20270108T163500
-SUMMARY:כניסת שבת ‎16:35‎
-DESCRIPTION:נתיבות\, פרשת וארא\nהדלקת נרות: 16:35\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270108T162500
+SUMMARY:כניסת שבת ‎16:25‎
+DESCRIPTION:נתיבות\, פרשת וארא\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -192,13 +195,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270115@maor-orhachaim.ics
 DTSTAMP:20261225T105626Z
-DTSTART;TZID=Asia/Jerusalem:20270115T164100
-SUMMARY:כניסת שבת ‎16:41‎
-DESCRIPTION:נתיבות\, פרשת בא\nהדלקת נרות: 16:41\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270115T163100
+SUMMARY:כניסת שבת ‎16:31‎
+DESCRIPTION:נתיבות\, פרשת בא\nלפי מנהג המקום\, 30 
+ דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -243,13 +247,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270122@maor-orhachaim.ics
 DTSTAMP:20261225T105639Z
-DTSTART;TZID=Asia/Jerusalem:20270122T164800
-SUMMARY:כניסת שבת ‎16:48‎
-DESCRIPTION:נתיבות\, פרשת בשלח\nהדלקת נרות: 16:48\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270122T163800
+SUMMARY:כניסת שבת ‎16:38‎
+DESCRIPTION:נתיבות\, פרשת בשלח\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -305,13 +310,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270129@maor-orhachaim.ics
 DTSTAMP:20261225T105707Z
-DTSTART;TZID=Asia/Jerusalem:20270129T165400
-SUMMARY:כניסת שבת ‎16:54‎
-DESCRIPTION:נתיבות\, פרשת יתרו\nהדלקת נרות: 16:54\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270129T164400
+SUMMARY:כניסת שבת ‎16:44‎
+DESCRIPTION:נתיבות\, פרשת יתרו\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -356,13 +362,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270205@maor-orhachaim.ics
 DTSTAMP:20261225T105730Z
-DTSTART;TZID=Asia/Jerusalem:20270205T170100
-SUMMARY:כניסת שבת ‎17:01‎
-DESCRIPTION:נתיבות\, פרשת משפטים\nהדלקת נרות: 17:0
- 1\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270205T165100
+SUMMARY:כניסת שבת ‎16:51‎
+DESCRIPTION:נתיבות\, פרשת משפטים\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -429,13 +436,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270212@maor-orhachaim.ics
 DTSTAMP:20261225T105746Z
-DTSTART;TZID=Asia/Jerusalem:20270212T170700
-SUMMARY:כניסת שבת ‎17:07‎
-DESCRIPTION:נתיבות\, פרשת תרומה\nהדלקת נרות: 17:07\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270212T165700
+SUMMARY:כניסת שבת ‎16:57‎
+DESCRIPTION:נתיבות\, פרשת תרומה\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -480,13 +488,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270219@maor-orhachaim.ics
 DTSTAMP:20261225T105809Z
-DTSTART;TZID=Asia/Jerusalem:20270219T171300
-SUMMARY:כניסת שבת ‎17:13‎
-DESCRIPTION:נתיבות\, פרשת תצוה\nהדלקת נרות: 17:13\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270219T170300
+SUMMARY:כניסת שבת ‎17:03‎
+DESCRIPTION:נתיבות\, פרשת תצוה\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -554,13 +563,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270226@maor-orhachaim.ics
 DTSTAMP:20261225T105832Z
-DTSTART;TZID=Asia/Jerusalem:20270226T171800
-SUMMARY:כניסת שבת ‎17:18‎
-DESCRIPTION:נתיבות\, פרשת כי תשא\nהדלקת נרות: 17:18
- \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270226T170800
+SUMMARY:כניסת שבת ‎17:08‎
+DESCRIPTION:נתיבות\, פרשת כי תשא\nלפי מנהג המקום
+ \, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -605,13 +615,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270305@maor-orhachaim.ics
 DTSTAMP:20261225T105849Z
-DTSTART;TZID=Asia/Jerusalem:20270305T172300
-SUMMARY:כניסת שבת ‎17:23‎
-DESCRIPTION:נתיבות\, פרשת ויקהל\nהדלקת נרות: 17:23\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270305T171300
+SUMMARY:כניסת שבת ‎17:13‎
+DESCRIPTION:נתיבות\, פרשת ויקהל\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -679,13 +690,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270312@maor-orhachaim.ics
 DTSTAMP:20261225T105912Z
-DTSTART;TZID=Asia/Jerusalem:20270312T172900
-SUMMARY:כניסת שבת ‎17:29‎
-DESCRIPTION:נתיבות\, פרשת פקודי\nהדלקת נרות: 17:29\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270312T171900
+SUMMARY:כניסת שבת ‎17:19‎
+DESCRIPTION:נתיבות\, פרשת פקודי\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -730,13 +742,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270319@maor-orhachaim.ics
 DTSTAMP:20261225T105928Z
-DTSTART;TZID=Asia/Jerusalem:20270319T173400
-SUMMARY:כניסת שבת ‎17:34‎
-DESCRIPTION:נתיבות\, פרשת ויקרא\nהדלקת נרות: 17:34\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270319T172400
+SUMMARY:כניסת שבת ‎17:24‎
+DESCRIPTION:נתיבות\, פרשת ויקרא\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -843,13 +856,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270326@maor-orhachaim.ics
 DTSTAMP:20261225T105952Z
-DTSTART;TZID=Asia/Jerusalem:20270326T183800
-SUMMARY:כניסת שבת ‎18:38‎
-DESCRIPTION:נתיבות\, פרשת צו\nהדלקת נרות: 18:38\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270326T182800
+SUMMARY:כניסת שבת ‎18:28‎
+DESCRIPTION:נתיבות\, פרשת צו\nלפי מנהג המקום\, 30 
+ דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -895,13 +909,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270402@maor-orhachaim.ics
 DTSTAMP:20261225T110012Z
-DTSTART;TZID=Asia/Jerusalem:20270402T184300
-SUMMARY:כניסת שבת ‎18:43‎
-DESCRIPTION:נתיבות\, פרשת שמיני\nהדלקת נרות: 18:43\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270402T183300
+SUMMARY:כניסת שבת ‎18:33‎
+DESCRIPTION:נתיבות\, פרשת שמיני\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -958,13 +973,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270409@maor-orhachaim.ics
 DTSTAMP:20261225T110043Z
-DTSTART;TZID=Asia/Jerusalem:20270409T184700
-SUMMARY:כניסת שבת ‎18:47‎
-DESCRIPTION:נתיבות\, פרשת תזריע\nהדלקת נרות: 18:47\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270409T183700
+SUMMARY:כניסת שבת ‎18:37‎
+DESCRIPTION:נתיבות\, פרשת תזריע\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1009,13 +1025,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270416@maor-orhachaim.ics
 DTSTAMP:20261225T110119Z
-DTSTART;TZID=Asia/Jerusalem:20270416T185200
-SUMMARY:כניסת שבת ‎18:52‎
-DESCRIPTION:נתיבות\, פרשת מצרע\nהדלקת נרות: 18:52\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270416T184200
+SUMMARY:כניסת שבת ‎18:42‎
+DESCRIPTION:נתיבות\, פרשת מצרע\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1071,14 +1088,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270421@maor-orhachaim.ics
 DTSTAMP:20261225T110131Z
-DTSTART;TZID=Asia/Jerusalem:20270421T185500
-SUMMARY:הדלקת נרות ‎18:55‎
-DESCRIPTION:נתיבות\, י״ד בְּנִיסָן תשפ״ז\nהדלקת
-  נרות: 18:55\n\nהזמנים בעיר זו אינם הזמנים הר
- שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
- בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
- רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
- ב.
+DTSTART;TZID=Asia/Jerusalem:20270421T184500
+SUMMARY:הדלקת נרות ‎18:45‎
+DESCRIPTION:נתיבות\, י״ד בְּנִיסָן תשפ״ז\nלפי מ
+ נהג המקום\, 30 דקות לפני השקיעה.\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1133,14 +1150,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
-DTSTART;TZID=Asia/Jerusalem:20270423T185700
-SUMMARY:כניסת שבת ‎18:57‎
-DESCRIPTION:נתיבות\, שבת חול המועד פסח ב׳ (חוה״מ
- )\nהדלקת נרות: 18:57\n\nהזמנים בעיר זו אינם הז
- מנים הרשמיים שפורסמו בלוח המאור. הם חושב
- ו בעזרת בינה מלאכותית\, על בסיס הזמנים שב
- לוח המקורי\, וייתכנו הבדלים. למעשה יש להת
- ייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270423T184700
+SUMMARY:כניסת שבת ‎18:47‎
+DESCRIPTION:נתיבות\, שבת חול המועד פסח\nלפי מנהג
+  המקום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר 
+ זו אינם הזמנים הרשמיים שפורסמו בלוח המאו
+ ר. הם חושבו בעזרת בינה מלאכותית\, על בסיס 
+ הזמנים שבלוח המקורי\, וייתכנו הבדלים. למע
+ שה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1149,12 +1166,11 @@ UID:motzei-netivot-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;TZID=Asia/Jerusalem:20270424T194800
 SUMMARY:צאת שבת ‎19:48‎
-DESCRIPTION:נתיבות\, שבת חול המועד פסח ב׳ (חוה״מ
- )\nצאת שבת: 19:48\n\nהזמנים בעיר זו אינם הזמני
- ם הרשמיים שפורסמו בלוח המאור. הם חושבו בע
- זרת בינה מלאכותית\, על בסיס הזמנים שבלוח 
- המקורי\, וייתכנו הבדלים. למעשה יש להתייעץ
-  עם רב.
+DESCRIPTION:נתיבות\, שבת חול המועד פסח\nצאת שבת: 
+ 19:48\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
+ לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
+ יתכנו הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1163,12 +1179,11 @@ UID:motzei-rt-netivot-20270423@maor-orhachaim.ics
 DTSTAMP:20261225T110136Z
 DTSTART;TZID=Asia/Jerusalem:20270424T203900
 SUMMARY:צאת ר"ת ‎20:39‎
-DESCRIPTION:נתיבות\, שבת חול המועד פסח ב׳ (חוה״מ
- )\nצאת ר"ת: 20:39\n\nהזמנים בעיר זו אינם הזמנים
-  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
- רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
- מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
- עם רב.
+DESCRIPTION:נתיבות\, שבת חול המועד פסח\nצאת ר"ת: 2
+ 0:39\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
+ פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
+ אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
+ תכנו הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1177,9 +1192,12 @@ UID:parasha-netivot-20270424@maor-orhachaim.ics
 DTSTAMP:20261225T110137Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-SUMMARY:שבת חול המועד פסח ב׳ (חוה״מ)
-DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nמקור: https://maor.
- orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:שבת חול המועד פסח
+DESCRIPTION:י״ז בְּנִיסָן תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת חול המועד פסח ב׳ (חוה״מ). השם 
+ בכותרת נקבע לפי התאריך העברי ורצף הפרשות
+ .\n\nמקור: https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year
+ =2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=24&cal_month=4&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -1231,14 +1249,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270427@maor-orhachaim.ics
 DTSTAMP:20261225T110146Z
-DTSTART;TZID=Asia/Jerusalem:20270427T185900
-SUMMARY:הדלקת נרות ‎18:59‎
-DESCRIPTION:נתיבות\, כ׳ בְּנִיסָן תשפ״ז\nהדלקת 
- נרות: 18:59\n\nהזמנים בעיר זו אינם הזמנים הרש
- מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
- ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
- י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
- .
+DTSTART;TZID=Asia/Jerusalem:20270427T184900
+SUMMARY:הדלקת נרות ‎18:49‎
+DESCRIPTION:נתיבות\, כ׳ בְּנִיסָן תשפ״ז\nלפי מנ
+ הג המקום\, 30 דקות לפני השקיעה.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1282,13 +1300,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270430@maor-orhachaim.ics
 DTSTAMP:20261225T110150Z
-DTSTART;TZID=Asia/Jerusalem:20270430T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:נתיבות\, פרשת אחרי מות\nהדלקת נרות: 1
- 9:01\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
- פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
- אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
- תכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270430T185100
+SUMMARY:כניסת שבת ‎18:51‎
+DESCRIPTION:נתיבות\, פרשת אחרי מות\nלפי מנהג המק
+ ום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו א
+ ינם הזמנים הרשמיים שפורסמו בלוח המאור. ה
+ ם חושבו בעזרת בינה מלאכותית\, על בסיס הזמ
+ נים שבלוח המקורי\, וייתכנו הבדלים. למעשה 
+ יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1344,13 +1363,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270507@maor-orhachaim.ics
 DTSTAMP:20261225T110226Z
-DTSTART;TZID=Asia/Jerusalem:20270507T190600
-SUMMARY:כניסת שבת ‎19:06‎
-DESCRIPTION:נתיבות\, פרשת קדשים\nהדלקת נרות: 19:06\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270507T185600
+SUMMARY:כניסת שבת ‎18:56‎
+DESCRIPTION:נתיבות\, פרשת קדשים\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1406,13 +1426,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270514@maor-orhachaim.ics
 DTSTAMP:20261225T110242Z
-DTSTART;TZID=Asia/Jerusalem:20270514T191100
-SUMMARY:כניסת שבת ‎19:11‎
-DESCRIPTION:נתיבות\, פרשת אמור\nהדלקת נרות: 19:11\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270514T190100
+SUMMARY:כניסת שבת ‎19:01‎
+DESCRIPTION:נתיבות\, פרשת אמור\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1468,13 +1489,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
-DTSTART;TZID=Asia/Jerusalem:20270521T191500
-SUMMARY:כניסת שבת ‎19:15‎
-DESCRIPTION:נתיבות\, שבת פסח שני\nהדלקת נרות: 19:15
- \n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270521T190500
+SUMMARY:כניסת שבת ‎19:05‎
+DESCRIPTION:נתיבות\, פרשת בהר\nלפי מנהג המקום\, 30
+  דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1483,11 +1505,11 @@ UID:motzei-netivot-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
 DTSTART;TZID=Asia/Jerusalem:20270522T200700
 SUMMARY:צאת שבת ‎20:07‎
-DESCRIPTION:נתיבות\, שבת פסח שני\nצאת שבת: 20:07\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, פרשת בהר\nצאת שבת: 20:07\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1496,11 +1518,11 @@ UID:motzei-rt-netivot-20270521@maor-orhachaim.ics
 DTSTAMP:20261225T110259Z
 DTSTART;TZID=Asia/Jerusalem:20270522T210200
 SUMMARY:צאת ר"ת ‎21:02‎
-DESCRIPTION:נתיבות\, שבת פסח שני\nצאת ר"ת: 21:02\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, פרשת בהר\nצאת ר"ת: 21:02\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1509,12 +1531,11 @@ UID:parasha-netivot-20270522@maor-orhachaim.ics
 DTSTAMP:20261225T110302Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:שבת פסח שני
-DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהערת היומן (ל
- א מהמקור): הכיתוב במקור מחליף את שם הפרשה.
-  לפי רצף הפרשות זו שבת פרשת בהר.\n\nמקור: http
- s://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-J
- erusalem
+SUMMARY:פרשת בהר
+DESCRIPTION:ט״ו בְּאִיָיר תשפ״ז\n\nהכיתוב בלוח 
+ לשבת זו: שבת פסח שני. השם בכותרת נקבע לפי 
+ התאריך העברי ורצף הפרשות.\n\nמקור: https://maor.o
+ rhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=22&cal_month=5&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -1533,13 +1554,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270528@maor-orhachaim.ics
 DTSTAMP:20261225T110321Z
-DTSTART;TZID=Asia/Jerusalem:20270528T192000
-SUMMARY:כניסת שבת ‎19:20‎
-DESCRIPTION:נתיבות\, פרשת בחקתי\nהדלקת נרות: 19:20\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270528T191000
+SUMMARY:כניסת שבת ‎19:10‎
+DESCRIPTION:נתיבות\, פרשת בחקתי\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1584,13 +1606,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270604@maor-orhachaim.ics
 DTSTAMP:20261225T110335Z
-DTSTART;TZID=Asia/Jerusalem:20270604T192400
-SUMMARY:כניסת שבת ‎19:24‎
-DESCRIPTION:נתיבות\, פרשת במדבר\nהדלקת נרות: 19:24\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270604T191400
+SUMMARY:כניסת שבת ‎19:14‎
+DESCRIPTION:נתיבות\, פרשת במדבר\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1657,14 +1680,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270610@maor-orhachaim.ics
 DTSTAMP:20261225T110351Z
-DTSTART;TZID=Asia/Jerusalem:20270610T192700
-SUMMARY:הדלקת נרות ‎19:27‎
-DESCRIPTION:נתיבות\, ה׳ בְּסִיוָן תשפ״ז\nהדלקת 
- נרות: 19:27\n\nהזמנים בעיר זו אינם הזמנים הרש
- מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
- ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
- י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
- .
+DTSTART;TZID=Asia/Jerusalem:20270610T191700
+SUMMARY:הדלקת נרות ‎19:17‎
+DESCRIPTION:נתיבות\, ה׳ בְּסִיוָן תשפ״ז\nלפי מנ
+ הג המקום\, 30 דקות לפני השקיעה.\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1682,13 +1705,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
-DTSTART;TZID=Asia/Jerusalem:20270611T192700
-SUMMARY:כניסת שבת ‎19:27‎
-DESCRIPTION:נתיבות\, שבת שבועות\nהדלקת נרות: 19:27\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270611T191700
+SUMMARY:כניסת שבת (מאש קיימת) ‎19:17‎
+DESCRIPTION:נתיבות\, פרשת נשא\nלפי מנהג המקום\, 30
+  דקות לפני השקיעה.\nהיום יום טוב\, ולכן מדל
+ יקים רק מאש שדלקה מלפני החג.\n\nהזמנים בעי
+ ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
+ אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
+ ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
+ מעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1697,11 +1722,11 @@ UID:motzei-netivot-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
 DTSTART;TZID=Asia/Jerusalem:20270612T201800
 SUMMARY:צאת שבת ‎20:18‎
-DESCRIPTION:נתיבות\, שבת שבועות\nצאת שבת: 20:18\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, פרשת נשא\nצאת שבת: 20:18\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1710,11 +1735,11 @@ UID:motzei-rt-netivot-20270611@maor-orhachaim.ics
 DTSTAMP:20261225T110356Z
 DTSTART;TZID=Asia/Jerusalem:20270612T211500
 SUMMARY:צאת ר"ת ‎21:15‎
-DESCRIPTION:נתיבות\, שבת שבועות\nצאת ר"ת: 21:15\n\nהז
- מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
-  בלוח המאור. הם חושבו בעזרת בינה מלאכותית
- \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
- בדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, פרשת נשא\nצאת ר"ת: 21:15\n\nהזמנ
+ ים בעיר זו אינם הזמנים הרשמיים שפורסמו ב
+ לוח המאור. הם חושבו בעזרת בינה מלאכותית\, 
+ על בסיס הזמנים שבלוח המקורי\, וייתכנו הבד
+ לים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1723,12 +1748,11 @@ UID:parasha-netivot-20270612@maor-orhachaim.ics
 DTSTAMP:20261225T110357Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
-SUMMARY:שבת שבועות
-DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- התאריך הוא ז׳ בסיוון\, ולפי רצף הפרשות בא
- רץ ישראל זו שבת פרשת נשא.\n\nמקור: https://maor.orh
- achaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:פרשת נשא
+DESCRIPTION:ז׳ בְּסִיוָן תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת שבועות. השם בכותרת נקבע לפי הת
+ אריך העברי ורצף הפרשות.\n\nמקור: https://maor.orhac
+ haim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=12&cal_month=6&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -1736,13 +1760,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270618@maor-orhachaim.ics
 DTSTAMP:20261225T110412Z
-DTSTART;TZID=Asia/Jerusalem:20270618T192900
-SUMMARY:כניסת שבת ‎19:29‎
-DESCRIPTION:נתיבות\, פרשת בהעלתך\nהדלקת נרות: 19:2
- 9\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270618T191900
+SUMMARY:כניסת שבת ‎19:19‎
+DESCRIPTION:נתיבות\, פרשת בהעלתך\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1787,13 +1812,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270625@maor-orhachaim.ics
 DTSTAMP:20261225T110429Z
-DTSTART;TZID=Asia/Jerusalem:20270625T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:נתיבות\, פרשת שלח־לך\nהדלקת נרות: 19:3
- 1\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270625T192100
+SUMMARY:כניסת שבת ‎19:21‎
+DESCRIPTION:נתיבות\, פרשת שלח־לך\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1838,13 +1864,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270702@maor-orhachaim.ics
 DTSTAMP:20261225T110450Z
-DTSTART;TZID=Asia/Jerusalem:20270702T193100
-SUMMARY:כניסת שבת ‎19:31‎
-DESCRIPTION:נתיבות\, פרשת קורח\nהדלקת נרות: 19:31\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270702T192100
+SUMMARY:כניסת שבת ‎19:21‎
+DESCRIPTION:נתיבות\, פרשת קורח\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1911,13 +1938,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270709@maor-orhachaim.ics
 DTSTAMP:20261225T110511Z
-DTSTART;TZID=Asia/Jerusalem:20270709T193000
-SUMMARY:כניסת שבת ‎19:30‎
-DESCRIPTION:נתיבות\, פרשת חוקת\nהדלקת נרות: 19:30\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270709T192000
+SUMMARY:כניסת שבת ‎19:20‎
+DESCRIPTION:נתיבות\, פרשת חוקת\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1962,13 +1990,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270716@maor-orhachaim.ics
 DTSTAMP:20261225T110534Z
-DTSTART;TZID=Asia/Jerusalem:20270716T192800
-SUMMARY:כניסת שבת ‎19:28‎
-DESCRIPTION:נתיבות\, פרשת בלק\nהדלקת נרות: 19:28\n\n
- הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
- מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
- ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
-  הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270716T191800
+SUMMARY:כניסת שבת ‎19:18‎
+DESCRIPTION:נתיבות\, פרשת בלק\nלפי מנהג המקום\, 30
+  דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2053,13 +2082,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270723@maor-orhachaim.ics
 DTSTAMP:20261225T110551Z
-DTSTART;TZID=Asia/Jerusalem:20270723T192400
-SUMMARY:כניסת שבת ‎19:24‎
-DESCRIPTION:נתיבות\, פרשת פינחס\nהדלקת נרות: 19:24\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270723T191400
+SUMMARY:כניסת שבת ‎19:14‎
+DESCRIPTION:נתיבות\, פרשת פינחס\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2105,13 +2135,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270730@maor-orhachaim.ics
 DTSTAMP:20261225T110620Z
-DTSTART;TZID=Asia/Jerusalem:20270730T192000
-SUMMARY:כניסת שבת ‎19:20‎
-DESCRIPTION:נתיבות\, פרשת מטות־מסעי\nהדלקת נרות
- : 19:20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים
-  שפורסמו בלוח המאור. הם חושבו בעזרת בינה 
- מלאכותית\, על בסיס הזמנים שבלוח המקורי\, ו
- ייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270730T191000
+SUMMARY:כניסת שבת ‎19:10‎
+DESCRIPTION:נתיבות\, פרשת מטות־מסעי\nלפי מנהג ה
+ מקום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר ז
+ ו אינם הזמנים הרשמיים שפורסמו בלוח המאור
+ . הם חושבו בעזרת בינה מלאכותית\, על בסיס ה
+ זמנים שבלוח המקורי\, וייתכנו הבדלים. למעש
+ ה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2168,13 +2199,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270806@maor-orhachaim.ics
 DTSTAMP:20261225T110656Z
-DTSTART;TZID=Asia/Jerusalem:20270806T191500
-SUMMARY:כניסת שבת ‎19:15‎
-DESCRIPTION:נתיבות\, פרשת דברים\nהדלקת נרות: 19:15\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270806T190500
+SUMMARY:כניסת שבת ‎19:05‎
+DESCRIPTION:נתיבות\, פרשת דברים\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2258,13 +2290,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270813@maor-orhachaim.ics
 DTSTAMP:20261225T110714Z
-DTSTART;TZID=Asia/Jerusalem:20270813T190800
-SUMMARY:כניסת שבת ‎19:08‎
-DESCRIPTION:נתיבות\, פרשת ואתחנן\nהדלקת נרות: 19:0
- 8\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270813T185800
+SUMMARY:כניסת שבת ‎18:58‎
+DESCRIPTION:נתיבות\, פרשת ואתחנן\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2320,13 +2353,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270820@maor-orhachaim.ics
 DTSTAMP:20261225T110737Z
-DTSTART;TZID=Asia/Jerusalem:20270820T190100
-SUMMARY:כניסת שבת ‎19:01‎
-DESCRIPTION:נתיבות\, פרשת עקב\nהדלקת נרות: 19:01\n\n
- הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
- מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
- ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
-  הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270820T185100
+SUMMARY:כניסת שבת ‎18:51‎
+DESCRIPTION:נתיבות\, פרשת עקב\nלפי מנהג המקום\, 30
+  דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2371,13 +2405,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270827@maor-orhachaim.ics
 DTSTAMP:20261225T110753Z
-DTSTART;TZID=Asia/Jerusalem:20270827T185300
-SUMMARY:כניסת שבת ‎18:53‎
-DESCRIPTION:נתיבות\, פרשת ראה\nהדלקת נרות: 18:53\n\n
- הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
- מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
- ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
-  הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270827T184300
+SUMMARY:כניסת שבת ‎18:43‎
+DESCRIPTION:נתיבות\, פרשת ראה\nלפי מנהג המקום\, 30
+  דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2444,14 +2479,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
-DTSTART;TZID=Asia/Jerusalem:20270903T184500
-SUMMARY:כניסת שבת ‎18:45‎
-DESCRIPTION:נתיבות\, שבת ראש השנה למעשר בהמה\nהד
- לקת נרות: 18:45\n\nהזמנים בעיר זו אינם הזמנים
-  הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
- רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
- מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
- עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270903T183500
+SUMMARY:כניסת שבת ‎18:35‎
+DESCRIPTION:נתיבות\, פרשת שופטים\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2460,12 +2495,11 @@ UID:motzei-netivot-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
 DTSTART;TZID=Asia/Jerusalem:20270904T193400
 SUMMARY:צאת שבת ‎19:34‎
-DESCRIPTION:נתיבות\, שבת ראש השנה למעשר בהמה\nצא
- ת שבת: 19:34\n\nהזמנים בעיר זו אינם הזמנים הר
- שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
- בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
- רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
- ב.
+DESCRIPTION:נתיבות\, פרשת שופטים\nצאת שבת: 19:34\n\n
+ הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
+ מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
+ ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
+  הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2474,12 +2508,11 @@ UID:motzei-rt-netivot-20270903@maor-orhachaim.ics
 DTSTAMP:20261225T110817Z
 DTSTART;TZID=Asia/Jerusalem:20270904T202100
 SUMMARY:צאת ר"ת ‎20:21‎
-DESCRIPTION:נתיבות\, שבת ראש השנה למעשר בהמה\nצא
- ת ר"ת: 20:21\n\nהזמנים בעיר זו אינם הזמנים הרש
- מיים שפורסמו בלוח המאור. הם חושבו בעזרת ב
- ינה מלאכותית\, על בסיס הזמנים שבלוח המקור
- י\, וייתכנו הבדלים. למעשה יש להתייעץ עם רב
- .
+DESCRIPTION:נתיבות\, פרשת שופטים\nצאת ר"ת: 20:21\n\nה
+ זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
+ ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
+ ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
+ הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2488,12 +2521,12 @@ UID:parasha-netivot-20270904@maor-orhachaim.ics
 DTSTAMP:20261225T110818Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-SUMMARY:שבת ראש השנה למעשר בהמה
-DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהערת היומן (לא
-  מהמקור): הכיתוב במקור מחליף את שם הפרשה. 
- לפי רצף הפרשות זו שבת פרשת שופטים.\n\nמקור:
-  https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_city=
- IL-Jerusalem
+SUMMARY:פרשת שופטים
+DESCRIPTION:ב׳ בֶּאֱלוּל תשפ״ז\n\nהכיתוב בלוח ל
+ שבת זו: שבת ראש השנה למעשר בהמה. השם בכותר
+ ת נקבע לפי התאריך העברי ורצף הפרשות.\n\nמק
+ ור: https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_
+ city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=4&cal_month=9&cal_year=2027&cal_cit
  y=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -2501,13 +2534,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270910@maor-orhachaim.ics
 DTSTAMP:20261225T110855Z
-DTSTART;TZID=Asia/Jerusalem:20270910T183600
-SUMMARY:כניסת שבת ‎18:36‎
-DESCRIPTION:נתיבות\, פרשת כי־תצא\nהדלקת נרות: 18:3
- 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270910T182600
+SUMMARY:כניסת שבת ‎18:26‎
+DESCRIPTION:נתיבות\, פרשת כי־תצא\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2552,13 +2586,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270917@maor-orhachaim.ics
 DTSTAMP:20261225T110932Z
-DTSTART;TZID=Asia/Jerusalem:20270917T182700
-SUMMARY:כניסת שבת ‎18:27‎
-DESCRIPTION:נתיבות\, פרשת כי־תבוא\nהדלקת נרות: 18
- :27\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
- פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
- אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
- תכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270917T181700
+SUMMARY:כניסת שבת ‎18:17‎
+DESCRIPTION:נתיבות\, פרשת כי־תבוא\nלפי מנהג המק
+ ום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו א
+ ינם הזמנים הרשמיים שפורסמו בלוח המאור. ה
+ ם חושבו בעזרת בינה מלאכותית\, על בסיס הזמ
+ נים שבלוח המקורי\, וייתכנו הבדלים. למעשה 
+ יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2603,13 +2638,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20270924@maor-orhachaim.ics
 DTSTAMP:20261225T110952Z
-DTSTART;TZID=Asia/Jerusalem:20270924T181700
-SUMMARY:כניסת שבת ‎18:17‎
-DESCRIPTION:נתיבות\, פרשת נצבים־וילך\nהדלקת נרו
- ת: 18:17\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
- ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
-  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
- וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20270924T180700
+SUMMARY:כניסת שבת ‎18:07‎
+DESCRIPTION:נתיבות\, פרשת נצבים־וילך\nלפי מנהג 
+ המקום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר 
+ זו אינם הזמנים הרשמיים שפורסמו בלוח המאו
+ ר. הם חושבו בעזרת בינה מלאכותית\, על בסיס 
+ הזמנים שבלוח המקורי\, וייתכנו הבדלים. למע
+ שה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2665,13 +2701,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
-DTSTART;TZID=Asia/Jerusalem:20271001T180800
-SUMMARY:כניסת שבת ‎18:08‎
-DESCRIPTION:נתיבות\, שבת ערב ראש השנה\nהדלקת נרו
- ת: 18:08\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
- ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
-  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
- וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271001T175800
+SUMMARY:כניסת שבת ‎17:58‎
+DESCRIPTION:נתיבות\, שבת ראש השנה\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2679,12 +2716,13 @@ BEGIN:VEVENT
 UID:motzei-netivot-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
 DTSTART;TZID=Asia/Jerusalem:20271002T185800
-SUMMARY:צאת שבת ‎18:58‎
-DESCRIPTION:נתיבות\, שבת ערב ראש השנה\nצאת שבת: 18
- :58\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
- פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
- אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
- תכנו הבדלים. למעשה יש להתייעץ עם רב.
+SUMMARY:צאת שבת והדלקת נרות החג ‎18:58‎
+DESCRIPTION:נתיבות\, שבת ראש השנה\nצאת שבת: 18:58\nמ
+ דליקים רק אחרי השעה הזו\, ומאש שדלקה מלפנ
+ י החג.\n\nהזמנים בעיר זו אינם הזמנים הרשמי
+ ים שפורסמו בלוח המאור. הם חושבו בעזרת בינ
+ ה מלאכותית\, על בסיס הזמנים שבלוח המקורי\,
+  וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2692,12 +2730,12 @@ BEGIN:VEVENT
 UID:motzei-rt-netivot-20271001@maor-orhachaim.ics
 DTSTAMP:20261225T111007Z
 DTSTART;TZID=Asia/Jerusalem:20271002T194000
-SUMMARY:צאת ר"ת ‎19:40‎
-DESCRIPTION:נתיבות\, שבת ערב ראש השנה\nצאת ר"ת: 19:
- 40\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+SUMMARY:צאת ר"ת (החג נמשך) ‎19:40‎
+DESCRIPTION:נתיבות\, שבת ראש השנה\nצאת ר"ת: 19:40\n\n
+ הזמנים בעיר זו אינם הזמנים הרשמיים שפורס
+ מו בלוח המאור. הם חושבו בעזרת בינה מלאכות
+ ית\, על בסיס הזמנים שבלוח המקורי\, וייתכנו
+  הבדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2706,12 +2744,12 @@ UID:parasha-netivot-20271002@maor-orhachaim.ics
 DTSTAMP:20261225T111012Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
-SUMMARY:שבת ערב ראש השנה
-DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן (
- לא מהמקור): לפי התאריך העברי בעמוד המקור\,
-  שבת זו היא א׳ בתשרי\, ראש השנה עצמו.\n\nמקו
- ר: https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_c
- ity=IL-Jerusalem
+SUMMARY:שבת ראש השנה
+DESCRIPTION:א׳ בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלוח
+  לשבת זו: שבת ערב ראש השנה. השם בכותרת נקב
+ ע לפי התאריך העברי ורצף הפרשות.\n\nמקור: http
+ s://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_city=IL-J
+ erusalem
 URL:https://maor.orhachaim.org/?cal_day=2&cal_month=10&cal_year=2027&cal_ci
  ty=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -2735,6 +2773,36 @@ DTEND;VALUE=DATE:20271004
 SUMMARY:ראש השנה ב׳
 DESCRIPTION:נתיבות\, ב׳ בְּתִשְׁרֵי תשפ״ח\nנקבע
   לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei2-netivot-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111019Z
+DTSTART;TZID=Asia/Jerusalem:20271003T185700
+SUMMARY:צאת החג ‎18:57‎
+DESCRIPTION:נתיבות\, ב׳ בְּתִשְׁרֵי תשפ״ח\nהשעה
+  אינה מופיעה בלוח. היא חושבה לפי השקיעה ש
+ ל אותו יום ולפי ההפרש הנהוג בלוח.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt2-netivot-20271003@maor-orhachaim.ics
+DTSTAMP:20261225T111019Z
+DTSTART;TZID=Asia/Jerusalem:20271003T193900
+SUMMARY:צאת ר"ת ‎19:39‎
+DESCRIPTION:נתיבות\, ב׳ בְּתִשְׁרֵי תשפ״ח\nהשעה
+  אינה מופיעה בלוח. היא חושבה לפי השקיעה ש
+ ל אותו יום ולפי ההפרש הנהוג בלוח.\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2780,13 +2848,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271008@maor-orhachaim.ics
 DTSTAMP:20261225T111035Z
-DTSTART;TZID=Asia/Jerusalem:20271008T175900
-SUMMARY:כניסת שבת ‎17:59‎
-DESCRIPTION:נתיבות\, פרשת האזינו\nהדלקת נרות: 17:5
- 9\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271008T174900
+SUMMARY:כניסת שבת ‎17:49‎
+DESCRIPTION:נתיבות\, פרשת האזינו\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2843,14 +2912,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271010@maor-orhachaim.ics
 DTSTAMP:20261225T111041Z
-DTSTART;TZID=Asia/Jerusalem:20271010T175700
-SUMMARY:הדלקת נרות ‎17:57‎
-DESCRIPTION:נתיבות\, ט׳ בְּתִשְׁרֵי תשפ״ח\nהדלק
- ת נרות: 17:57\n\nהזמנים בעיר זו אינם הזמנים ה
- רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
- ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
- קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
- ם רב.
+DTSTART;TZID=Asia/Jerusalem:20271010T174700
+SUMMARY:הדלקת נרות וכניסת יום הכיפורים ‎17:47
+ ‎
+DESCRIPTION:נתיבות\, ט׳ בְּתִשְׁרֵי תשפ״ח\nלפי 
+ מנהג המקום\, 30 דקות לפני השקיעה.\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2905,13 +2975,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
-DTSTART;TZID=Asia/Jerusalem:20271015T175100
-SUMMARY:כניסת שבת ‎17:51‎
-DESCRIPTION:נתיבות\, שבת ערב סוכות\nהדלקת נרות: 1
- 7:51\n\nהזמנים בעיר זו אינם הזמנים הרשמיים ש
- פורסמו בלוח המאור. הם חושבו בעזרת בינה מל
- אכותית\, על בסיס הזמנים שבלוח המקורי\, ויי
- תכנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271015T174100
+SUMMARY:כניסת שבת ‎17:41‎
+DESCRIPTION:נתיבות\, שבת סוכות\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2920,11 +2991,11 @@ UID:motzei-netivot-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
 DTSTART;TZID=Asia/Jerusalem:20271016T184100
 SUMMARY:צאת שבת ‎18:41‎
-DESCRIPTION:נתיבות\, שבת ערב סוכות\nצאת שבת: 18:41\n
- \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, שבת סוכות\nצאת שבת: 18:41\n\nהז
+ מנים בעיר זו אינם הזמנים הרשמיים שפורסמו
+  בלוח המאור. הם חושבו בעזרת בינה מלאכותית
+ \, על בסיס הזמנים שבלוח המקורי\, וייתכנו ה
+ בדלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2933,11 +3004,11 @@ UID:motzei-rt-netivot-20271015@maor-orhachaim.ics
 DTSTAMP:20261225T111056Z
 DTSTART;TZID=Asia/Jerusalem:20271016T192100
 SUMMARY:צאת ר"ת ‎19:21‎
-DESCRIPTION:נתיבות\, שבת ערב סוכות\nצאת ר"ת: 19:21\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DESCRIPTION:נתיבות\, שבת סוכות\nצאת ר"ת: 19:21\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2946,12 +3017,12 @@ UID:parasha-netivot-20271016@maor-orhachaim.ics
 DTSTAMP:20261225T111055Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
-SUMMARY:שבת ערב סוכות
-DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא ט״ו בתשרי\, חג הסוכות עצמו.\n\n
- מקור: https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=202
- 7&cal_city=IL-Jerusalem
+SUMMARY:שבת סוכות
+DESCRIPTION:ט״ו בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת ערב סוכות. השם בכותרת נקבע 
+ לפי התאריך העברי ורצף הפרשות.\n\nמקור: https:/
+ /maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_city=IL-Jer
+ usalem
 URL:https://maor.orhachaim.org/?cal_day=16&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -3036,14 +3107,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
-DTSTART;TZID=Asia/Jerusalem:20271022T174300
-SUMMARY:כניסת שבת ‎17:43‎
-DESCRIPTION:נתיבות\, שבת סוכות ז׳ (הושענא רבה)\nה
- דלקת נרות: 17:43\n\nהזמנים בעיר זו אינם הזמני
- ם הרשמיים שפורסמו בלוח המאור. הם חושבו בע
- זרת בינה מלאכותית\, על בסיס הזמנים שבלוח 
- המקורי\, וייתכנו הבדלים. למעשה יש להתייעץ
-  עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271022T173300
+SUMMARY:כניסת שבת ‎17:33‎
+DESCRIPTION:נתיבות\, שבת שמיני עצרת ושמחת תורה\n
+ לפי מנהג המקום\, 30 דקות לפני השקיעה.\n\nהזמ
+ נים בעיר זו אינם הזמנים הרשמיים שפורסמו 
+ בלוח המאור. הם חושבו בעזרת בינה מלאכותית\
+ , על בסיס הזמנים שבלוח המקורי\, וייתכנו הב
+ דלים. למעשה יש להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3052,12 +3123,12 @@ UID:motzei-netivot-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
 DTSTART;TZID=Asia/Jerusalem:20271023T183300
 SUMMARY:צאת שבת ‎18:33‎
-DESCRIPTION:נתיבות\, שבת סוכות ז׳ (הושענא רבה)\nצ
- את שבת: 18:33\n\nהזמנים בעיר זו אינם הזמנים ה
- רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
- ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
- קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
- ם רב.
+DESCRIPTION:נתיבות\, שבת שמיני עצרת ושמחת תורה\n
+ צאת שבת: 18:33\n\nהזמנים בעיר זו אינם הזמנים 
+ הרשמיים שפורסמו בלוח המאור. הם חושבו בעז
+ רת בינה מלאכותית\, על בסיס הזמנים שבלוח ה
+ מקורי\, וייתכנו הבדלים. למעשה יש להתייעץ 
+ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3066,12 +3137,12 @@ UID:motzei-rt-netivot-20271022@maor-orhachaim.ics
 DTSTAMP:20261225T111110Z
 DTSTART;TZID=Asia/Jerusalem:20271023T191200
 SUMMARY:צאת ר"ת ‎19:12‎
-DESCRIPTION:נתיבות\, שבת סוכות ז׳ (הושענא רבה)\nצ
- את ר"ת: 19:12\n\nהזמנים בעיר זו אינם הזמנים הר
- שמיים שפורסמו בלוח המאור. הם חושבו בעזרת 
- בינה מלאכותית\, על בסיס הזמנים שבלוח המקו
- רי\, וייתכנו הבדלים. למעשה יש להתייעץ עם ר
- ב.
+DESCRIPTION:נתיבות\, שבת שמיני עצרת ושמחת תורה\n
+ צאת ר"ת: 19:12\n\nהזמנים בעיר זו אינם הזמנים ה
+ רשמיים שפורסמו בלוח המאור. הם חושבו בעזר
+ ת בינה מלאכותית\, על בסיס הזמנים שבלוח המ
+ קורי\, וייתכנו הבדלים. למעשה יש להתייעץ ע
+ ם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3080,12 +3151,12 @@ UID:parasha-netivot-20271023@maor-orhachaim.ics
 DTSTAMP:20261225T111115Z
 DTSTART;VALUE=DATE:20271023
 DTEND;VALUE=DATE:20271024
-SUMMARY:שבת סוכות ז׳ (הושענא רבה)
-DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהערת היומן
-  (לא מהמקור): לפי התאריך העברי בעמוד המקור
- \, שבת זו היא כ״ב בתשרי\, שמיני עצרת ושמחת 
- תורה.\n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10
- &cal_year=2027&cal_city=IL-Jerusalem
+SUMMARY:שבת שמיני עצרת ושמחת תורה
+DESCRIPTION:כ״ב בְּתִשְׁרֵי תשפ״ח\n\nהכיתוב בלו
+ ח לשבת זו: שבת סוכות ז׳ (הושענא רבה). השם ב
+ כותרת נקבע לפי התאריך העברי ורצף הפרשות.\
+ n\nמקור: https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=
+ 2027&cal_city=IL-Jerusalem
 URL:https://maor.orhachaim.org/?cal_day=23&cal_month=10&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
@@ -3104,13 +3175,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271029@maor-orhachaim.ics
 DTSTAMP:20261225T111135Z
-DTSTART;TZID=Asia/Jerusalem:20271029T173600
-SUMMARY:כניסת שבת ‎17:36‎
-DESCRIPTION:נתיבות\, פרשת בראשית\nהדלקת נרות: 17:3
- 6\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271029T172600
+SUMMARY:כניסת שבת ‎17:26‎
+DESCRIPTION:נתיבות\, פרשת בראשית\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3178,13 +3250,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271105@maor-orhachaim.ics
 DTSTAMP:20261225T111150Z
-DTSTART;TZID=Asia/Jerusalem:20271105T163000
-SUMMARY:כניסת שבת ‎16:30‎
-DESCRIPTION:נתיבות\, פרשת נח\nהדלקת נרות: 16:30\n\nה
- זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
- ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
- ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
- הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271105T162000
+SUMMARY:כניסת שבת ‎16:20‎
+DESCRIPTION:נתיבות\, פרשת נח\nלפי מנהג המקום\, 30 
+ דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם ה
+ זמנים הרשמיים שפורסמו בלוח המאור. הם חוש
+ בו בעזרת בינה מלאכותית\, על בסיס הזמנים ש
+ בלוח המקורי\, וייתכנו הבדלים. למעשה יש לה
+ תייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3230,13 +3303,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271112@maor-orhachaim.ics
 DTSTAMP:20261225T111209Z
-DTSTART;TZID=Asia/Jerusalem:20271112T162500
-SUMMARY:כניסת שבת ‎16:25‎
-DESCRIPTION:נתיבות\, פרשת לך־לך\nהדלקת נרות: 16:25\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271112T161500
+SUMMARY:כניסת שבת ‎16:15‎
+DESCRIPTION:נתיבות\, פרשת לך־לך\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3282,13 +3356,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271119@maor-orhachaim.ics
 DTSTAMP:20261225T111229Z
-DTSTART;TZID=Asia/Jerusalem:20271119T162200
-SUMMARY:כניסת שבת ‎16:22‎
-DESCRIPTION:נתיבות\, פרשת וירא\nהדלקת נרות: 16:22\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271119T161200
+SUMMARY:כניסת שבת ‎16:12‎
+DESCRIPTION:נתיבות\, פרשת וירא\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3334,13 +3409,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271126@maor-orhachaim.ics
 DTSTAMP:20261225T111254Z
-DTSTART;TZID=Asia/Jerusalem:20271126T161900
-SUMMARY:כניסת שבת ‎16:19‎
-DESCRIPTION:נתיבות\, פרשת חיי שרה\nהדלקת נרות: 16:
- 19\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271126T160900
+SUMMARY:כניסת שבת ‎16:09‎
+DESCRIPTION:נתיבות\, פרשת חיי שרה\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3408,13 +3484,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271203@maor-orhachaim.ics
 DTSTAMP:20261225T111310Z
-DTSTART;TZID=Asia/Jerusalem:20271203T161900
-SUMMARY:כניסת שבת ‎16:19‎
-DESCRIPTION:נתיבות\, פרשת תולדות\nהדלקת נרות: 16:1
- 9\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
- ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
- כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
- כנו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271203T160900
+SUMMARY:כניסת שבת ‎16:09‎
+DESCRIPTION:נתיבות\, פרשת תולדות\nלפי מנהג המקו
+ ם\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אי
+ נם הזמנים הרשמיים שפורסמו בלוח המאור. הם 
+ חושבו בעזרת בינה מלאכותית\, על בסיס הזמני
+ ם שבלוח המקורי\, וייתכנו הבדלים. למעשה יש 
+ להתייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3459,13 +3536,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271210@maor-orhachaim.ics
 DTSTAMP:20261225T111325Z
-DTSTART;TZID=Asia/Jerusalem:20271210T161900
-SUMMARY:כניסת שבת ‎16:19‎
-DESCRIPTION:נתיבות\, פרשת ויצא\nהדלקת נרות: 16:19\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271210T160900
+SUMMARY:כניסת שבת ‎16:09‎
+DESCRIPTION:נתיבות\, פרשת ויצא\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3511,13 +3589,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271217@maor-orhachaim.ics
 DTSTAMP:20261225T111346Z
-DTSTART;TZID=Asia/Jerusalem:20271217T162100
-SUMMARY:כניסת שבת ‎16:21‎
-DESCRIPTION:נתיבות\, פרשת וישלח\nהדלקת נרות: 16:21\
- n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפו
- רסמו בלוח המאור. הם חושבו בעזרת בינה מלאכ
- ותית\, על בסיס הזמנים שבלוח המקורי\, וייתכ
- נו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271217T161100
+SUMMARY:כניסת שבת ‎16:11‎
+DESCRIPTION:נתיבות\, פרשת וישלח\nלפי מנהג המקום\
+ , 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3563,13 +3642,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:candles-netivot-20271224@maor-orhachaim.ics
 DTSTAMP:20261225T111358Z
-DTSTART;TZID=Asia/Jerusalem:20271224T162500
-SUMMARY:כניסת שבת ‎16:25‎
-DESCRIPTION:נתיבות\, פרשת וישב\nהדלקת נרות: 16:25\n\
- nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
- סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
- תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
- ו הבדלים. למעשה יש להתייעץ עם רב.
+DTSTART;TZID=Asia/Jerusalem:20271224T161500
+SUMMARY:כניסת שבת ‎16:15‎
+DESCRIPTION:נתיבות\, פרשת וישב\nלפי מנהג המקום\, 
+ 30 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינם 
+ הזמנים הרשמיים שפורסמו בלוח המאור. הם חו
+ שבו בעזרת בינה מלאכותית\, על בסיס הזמנים 
+ שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -3619,6 +3699,17 @@ DTSTART;VALUE=DATE:20271225
 DTEND;VALUE=DATE:20271226
 SUMMARY:חנוכה א׳
 DESCRIPTION:נתיבות\, כ״ה בְּכִסְלֵו תשפ״ח\nנקבע
+  לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-2-netivot-20271226@maor-orhachaim.ics
+DTSTAMP:20261226T173628Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:חנוכה ב׳
+DESCRIPTION:נתיבות\, כ״ו בְּכִסְלֵו תשפ״ח\nנקבע
   לפי התאריך העברי שבלוח.
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
