@@ -35,6 +35,7 @@ function paintCity(animate) {
   }
   if (city.note) notes.append(el('p', '', city.note));
   $('after').replaceChildren(); $('manual').hidden = true;
+  $('city').classList.toggle('long', city.name.length > 8);
   swap($('city-name'), city.name, animate);
 }
 function swap(node, text, animate) { // הטקסט מתחלף מיד, רק הכניסה מונפשת

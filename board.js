@@ -50,7 +50,7 @@ function drawShabbat() {
   label($('s-enter-name'), s.enter || {name: 'כניסת שבת'}); put($('s-enter'), s.enter ? s.enter.t : '');
   $('s-trio').replaceChildren(...[s.exit, s.rt, s.next && {name: s.next.name, t: s.next.date}].filter(Boolean).map(x => { const li = el('li'), b = el('div'), n = el('span'), t = el('time'); label(n, x); put(t, x.t); b.append(n, t); li.append(b); return li; }));
 }
-const refit = () => { if (m && !faces.shabbat.hidden) { const w = faces.shabbat.clientWidth; if (w) fit($('s-title'), innerWidth < 900 ? Math.min(w * .3, 124) : w * .3, w - 4); } };
+const refit = () => { if (m && !faces.shabbat.hidden) { const w = faces.shabbat.clientWidth; if (w) fit($('s-title'), Math.min(w * .3, innerWidth >= 900 ? 200 : innerHeight <= 640 ? 68 : 124), w - 4); } };
 addEventListener('resize', refit); document.fonts?.ready.then(refit);
 
 /* ---------- חול / שבת ---------- */
@@ -104,6 +104,8 @@ window.Board = {put, label,
     $('modes').hidden = $('week').hidden = line.hidden = false; $('fail').hidden = true; board.classList.remove('failed');
     for (const k in faces) { faces[k].hidden = false; faces[k].inert = k !== mode; faces[k].classList.toggle('off', k !== mode); }
     drawDay(); drawShabbat(); refit();
+    // רמז אחד לגרירה: הסמן זז מעט הצידה וחוזר
+    if (first && !calm.matches) setTimeout(() => { if (mode === 'day' && !line.classList.contains('held')) handle.animate([{translate: '0'}, {translate: '-14px'}, {translate: '9px'}, {translate: '0'}], {duration: 1100, easing: 'ease-in-out'}); }, 1100);
     if (animate) faces[mode].querySelectorAll('time,b,.cap').forEach((n, i) => n.animate(calm.matches ? [{opacity: 0}, {opacity: 1}] : [{opacity: 0, transform: 'translateY(.35em)'}, {opacity: 1, transform: 'none'}], {duration: 380, delay: calm.matches ? 0 : i * 45, easing: SPRING, fill: 'backwards'}));
   },
   _title(t) { m.shabbat.title = t; drawShabbat(); refit(); }, // לבדיקות: כל שמות השבתות
