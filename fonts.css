@@ -1,0 +1,8 @@
+/* הפונט של הלוח מוגדר רק כאן: Lia Diplomat, קובץ האתר המקורי (משתנה, 200 עד 900), בלי שינוי.
+   הסימנים ¼ ½ ¾ אינם בפונט, ולכן בדף הם מוצגים בפונט המערכת. */
+@font-face{
+  font-family:"Lia Diplomat Web";
+  src:url("fonts/lia-diplomat.woff2") format("woff2");
+  font-weight:200 900;font-style:normal;font-display:swap;
+}
+:root{--display:"Lia Diplomat Web","SF Hebrew Rounded","Arial Hebrew",Arial,sans-serif;--display-space:-.1em} /* הרווח בין המילים בפונט רחב, ובכותרות הוא מהודק מעט */
