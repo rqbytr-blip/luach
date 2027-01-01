@@ -3787,4 +3787,144 @@ DESCRIPTION:פתח תקווה\, כ״ו בְּכִסְלֵו תשפ״ח\nנ
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-petah-tikva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:פתח תקווה\, כ״ז בְּכִסְלֵו תשפ״ח\nנ
+ קבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-petah-tikva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:פתח תקווה\, כ״ח בְּכִסְלֵו תשפ״ח\nנ
+ קבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-petah-tikva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:פתח תקווה\, כ״ט בְּכִסְלֵו תשפ״ח\nנ
+ קבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-petah-tikva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:פתח תקווה\, ל׳ בְּכִסְלֵו תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-petah-tikva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:פתח תקווה\, ל׳ בְּכִסְלֵו תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-petah-tikva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:פתח תקווה\, א׳ בְּטֵבֵת תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-petah-tikva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:פתח תקווה\, א׳ בְּטֵבֵת תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-petah-tikva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T160500
+SUMMARY:כניסת שבת ‎16:05‎
+DESCRIPTION:פתח תקווה\, פרשת מקץ\nלפי מנהג המקום
+ \, 40 דקות לפני השקיעה.\n\nהזמנים בעיר זו אינ
+ ם הזמנים הרשמיים שפורסמו בלוח המאור. הם ח
+ ושבו בעזרת בינה מלאכותית\, על בסיס הזמנים
+  שבלוח המקורי\, וייתכנו הבדלים. למעשה יש ל
+ התייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-petah-tikva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T171600
+SUMMARY:צאת שבת ‎17:16‎
+DESCRIPTION:פתח תקווה\, פרשת מקץ\nצאת שבת: 17:16\n\nה
+ זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
+ ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
+ ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
+ הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-petah-tikva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T175000
+SUMMARY:צאת ר"ת ‎17:50‎
+DESCRIPTION:פתח תקווה\, פרשת מקץ\nצאת ר"ת: 17:50\n\nה
+ זמנים בעיר זו אינם הזמנים הרשמיים שפורסמ
+ ו בלוח המאור. הם חושבו בעזרת בינה מלאכותי
+ ת\, על בסיס הזמנים שבלוח המקורי\, וייתכנו 
+ הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-petah-tikva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-petah-tikva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:פתח תקווה\, ב׳ בְּטֵבֵת תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

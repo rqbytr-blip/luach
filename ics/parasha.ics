@@ -680,4 +680,16 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:parasha-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

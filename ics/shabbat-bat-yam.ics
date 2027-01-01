@@ -3782,4 +3782,144 @@ DESCRIPTION:בת ים\, כ״ו בְּכִסְלֵו תשפ״ח\nנקבע ל
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-bat-yam-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:בת ים\, כ״ז בְּכִסְלֵו תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-bat-yam-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:בת ים\, כ״ח בְּכִסְלֵו תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-bat-yam-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:בת ים\, כ״ט בְּכִסְלֵו תשפ״ח\nנקבע ל
+ פי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-bat-yam-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:בת ים\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-bat-yam-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:בת ים\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-bat-yam-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:בת ים\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-bat-yam-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:בת ים\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-bat-yam-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T162700
+SUMMARY:כניסת שבת ‎16:27‎
+DESCRIPTION:בת ים\, פרשת מקץ\nלפי מנהג המקום\, 20 ד
+ קות לפני השקיעה.\n\nהזמנים בעיר זו אינם הז
+ מנים הרשמיים שפורסמו בלוח המאור. הם חושב
+ ו בעזרת בינה מלאכותית\, על בסיס הזמנים שב
+ לוח המקורי\, וייתכנו הבדלים. למעשה יש להת
+ ייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-bat-yam-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T171900
+SUMMARY:צאת שבת ‎17:19‎
+DESCRIPTION:בת ים\, פרשת מקץ\nצאת שבת: 17:19\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-bat-yam-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T175000
+SUMMARY:צאת ר"ת ‎17:50‎
+DESCRIPTION:בת ים\, פרשת מקץ\nצאת ר"ת: 17:50\n\nהזמני
+ ם בעיר זו אינם הזמנים הרשמיים שפורסמו בל
+ וח המאור. הם חושבו בעזרת בינה מלאכותית\, ע
+ ל בסיס הזמנים שבלוח המקורי\, וייתכנו הבדל
+ ים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-bat-yam-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-bat-yam-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:בת ים\, ב׳ בְּטֵבֵת תשפ״ח\nנקבע לפי 
+ התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

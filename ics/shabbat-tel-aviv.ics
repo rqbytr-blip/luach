@@ -3305,4 +3305,143 @@ URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
  ity=IL-Tel%20Aviv
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-tel-aviv-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:תל אביב\, כ״ז בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-tel-aviv-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:תל אביב\, כ״ח בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-tel-aviv-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:תל אביב\, כ״ט בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-tel-aviv-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:תל אביב\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-tel-aviv-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:תל אביב\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-tel-aviv-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:תל אביב\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-tel-aviv-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:תל אביב\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-tel-aviv-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T162700
+SUMMARY:כניסת שבת ‎16:27‎
+DESCRIPTION:תל אביב\, פרשת מקץ\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-tel-aviv-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20280101T171900
+SUMMARY:צאת שבת ‎17:19‎
+DESCRIPTION:תל אביב\, פרשת מקץ\nצאת שבת: 17:19
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-tel-aviv-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20280101T174900
+SUMMARY:צאת ר"ת ‎17:49‎
+DESCRIPTION:תל אביב\, פרשת מקץ\nצאת ר"ת: 17:49
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-tel-aviv-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Tel%20Aviv
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-tel-aviv-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:תל אביב\, ב׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Tel%20Aviv
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

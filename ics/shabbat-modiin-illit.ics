@@ -3794,4 +3794,144 @@ DESCRIPTION:מודיעין עילית\, כ״ו בְּכִסְלֵו תשפ
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-modiin-illit-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:מודיעין עילית\, כ״ז בְּכִסְלֵו תשפ
+ ״ח\nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-modiin-illit-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:מודיעין עילית\, כ״ח בְּכִסְלֵו תשפ
+ ״ח\nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-modiin-illit-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:מודיעין עילית\, כ״ט בְּכִסְלֵו תשפ
+ ״ח\nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-modiin-illit-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:מודיעין עילית\, ל׳ בְּכִסְלֵו תשפ״
+ ח\nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-modiin-illit-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:מודיעין עילית\, ל׳ בְּכִסְלֵו תשפ״
+ ח\nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-modiin-illit-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:מודיעין עילית\, א׳ בְּטֵבֵת תשפ״ח\n
+ נקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-modiin-illit-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:מודיעין עילית\, א׳ בְּטֵבֵת תשפ״ח\n
+ נקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-modiin-illit-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T161800
+SUMMARY:כניסת שבת ‎16:18‎
+DESCRIPTION:מודיעין עילית\, פרשת מקץ\nלפי מנהג ה
+ מקום\, 30 דקות לפני השקיעה.\n\nהזמנים בעיר ז
+ ו אינם הזמנים הרשמיים שפורסמו בלוח המאור
+ . הם חושבו בעזרת בינה מלאכותית\, על בסיס ה
+ זמנים שבלוח המקורי\, וייתכנו הבדלים. למעש
+ ה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-modiin-illit-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T172000
+SUMMARY:צאת שבת ‎17:20‎
+DESCRIPTION:מודיעין עילית\, פרשת מקץ\nצאת שבת: 17:
+ 20\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
+ כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
+ כנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-modiin-illit-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T175200
+SUMMARY:צאת ר"ת ‎17:52‎
+DESCRIPTION:מודיעין עילית\, פרשת מקץ\nצאת ר"ת: 17:5
+ 2\n\nהזמנים בעיר זו אינם הזמנים הרשמיים שפ
+ ורסמו בלוח המאור. הם חושבו בעזרת בינה מלא
+ כותית\, על בסיס הזמנים שבלוח המקורי\, ויית
+ כנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-modiin-illit-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-modiin-illit-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:מודיעין עילית\, ב׳ בְּטֵבֵת תשפ״ח\n
+ נקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

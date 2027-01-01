@@ -3790,4 +3790,144 @@ DESCRIPTION:ראשון לציון\, כ״ו בְּכִסְלֵו תשפ״ח\
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-rishon-lezion-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:ראשון לציון\, כ״ז בְּכִסְלֵו תשפ״ח\
+ nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-rishon-lezion-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:ראשון לציון\, כ״ח בְּכִסְלֵו תשפ״ח\
+ nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-rishon-lezion-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:ראשון לציון\, כ״ט בְּכִסְלֵו תשפ״ח\
+ nנקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-rishon-lezion-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:ראשון לציון\, ל׳ בְּכִסְלֵו תשפ״ח\n
+ נקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-rishon-lezion-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:ראשון לציון\, ל׳ בְּכִסְלֵו תשפ״ח\n
+ נקבע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-rishon-lezion-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:ראשון לציון\, א׳ בְּטֵבֵת תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-rishon-lezion-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:ראשון לציון\, א׳ בְּטֵבֵת תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-rishon-lezion-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T162700
+SUMMARY:כניסת שבת ‎16:27‎
+DESCRIPTION:ראשון לציון\, פרשת מקץ\nלפי מנהג המק
+ ום\, 20 דקות לפני השקיעה.\n\nהזמנים בעיר זו א
+ ינם הזמנים הרשמיים שפורסמו בלוח המאור. ה
+ ם חושבו בעזרת בינה מלאכותית\, על בסיס הזמ
+ נים שבלוח המקורי\, וייתכנו הבדלים. למעשה 
+ יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rishon-lezion-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T171900
+SUMMARY:צאת שבת ‎17:19‎
+DESCRIPTION:ראשון לציון\, פרשת מקץ\nצאת שבת: 17:19\n
+ \nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-rishon-lezion-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20280101T175000
+SUMMARY:צאת ר"ת ‎17:50‎
+DESCRIPTION:ראשון לציון\, פרשת מקץ\nצאת ר"ת: 17:50\n\
+ nהזמנים בעיר זו אינם הזמנים הרשמיים שפור
+ סמו בלוח המאור. הם חושבו בעזרת בינה מלאכו
+ תית\, על בסיס הזמנים שבלוח המקורי\, וייתכנ
+ ו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-rishon-lezion-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Jerusalem
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-rishon-lezion-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:ראשון לציון\, ב׳ בְּטֵבֵת תשפ״ח\nנק
+ בע לפי התאריך העברי שבלוח.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

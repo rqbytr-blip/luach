@@ -61936,4 +61936,1017 @@ DESCRIPTION:לוד\, הלילה שבין 26.12 ל-27.12\n\nהזמנים ב
 URL:https://rqbytr-blip.github.io/luach/
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T053600
+SUMMARY:עלות השחר ‎5:36‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T054200
+SUMMARY:זמן טלית ותפילין ‎5:42‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T064900
+SUMMARY:הנץ החמה ‎6:49‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\nהזריחה 
+ הנראית המוקדמת בעיר\, מעל ההרים שממזרח\, ב
+ התאמה ללוחות חי. בחלק מהשכונות היא מאוחר
+ ת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
+ נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
+ \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T083800
+SUMMARY:סו"ז ק"ש מג"א ‎8:38‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T114100
+SUMMARY:חצות היום ‎11:41‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T143900
+SUMMARY:מנחה קטנה ‎14:39‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T155100
+SUMMARY:פלג המנחה ‎15:51‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T164200
+SUMMARY:שקיעה ‎16:42‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T165400
+SUMMARY:צאת הכוכבים ‎16:54‎
+DESCRIPTION:לוד\, כ״ז בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:לוד\, הלילה שבין 27.12 ל-28.12\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T053600
+SUMMARY:עלות השחר ‎5:36‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T054200
+SUMMARY:זמן טלית ותפילין ‎5:42‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T064900
+SUMMARY:הנץ החמה ‎6:49‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\nהזריחה 
+ הנראית המוקדמת בעיר\, מעל ההרים שממזרח\, ב
+ התאמה ללוחות חי. בחלק מהשכונות היא מאוחר
+ ת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
+ נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
+ \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T144000
+SUMMARY:מנחה קטנה ‎14:40‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T155100
+SUMMARY:פלג המנחה ‎15:51‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T164200
+SUMMARY:שקיעה ‎16:42‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T165500
+SUMMARY:צאת הכוכבים ‎16:55‎
+DESCRIPTION:לוד\, כ״ח בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:לוד\, הלילה שבין 28.12 ל-29.12\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T053700
+SUMMARY:עלות השחר ‎5:37‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T054300
+SUMMARY:זמן טלית ותפילין ‎5:43‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T065000
+SUMMARY:הנץ החמה ‎6:50‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\nהזריחה 
+ הנראית המוקדמת בעיר\, מעל ההרים שממזרח\, ב
+ התאמה ללוחות חי. בחלק מהשכונות היא מאוחר
+ ת יותר.\n\nהזמנים בעיר זו אינם הזמנים הרשמ
+ יים שפורסמו בלוח המאור. הם חושבו בעזרת בי
+ נה מלאכותית\, על בסיס הזמנים שבלוח המקורי
+ \, וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T091000
+SUMMARY:סו"ז ק"ש גר"א ‎9:10‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T121300
+SUMMARY:מנחה גדולה ‎12:13‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T144000
+SUMMARY:מנחה קטנה ‎14:40‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T155200
+SUMMARY:פלג המנחה ‎15:52‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T164300
+SUMMARY:שקיעה ‎16:43‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T165500
+SUMMARY:צאת הכוכבים ‎16:55‎
+DESCRIPTION:לוד\, כ״ט בְּכִסְלֵו תשפ״ח\n\nהזמנים
+  בעיר זו אינם הזמנים הרשמיים שפורסמו בלו
+ ח המאור. הם חושבו בעזרת בינה מלאכותית\, על
+  בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T234300
+SUMMARY:חצות הלילה ‎23:43‎
+DESCRIPTION:לוד\, הלילה שבין 29.12 ל-30.12\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T053700
+SUMMARY:עלות השחר ‎5:37‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T054300
+SUMMARY:זמן טלית ותפילין ‎5:43‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T065000
+SUMMARY:הנץ החמה ‎6:50‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\nהזריחה ה
+ נראית המוקדמת בעיר\, מעל ההרים שממזרח\, בה
+ תאמה ללוחות חי. בחלק מהשכונות היא מאוחרת 
+ יותר.\n\nהזמנים בעיר זו אינם הזמנים הרשמיי
+ ם שפורסמו בלוח המאור. הם חושבו בעזרת בינה
+  מלאכותית\, על בסיס הזמנים שבלוח המקורי\, 
+ וייתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T084000
+SUMMARY:סו"ז ק"ש מג"א ‎8:40‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T091000
+SUMMARY:סו"ז ק"ש גר"א ‎9:10‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T100100
+SUMMARY:סוף זמן תפילה ‎10:01‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T114300
+SUMMARY:חצות היום ‎11:43‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T121300
+SUMMARY:מנחה גדולה ‎12:13‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T144100
+SUMMARY:מנחה קטנה ‎14:41‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T155300
+SUMMARY:פלג המנחה ‎15:53‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T164400
+SUMMARY:שקיעה ‎16:44‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T165600
+SUMMARY:צאת הכוכבים ‎16:56‎
+DESCRIPTION:לוד\, ל׳ בְּכִסְלֵו תשפ״ח\n\nהזמנים 
+ בעיר זו אינם הזמנים הרשמיים שפורסמו בלוח
+  המאור. הם חושבו בעזרת בינה מלאכותית\, על 
+ בסיס הזמנים שבלוח המקורי\, וייתכנו הבדלי
+ ם. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T234300
+SUMMARY:חצות הלילה ‎23:43‎
+DESCRIPTION:לוד\, הלילה שבין 30.12 ל-31.12\n\nהזמנים ב
+ עיר זו אינם הזמנים הרשמיים שפורסמו בלוח 
+ המאור. הם חושבו בעזרת בינה מלאכותית\, על ב
+ סיס הזמנים שבלוח המקורי\, וייתכנו הבדלים.
+  למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T053700
+SUMMARY:עלות השחר ‎5:37‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T054300
+SUMMARY:זמן טלית ותפילין ‎5:43‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T065000
+SUMMARY:הנץ החמה ‎6:50‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\nהזריחה הנר
+ אית המוקדמת בעיר\, מעל ההרים שממזרח\, בהתא
+ מה ללוחות חי. בחלק מהשכונות היא מאוחרת יו
+ תר.\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
+ לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
+ יתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T084000
+SUMMARY:סו"ז ק"ש מג"א ‎8:40‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T091000
+SUMMARY:סו"ז ק"ש גר"א ‎9:10‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T100100
+SUMMARY:סוף זמן תפילה ‎10:01‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T114300
+SUMMARY:חצות היום ‎11:43‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T121400
+SUMMARY:מנחה גדולה ‎12:14‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T155300
+SUMMARY:פלג המנחה ‎15:53‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T164400
+SUMMARY:שקיעה ‎16:44‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T165700
+SUMMARY:צאת הכוכבים ‎16:57‎
+DESCRIPTION:לוד\, א׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T234300
+SUMMARY:חצות הלילה ‎23:43‎
+DESCRIPTION:לוד\, הלילה שבין 31.12 ל-1.1\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T053700
+SUMMARY:עלות השחר ‎5:37‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T065100
+SUMMARY:הנץ החמה ‎6:51‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\nהזריחה הנר
+ אית המוקדמת בעיר\, מעל ההרים שממזרח\, בהתא
+ מה ללוחות חי. בחלק מהשכונות היא מאוחרת יו
+ תר.\n\nהזמנים בעיר זו אינם הזמנים הרשמיים 
+ שפורסמו בלוח המאור. הם חושבו בעזרת בינה מ
+ לאכותית\, על בסיס הזמנים שבלוח המקורי\, וי
+ יתכנו הבדלים. למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T084000
+SUMMARY:סו"ז ק"ש מג"א ‎8:40‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T091100
+SUMMARY:סו"ז ק"ש גר"א ‎9:11‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T100200
+SUMMARY:סוף זמן תפילה ‎10:02‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T114400
+SUMMARY:חצות היום ‎11:44‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T121400
+SUMMARY:מנחה גדולה ‎12:14‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T155400
+SUMMARY:פלג המנחה ‎15:54‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T164500
+SUMMARY:שקיעה ‎16:45‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T165800
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎16:58‎
+DESCRIPTION:לוד\, ב׳ בְּטֵבֵת תשפ״ח\n\nהזמנים בע
+ יר זו אינם הזמנים הרשמיים שפורסמו בלוח ה
+ מאור. הם חושבו בעזרת בינה מלאכותית\, על בס
+ יס הזמנים שבלוח המקורי\, וייתכנו הבדלים. 
+ למעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-lod-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T234400
+SUMMARY:חצות הלילה ‎23:44‎
+DESCRIPTION:לוד\, הלילה שבין 1.1 ל-2.1\n\nהזמנים בעי
+ ר זו אינם הזמנים הרשמיים שפורסמו בלוח המ
+ אור. הם חושבו בעזרת בינה מלאכותית\, על בסי
+ ס הזמנים שבלוח המקורי\, וייתכנו הבדלים. ל
+ מעשה יש להתייעץ עם רב.
+URL:https://rqbytr-blip.github.io/luach/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

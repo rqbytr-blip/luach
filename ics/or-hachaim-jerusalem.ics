@@ -53884,8 +53884,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:chatzot-layla-jerusalem-20271226@maor-orhachaim.ics
 DTSTAMP:20261226T173628Z
-DTSTART;TZID=Asia/Jerusalem:20271226T233900
-SUMMARY:חצות הלילה ‎23:39‎
+DTSTART;TZID=Asia/Jerusalem:20271226T234000
+SUMMARY:חצות הלילה ‎23:40‎
 DESCRIPTION:ירושלים\, הלילה שבין 26.12 ל-27.12\nהזמן 
  אינו מופיע בלוח. הוא חושב כאמצע בין חצות 
  היום של שני הימים\, וייתכן הפרש של דקה.
@@ -53925,6 +53925,896 @@ SUMMARY:פלג המנחה ‎15:54‎
 DESCRIPTION:ירושלים\, כ״ו בְּכִסְלֵו תשפ״ח\nבלו
  ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\
  nהדקה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T063545
+SUMMARY:הנץ החמה ‎6:35¾‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T164630
+SUMMARY:שקיעה ‎16:46½‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T052900
+SUMMARY:עלות השחר ‎5:29‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T165900
+SUMMARY:צאת הכוכבים ‎16:59‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T083400
+SUMMARY:סו"ז ק"ש מג"א ‎8:34‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T090500
+SUMMARY:סו"ז ק"ש גר"א ‎9:05‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T095700
+SUMMARY:סוף זמן תפילה ‎9:57‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T053500
+SUMMARY:זמן טלית ותפילין ‎5:35‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:35-37‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T114000
+SUMMARY:חצות היום ‎11:40‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T234000
+SUMMARY:חצות הלילה ‎23:40‎
+DESCRIPTION:ירושלים\, הלילה שבין 27.12 ל-28.12\nהזמן 
+ אינו מופיע בלוח. הוא חושב כאמצע בין חצות 
+ היום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T121000
+SUMMARY:מנחה גדולה ‎12:10‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T144000
+SUMMARY:מנחה קטנה ‎14:40‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271227T155400
+SUMMARY:פלג המנחה ‎15:54‎
+DESCRIPTION:ירושלים\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T063615
+SUMMARY:הנץ החמה ‎6:36¼‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T164715
+SUMMARY:שקיעה ‎16:47¼‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T053000
+SUMMARY:עלות השחר ‎5:30‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T165900
+SUMMARY:צאת הכוכבים ‎16:59‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T083500
+SUMMARY:סו"ז ק"ש מג"א ‎8:35‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T090600
+SUMMARY:סו"ז ק"ש גר"א ‎9:06‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T095700
+SUMMARY:סוף זמן תפילה ‎9:57‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T053600
+SUMMARY:זמן טלית ותפילין ‎5:36‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:35-37‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T114000
+SUMMARY:חצות היום ‎11:40‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T234100
+SUMMARY:חצות הלילה ‎23:41‎
+DESCRIPTION:ירושלים\, הלילה שבין 28.12 ל-29.12\nהזמן 
+ אינו מופיע בלוח. הוא חושב כאמצע בין חצות 
+ היום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T121100
+SUMMARY:מנחה גדולה ‎12:11‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T144100
+SUMMARY:מנחה קטנה ‎14:41‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021759Z
+DTSTART;TZID=Asia/Jerusalem:20271228T155500
+SUMMARY:פלג המנחה ‎15:55‎
+DESCRIPTION:ירושלים\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T063630
+SUMMARY:הנץ החמה ‎6:36½‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T164745
+SUMMARY:שקיעה ‎16:47¾‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T053000
+SUMMARY:עלות השחר ‎5:30‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T170000
+SUMMARY:צאת הכוכבים ‎17:00‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T083500
+SUMMARY:סו"ז ק"ש מג"א ‎8:35‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T090600
+SUMMARY:סו"ז ק"ש גר"א ‎9:06‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T095800
+SUMMARY:סוף זמן תפילה ‎9:58‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T053600
+SUMMARY:זמן טלית ותפילין ‎5:36‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:35-37‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T114100
+SUMMARY:חצות היום ‎11:41‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T234100
+SUMMARY:חצות הלילה ‎23:41‎
+DESCRIPTION:ירושלים\, הלילה שבין 29.12 ל-30.12\nהזמן 
+ אינו מופיע בלוח. הוא חושב כאמצע בין חצות 
+ היום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T121100
+SUMMARY:מנחה גדולה ‎12:11‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021806Z
+DTSTART;TZID=Asia/Jerusalem:20271229T155600
+SUMMARY:פלג המנחה ‎15:56‎
+DESCRIPTION:ירושלים\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T063645
+SUMMARY:הנץ החמה ‎6:36¾‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T164830
+SUMMARY:שקיעה ‎16:48½‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T053000
+SUMMARY:עלות השחר ‎5:30‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T170100
+SUMMARY:צאת הכוכבים ‎17:01‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T083600
+SUMMARY:סו"ז ק"ש מג"א ‎8:36‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T090600
+SUMMARY:סו"ז ק"ש גר"א ‎9:06‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T095800
+SUMMARY:סוף זמן תפילה ‎9:58‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T053600
+SUMMARY:זמן טלית ותפילין ‎5:36‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח
+  מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:35-37‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T114100
+SUMMARY:חצות היום ‎11:41‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח
+  מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:ירושלים\, הלילה שבין 30.12 ל-31.12\nהזמן 
+ אינו מופיע בלוח. הוא חושב כאמצע בין חצות 
+ היום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח
+  מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח
+  מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271230T155600
+SUMMARY:פלג המנחה ‎15:56‎
+DESCRIPTION:ירושלים\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח
+  מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T063700
+SUMMARY:הנץ החמה ‎6:37‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T164915
+SUMMARY:שקיעה ‎16:49¼‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T053000
+SUMMARY:עלות השחר ‎5:30‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T170100
+SUMMARY:צאת הכוכבים ‎17:01‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T083600
+SUMMARY:סו"ז ק"ש מג"א ‎8:36‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T090700
+SUMMARY:סו"ז ק"ש גר"א ‎9:07‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T095800
+SUMMARY:סוף זמן תפילה ‎9:58‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T053700
+SUMMARY:זמן טלית ותפילין ‎5:37‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:35-37‎\nהד
+ קה ליום זה אינה מופיעה בלוח. היא חושבה בע
+ זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
+ תכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\nהד
+ קה ליום זה אינה מופיעה בלוח. היא חושבה בע
+ זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
+ תכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:ירושלים\, הלילה שבין 31.12 ל-1.1\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\nהד
+ קה ליום זה אינה מופיעה בלוח. היא חושבה בע
+ זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
+ תכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T144300
+SUMMARY:מנחה קטנה ‎14:43‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\nהד
+ קה ליום זה אינה מופיעה בלוח. היא חושבה בע
+ זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
+ תכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021813Z
+DTSTART;TZID=Asia/Jerusalem:20271231T155700
+SUMMARY:פלג המנחה ‎15:57‎
+DESCRIPTION:ירושלים\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\nהד
+ קה ליום זה אינה מופיעה בלוח. היא חושבה בע
+ זרת בינה מלאכותית\, בתוך הטווח שבלוח\, ויי
+ תכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T063715
+SUMMARY:הנץ החמה ‎6:37¼‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T165000
+SUMMARY:שקיעה ‎16:50‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T053100
+SUMMARY:עלות השחר ‎5:31‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T170200
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:02‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T083600
+SUMMARY:סו"ז ק"ש מג"א ‎8:36‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T090700
+SUMMARY:סו"ז ק"ש גר"א ‎9:07‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T095900
+SUMMARY:סוף זמן תפילה ‎9:59‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:39-42‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:ירושלים\, הלילה שבין 1.1 ל-2.1\nהזמן אי
+ נו מופיע בלוח. הוא חושב כאמצע בין חצות הי
+ ום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T121300
+SUMMARY:מנחה גדולה ‎12:13‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:10-13‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T144300
+SUMMARY:מנחה קטנה ‎14:43‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:40-43‎\nהד
+ קה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Jerusalem
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-jerusalem-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T155800
+SUMMARY:פלג המנחה ‎15:58‎
+DESCRIPTION:ירושלים\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מ
+ ופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:54-58‎\nהד
+ קה ליום זה היא הדקה שבלוח.
 URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Jerusalem
 TRANSP:TRANSPARENT

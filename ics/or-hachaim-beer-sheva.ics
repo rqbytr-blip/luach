@@ -53929,4 +53929,894 @@ URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T064200
+SUMMARY:הנץ החמה ‎6:42‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T164700
+SUMMARY:שקיעה ‎16:47‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T053300
+SUMMARY:עלות השחר ‎5:33‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T170000
+SUMMARY:צאת הכוכבים ‎17:00‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T083700
+SUMMARY:סו"ז ק"ש מג"א ‎8:37‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T090800
+SUMMARY:סו"ז ק"ש גר"א ‎9:08‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T095900
+SUMMARY:סוף זמן תפילה ‎9:59‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T053900
+SUMMARY:זמן טלית ותפילין ‎5:39‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:39-41‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:באר שבע\, הלילה שבין 27.12 ל-28.12\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T121200
+SUMMARY:מנחה גדולה ‎12:12‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T144100
+SUMMARY:מנחה קטנה ‎14:41‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271227T155600
+SUMMARY:פלג המנחה ‎15:56‎
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T064200
+SUMMARY:הנץ החמה ‎6:42‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T164800
+SUMMARY:שקיעה ‎16:48‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T053300
+SUMMARY:עלות השחר ‎5:33‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T170000
+SUMMARY:צאת הכוכבים ‎17:00‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T083800
+SUMMARY:סו"ז ק"ש מג"א ‎8:38‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T090800
+SUMMARY:סו"ז ק"ש גר"א ‎9:08‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T095900
+SUMMARY:סוף זמן תפילה ‎9:59‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T054000
+SUMMARY:זמן טלית ותפילין ‎5:40‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:39-41‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T114200
+SUMMARY:חצות היום ‎11:42‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T234200
+SUMMARY:חצות הלילה ‎23:42‎
+DESCRIPTION:באר שבע\, הלילה שבין 28.12 ל-29.12\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T121300
+SUMMARY:מנחה גדולה ‎12:13‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;TZID=Asia/Jerusalem:20271228T155600
+SUMMARY:פלג המנחה ‎15:56‎
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T064200
+SUMMARY:הנץ החמה ‎6:42‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T164800
+SUMMARY:שקיעה ‎16:48‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T053400
+SUMMARY:עלות השחר ‎5:34‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T170100
+SUMMARY:צאת הכוכבים ‎17:01‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T083800
+SUMMARY:סו"ז ק"ש מג"א ‎8:38‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T054000
+SUMMARY:זמן טלית ותפילין ‎5:40‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:39-41‎\n
+ הדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T114300
+SUMMARY:חצות היום ‎11:43‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T234300
+SUMMARY:חצות הלילה ‎23:43‎
+DESCRIPTION:באר שבע\, הלילה שבין 29.12 ל-30.12\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T121300
+SUMMARY:מנחה גדולה ‎12:13‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T144200
+SUMMARY:מנחה קטנה ‎14:42‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;TZID=Asia/Jerusalem:20271229T155700
+SUMMARY:פלג המנחה ‎15:57‎
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nבלו
+ ח מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\
+ nהדקה ליום זה אינה מופיעה בלוח. היא חושבה 
+ בעזרת בינה מלאכותית\, בתוך הטווח שבלוח\, ו
+ ייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T064300
+SUMMARY:הנץ החמה ‎6:43‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T164900
+SUMMARY:שקיעה ‎16:49‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T053400
+SUMMARY:עלות השחר ‎5:34‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T170200
+SUMMARY:צאת הכוכבים ‎17:02‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T083800
+SUMMARY:סו"ז ק"ש מג"א ‎8:38‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T090900
+SUMMARY:סו"ז ק"ש גר"א ‎9:09‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T100000
+SUMMARY:סוף זמן תפילה ‎10:00‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T054000
+SUMMARY:זמן טלית ותפילין ‎5:40‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח 
+ מופיע טווח לכל השבוע (26.12 עד 1.1): ‎5:39-41‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T114300
+SUMMARY:חצות היום ‎11:43‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח 
+ מופיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T234300
+SUMMARY:חצות הלילה ‎23:43‎
+DESCRIPTION:באר שבע\, הלילה שבין 30.12 ל-31.12\nהזמן א
+ ינו מופיע בלוח. הוא חושב כאמצע בין חצות ה
+ יום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T121400
+SUMMARY:מנחה גדולה ‎12:14‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח 
+ מופיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T144300
+SUMMARY:מנחה קטנה ‎14:43‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח 
+ מופיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;TZID=Asia/Jerusalem:20271230T155800
+SUMMARY:פלג המנחה ‎15:58‎
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nבלוח 
+ מופיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\nה
+ דקה ליום זה אינה מופיעה בלוח. היא חושבה ב
+ עזרת בינה מלאכותית\, בתוך הטווח שבלוח\, וי
+ יתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T064300
+SUMMARY:הנץ החמה ‎6:43‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T165000
+SUMMARY:שקיעה ‎16:50‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T053400
+SUMMARY:עלות השחר ‎5:34‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T170200
+SUMMARY:צאת הכוכבים ‎17:02‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T091000
+SUMMARY:סו"ז ק"ש גר"א ‎9:10‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T100100
+SUMMARY:סוף זמן תפילה ‎10:01‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tallit-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T054000
+SUMMARY:זמן טלית ותפילין ‎5:40‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎5:39-41‎\nהדק
+ ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
+ רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
+ כן הפרש של דקה.
+URL:https://maor.orhachaim.org/%D7%90%D7%95%D7%A8-%D7%94%D7%97%D7%99%D7%99%
+ D7%9D/?cal_day=25&cal_month=12&cal_year=2027&cal_city=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T114400
+SUMMARY:חצות היום ‎11:44‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\nהדק
+ ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
+ רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
+ כן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T234400
+SUMMARY:חצות הלילה ‎23:44‎
+DESCRIPTION:באר שבע\, הלילה שבין 31.12 ל-1.1\nהזמן אי
+ נו מופיע בלוח. הוא חושב כאמצע בין חצות הי
+ ום של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T121400
+SUMMARY:מנחה גדולה ‎12:14‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\nהדק
+ ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
+ רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
+ כן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T144400
+SUMMARY:מנחה קטנה ‎14:44‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\nהדק
+ ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
+ רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
+ כן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T155800
+SUMMARY:פלג המנחה ‎15:58‎
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\nהדק
+ ה ליום זה אינה מופיעה בלוח. היא חושבה בעז
+ רת בינה מלאכותית\, בתוך הטווח שבלוח\, ויית
+ כן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:netz-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T064300
+SUMMARY:הנץ החמה ‎6:43‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shkia-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T165000
+SUMMARY:שקיעה ‎16:50‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alot-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T053500
+SUMMARY:עלות השחר ‎5:35‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tzet-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T170300
+SUMMARY:צאת הכוכבים (לפני צאת השבת) ‎17:03‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-mga-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T083900
+SUMMARY:סו"ז ק"ש מג"א ‎8:39‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shma-gra-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T091000
+SUMMARY:סו"ז ק"ש גר"א ‎9:10‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tefila-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T100100
+SUMMARY:סוף זמן תפילה ‎10:01‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T114400
+SUMMARY:חצות היום ‎11:44‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎11:41-44‎\nהדק
+ ה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chatzot-layla-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T234400
+SUMMARY:חצות הלילה ‎23:44‎
+DESCRIPTION:באר שבע\, הלילה שבין 1.1 ל-2.1\nהזמן אינ
+ ו מופיע בלוח. הוא חושב כאמצע בין חצות היו
+ ם של שני הימים\, וייתכן הפרש של דקה.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-gedola-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T121500
+SUMMARY:מנחה גדולה ‎12:15‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎12:12-15‎\nהדק
+ ה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mincha-ktana-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T144400
+SUMMARY:מנחה קטנה ‎14:44‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎14:41-44‎\nהדק
+ ה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:plag-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;TZID=Asia/Jerusalem:20280101T155900
+SUMMARY:פלג המנחה ‎15:59‎
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח\nבלוח מו
+ פיע טווח לכל השבוע (26.12 עד 1.1): ‎15:55-59‎\nהדק
+ ה ליום זה היא הדקה שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=25&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

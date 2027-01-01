@@ -3328,4 +3328,143 @@ URL:https://maor.orhachaim.org/?cal_day=26&cal_month=12&cal_year=2027&cal_c
  ity=IL-Be%27er%20Sheva
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-3-beer-sheva-20271227@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:חנוכה ג׳
+DESCRIPTION:באר שבע\, כ״ז בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=27&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-4-beer-sheva-20271228@maor-orhachaim.ics
+DTSTAMP:20270101T021800Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:חנוכה ד׳
+DESCRIPTION:באר שבע\, כ״ח בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=28&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-5-beer-sheva-20271229@maor-orhachaim.ics
+DTSTAMP:20270101T021807Z
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:חנוכה ה׳
+DESCRIPTION:באר שבע\, כ״ט בְּכִסְלֵו תשפ״ח\nנקב
+ ע לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=29&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:ראש חודש טבת
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-6-beer-sheva-20271230@maor-orhachaim.ics
+DTSTAMP:20270101T021808Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:חנוכה ו׳
+DESCRIPTION:באר שבע\, ל׳ בְּכִסְלֵו תשפ״ח\nנקבע 
+ לפי התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=30&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-rosh-chodesh-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:ראש חודש טבת
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-7-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:חנוכה ז׳
+DESCRIPTION:באר שבע\, א׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:candles-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20271231T163000
+SUMMARY:כניסת שבת ‎16:30‎
+DESCRIPTION:באר שבע\, פרשת מקץ\nלפי מנהג המקום\, 2
+ 0 דקות לפני השקיעה.
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20280101T172100
+SUMMARY:צאת שבת ‎17:21‎
+DESCRIPTION:באר שבע\, פרשת מקץ\nצאת שבת: 17:21
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motzei-rt-beer-sheva-20271231@maor-orhachaim.ics
+DTSTAMP:20270101T021814Z
+DTSTART;TZID=Asia/Jerusalem:20280101T175400
+SUMMARY:צאת ר"ת ‎17:54‎
+DESCRIPTION:באר שבע\, פרשת מקץ\nצאת ר"ת: 17:54
+URL:https://maor.orhachaim.org/?cal_day=31&cal_month=12&cal_year=2027&cal_c
+ ity=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parasha-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:פרשת מקץ
+DESCRIPTION:ב׳ בְּטֵבֵת תשפ״ח\n\nמקור: https://maor.orha
+ chaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_city=IL-Be%27er%20Sheva
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chag-chanuka-8-beer-sheva-20280101@maor-orhachaim.ics
+DTSTAMP:20270101T021815Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:חנוכה ח׳
+DESCRIPTION:באר שבע\, ב׳ בְּטֵבֵת תשפ״ח\nנקבע לפ
+ י התאריך העברי שבלוח.
+URL:https://maor.orhachaim.org/?cal_day=1&cal_month=1&cal_year=2028&cal_cit
+ y=IL-Be%27er%20Sheva
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
